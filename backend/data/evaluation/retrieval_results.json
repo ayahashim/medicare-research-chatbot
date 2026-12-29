@@ -1,0 +1,2574 @@
+{
+  "metrics": {
+    "total_questions": 30,
+    "recall_at_3": 0.6222222222222222,
+    "precision_at_3": 0.4888888888888889,
+    "Mean Reciprocal Rank (mrr)": 0.8166666666666667,
+    "ndcg_at_3": 0.6993051842325397,
+    "required_chunk_success": 0.7666666666666667
+  },
+  "results": [
+    {
+      "id": "NCD-01",
+      "question": "Under what conditions does Medicare cover 24-hour ambulatory esophageal pH monitoring?",
+      "expected_chunk_ids": [
+        "108:1:indications_limitations:0",
+        "108:1:item_service_description:0"
+      ],
+      "expected_answer": "For suspected gastric reflux, only when the patient has diagnostic problems with atypical symptoms, or when symptoms suggest reflux but conventional tests have not confirmed it.",
+      "retrieved_chunk_ids": [
+        "108:1:indications_limitations:0",
+        "108:1:item_service_description:0",
+        "254:3:indications_limitations:1"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 1.0,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "108:1:indications_limitations:0",
+          "content": "Twenty-four hour ambulatory pH monitoring is covered by Medicare for patients who are suspected of having gastric reflux, but only if the patient presents diagnostic problems associated with atypical symptoms or the patient's symptoms are suggestive of reflux, but conventional tests have not confirmed the presence of reflux.",
+          "metadata": {
+            "section_key": "indications_limitations",
+            "display_id": "100.3",
+            "document_id": "108",
+            "effective_end_date": "N/A",
+            "jurisdiction": "NATIONAL",
+            "document_version": 1,
+            "effective_date": "06/11/1985",
+            "document_title": "24-Hour Ambulatory Esophageal pH Monitoring",
+            "section_heading": "Indications and Limitations",
+            "chunk_index": 0,
+            "source_url": "/data/ncd?ncdid=108&ncdver=1",
+            "document_type": "NCD"
+          },
+          "distance": 0.09654009342193604,
+          "rerank_score": 0.9948031306266785
+        },
+        {
+          "chunk_id": "108:1:item_service_description:0",
+          "content": "Twenty-four hour ambulatory esophageal pH monitoring is a diagnostic procedure involving the placement of an indwelling electrode into the lower esophagus of a patient for the purpose of determining the presence of gastric reflux and measuring abnormal esophageal acid exposure.",
+          "metadata": {
+            "source_url": "/data/ncd?ncdid=108&ncdver=1",
+            "effective_date": "06/11/1985",
+            "document_title": "24-Hour Ambulatory Esophageal pH Monitoring",
+            "document_type": "NCD",
+            "document_id": "108",
+            "section_key": "item_service_description",
+            "section_heading": "Item or Service Description",
+            "document_version": 1,
+            "jurisdiction": "NATIONAL",
+            "display_id": "100.3",
+            "chunk_index": 0,
+            "effective_end_date": "N/A"
+          },
+          "distance": 0.08117437362670898,
+          "rerank_score": 0.7611330151557922
+        },
+        {
+          "chunk_id": "254:3:indications_limitations:1",
+          "content": "- For beneficiaries with suspected masked hypertension, which is defined as average office BP between 120 mm Hg and 129 mm Hg for systolic BP, or between 75 mm HG and 79 mm Hg for diastolic BP on two separate clinic/office visits with at least two separate measurements made at each visit, and at least two BP measurements taken outside the office which are ≥ 130/80 mm Hg.\nABPM devices must be:\n- capable of producing standardized plots of BP measurements for 24 hours with daytime and night-time windows and normal BP bands demarcated; and,\n- provided to patients with oral and written instructions and a test run in the physician’s office must be performed; and,\n- interpreted by the treating physician or treating non-physician practitioner.\nFor eligible patients, ABPM is covered once per year.\nC. Nationally Non-Covered Indications\nN/A\nD. Other\nCoverage of other indications for ABPM not indicated above are at the discretion of the Medicare Administrative Contractors.",
+          "metadata": {
+            "document_type": "NCD",
+            "effective_date": "07/02/2019",
+            "section_key": "indications_limitations",
+            "document_version": 3,
+            "chunk_index": 1,
+            "section_heading": "Indications and Limitations",
+            "jurisdiction": "NATIONAL",
+            "source_url": "/data/ncd?ncdid=254&ncdver=3",
+            "effective_end_date": "N/A",
+            "display_id": "20.19",
+            "document_id": "254",
+            "document_title": "Ambulatory Blood Pressure Monitoring"
+          },
+          "distance": 0.17335277795791626,
+          "rerank_score": 0.12422655522823334
+        }
+      ]
+    },
+    {
+      "id": "NCD-02",
+      "question": "What does 24-hour ambulatory esophageal pH monitoring involve?",
+      "expected_chunk_ids": [
+        "108:1:item_service_description:0",
+        "108:1:indications_limitations:0"
+      ],
+      "expected_answer": "Placement of an indwelling electrode in the lower esophagus to determine gastric reflux and measure abnormal esophageal acid exposure.",
+      "retrieved_chunk_ids": [
+        "108:1:item_service_description:0",
+        "108:1:indications_limitations:0",
+        "254:3:indications_limitations:1"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 1.0,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "108:1:item_service_description:0",
+          "content": "Twenty-four hour ambulatory esophageal pH monitoring is a diagnostic procedure involving the placement of an indwelling electrode into the lower esophagus of a patient for the purpose of determining the presence of gastric reflux and measuring abnormal esophageal acid exposure.",
+          "metadata": {
+            "source_url": "/data/ncd?ncdid=108&ncdver=1",
+            "display_id": "100.3",
+            "document_version": 1,
+            "effective_date": "06/11/1985",
+            "chunk_index": 0,
+            "document_type": "NCD",
+            "document_title": "24-Hour Ambulatory Esophageal pH Monitoring",
+            "section_heading": "Item or Service Description",
+            "document_id": "108",
+            "jurisdiction": "NATIONAL",
+            "section_key": "item_service_description",
+            "effective_end_date": "N/A"
+          },
+          "distance": 0.0628473162651062,
+          "rerank_score": 0.9993554949760437
+        },
+        {
+          "chunk_id": "108:1:indications_limitations:0",
+          "content": "Twenty-four hour ambulatory pH monitoring is covered by Medicare for patients who are suspected of having gastric reflux, but only if the patient presents diagnostic problems associated with atypical symptoms or the patient's symptoms are suggestive of reflux, but conventional tests have not confirmed the presence of reflux.",
+          "metadata": {
+            "chunk_index": 0,
+            "document_title": "24-Hour Ambulatory Esophageal pH Monitoring",
+            "document_type": "NCD",
+            "effective_date": "06/11/1985",
+            "effective_end_date": "N/A",
+            "document_id": "108",
+            "jurisdiction": "NATIONAL",
+            "document_version": 1,
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=108&ncdver=1",
+            "display_id": "100.3",
+            "section_heading": "Indications and Limitations"
+          },
+          "distance": 0.12351822853088379,
+          "rerank_score": 0.8686866164207458
+        },
+        {
+          "chunk_id": "254:3:indications_limitations:1",
+          "content": "- For beneficiaries with suspected masked hypertension, which is defined as average office BP between 120 mm Hg and 129 mm Hg for systolic BP, or between 75 mm HG and 79 mm Hg for diastolic BP on two separate clinic/office visits with at least two separate measurements made at each visit, and at least two BP measurements taken outside the office which are ≥ 130/80 mm Hg.\nABPM devices must be:\n- capable of producing standardized plots of BP measurements for 24 hours with daytime and night-time windows and normal BP bands demarcated; and,\n- provided to patients with oral and written instructions and a test run in the physician’s office must be performed; and,\n- interpreted by the treating physician or treating non-physician practitioner.\nFor eligible patients, ABPM is covered once per year.\nC. Nationally Non-Covered Indications\nN/A\nD. Other\nCoverage of other indications for ABPM not indicated above are at the discretion of the Medicare Administrative Contractors.",
+          "metadata": {
+            "document_title": "Ambulatory Blood Pressure Monitoring",
+            "effective_date": "07/02/2019",
+            "source_url": "/data/ncd?ncdid=254&ncdver=3",
+            "chunk_index": 1,
+            "section_heading": "Indications and Limitations",
+            "document_id": "254",
+            "document_version": 3,
+            "display_id": "20.19",
+            "jurisdiction": "NATIONAL",
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "document_type": "NCD"
+          },
+          "distance": 0.18623888492584229,
+          "rerank_score": 0.010090058669447899
+        }
+      ]
+    },
+    {
+      "id": "NCD-03",
+      "question": "Under what circumstances does Medicare cover abortion?",
+      "expected_chunk_ids": [
+        "127:2:indications_limitations:0",
+        "127:2:revision_history:0"
+      ],
+      "expected_answer": "Only when the pregnancy results from rape or incest, or when a physical disorder, injury, or illness (including a life-endangering condition caused by the pregnancy) would, as certified by a physician, place the woman in danger of death unless an abortion is performed.",
+      "retrieved_chunk_ids": [
+        "127:2:indications_limitations:0",
+        "254:3:indications_limitations:2",
+        "127:2:revision_history:0"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        1
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.9639404333166532,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "127:2:indications_limitations:0",
+          "content": "CIM 35-99\nAbortions are not covered Medicare procedures except:\n- If the pregnancy is the result of an act of rape or incest; or\n- In the case where a woman suffers from a physical disorder, physical injury, or physical illness, including a life-endangering physical condition caused by or arising from the pregnancy itself, that would, as certified by a physician, place the woman in danger of death unless an abortion is performed.",
+          "metadata": {
+            "chunk_index": 0,
+            "document_version": 2,
+            "document_id": "127",
+            "display_id": "140.1",
+            "jurisdiction": "NATIONAL",
+            "document_title": "Abortion",
+            "source_url": "/data/ncd?ncdid=127&ncdver=2",
+            "section_heading": "Indications and Limitations",
+            "document_type": "NCD",
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "effective_date": "06/19/2006"
+          },
+          "distance": 0.1097748875617981,
+          "rerank_score": 0.9898960590362549
+        },
+        {
+          "chunk_id": "254:3:indications_limitations:2",
+          "content": "N/A\nD. Other\nCoverage of other indications for ABPM not indicated above are at the discretion of the Medicare Administrative Contractors.\n(Last reviewed July 2019.)",
+          "metadata": {
+            "jurisdiction": "NATIONAL",
+            "document_id": "254",
+            "chunk_index": 2,
+            "display_id": "20.19",
+            "section_key": "indications_limitations",
+            "section_heading": "Indications and Limitations",
+            "effective_end_date": "N/A",
+            "effective_date": "07/02/2019",
+            "source_url": "/data/ncd?ncdid=254&ncdver=3",
+            "document_title": "Ambulatory Blood Pressure Monitoring",
+            "document_type": "NCD",
+            "document_version": 3
+          },
+          "distance": 0.18086469173431396,
+          "rerank_score": 0.039167486131191254
+        },
+        {
+          "chunk_id": "127:2:revision_history:0",
+          "content": "03/2006 - Technical Corrections to the NCD Manual. Effective/Implementation Date: 06/19/2006. ( TN 48 ) (CR4278)\n03/1999 - Restricted coverage to pregnancies resulting from rape or incest, or that endanger the life of the mother. Effective date NA. Restrictions are included in section 508 and 509 of the Omnibus Consolidated and Emergency Supplemental Appropriations Act for fiscal year 1999. (TN 108) (CR 778)",
+          "metadata": {
+            "source_url": "/data/ncd?ncdid=127&ncdver=2",
+            "effective_date": "06/19/2006",
+            "document_type": "NCD",
+            "section_key": "revision_history",
+            "chunk_index": 0,
+            "document_title": "Abortion",
+            "jurisdiction": "NATIONAL",
+            "document_version": 2,
+            "display_id": "140.1",
+            "section_heading": "Revision History",
+            "document_id": "127",
+            "effective_end_date": "N/A"
+          },
+          "distance": 0.1819310188293457,
+          "rerank_score": 0.014840702526271343
+        }
+      ]
+    },
+    {
+      "id": "NCD-04",
+      "question": "Coverage for abortion was restricted in 1999. What was restricted, and what legislation was cited?",
+      "expected_chunk_ids": [
+        "127:2:revision_history:0",
+        "127:2:indications_limitations:0"
+      ],
+      "expected_answer": "Coverage was restricted to pregnancies from rape or incest, or those endangering the mother's life, effective 03/1999, under sections 508 and 509 of the Omnibus Consolidated and Emergency Supplemental Appropriations Act for FY1999.",
+      "retrieved_chunk_ids": [
+        "127:2:revision_history:0",
+        "127:2:indications_limitations:0",
+        "70:3:revision_history:16"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 1.0,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "127:2:revision_history:0",
+          "content": "03/2006 - Technical Corrections to the NCD Manual. Effective/Implementation Date: 06/19/2006. ( TN 48 ) (CR4278)\n03/1999 - Restricted coverage to pregnancies resulting from rape or incest, or that endanger the life of the mother. Effective date NA. Restrictions are included in section 508 and 509 of the Omnibus Consolidated and Emergency Supplemental Appropriations Act for fiscal year 1999. (TN 108) (CR 778)",
+          "metadata": {
+            "effective_date": "06/19/2006",
+            "source_url": "/data/ncd?ncdid=127&ncdver=2",
+            "document_id": "127",
+            "chunk_index": 0,
+            "section_key": "revision_history",
+            "jurisdiction": "NATIONAL",
+            "document_version": 2,
+            "document_title": "Abortion",
+            "section_heading": "Revision History",
+            "display_id": "140.1",
+            "document_type": "NCD",
+            "effective_end_date": "N/A"
+          },
+          "distance": 0.1623225212097168,
+          "rerank_score": 0.4327910840511322
+        },
+        {
+          "chunk_id": "127:2:indications_limitations:0",
+          "content": "CIM 35-99\nAbortions are not covered Medicare procedures except:\n- If the pregnancy is the result of an act of rape or incest; or\n- In the case where a woman suffers from a physical disorder, physical injury, or physical illness, including a life-endangering physical condition caused by or arising from the pregnancy itself, that would, as certified by a physician, place the woman in danger of death unless an abortion is performed.",
+          "metadata": {
+            "section_key": "indications_limitations",
+            "display_id": "140.1",
+            "source_url": "/data/ncd?ncdid=127&ncdver=2",
+            "document_id": "127",
+            "document_type": "NCD",
+            "chunk_index": 0,
+            "effective_date": "06/19/2006",
+            "document_version": 2,
+            "jurisdiction": "NATIONAL",
+            "document_title": "Abortion",
+            "effective_end_date": "N/A",
+            "section_heading": "Indications and Limitations"
+          },
+          "distance": 0.1797996163368225,
+          "rerank_score": 0.13331972062587738
+        },
+        {
+          "chunk_id": "70:3:revision_history:16",
+          "content": "12/1999 - Revised to remove hepatitis B as a noncovered condition. Effective date 12/10/1999 and implementation date 01/17/2000. (TN 121) (CR 1071)\n06/1996 - Revised to expand coverage to all ESLD diagnoses except hepatitis B or malignancies. Effective 07/15/1996. (TN 87)\n08/1992 - Revised to add ICD-9-CM codes not included in previous revision. Effective date NA. (TN 60)\n1991 - Renamed and revised to extend coverage to adults with specific conditions. Effective date 03/08/1990. (TN 52)",
+          "metadata": {
+            "document_version": 3,
+            "jurisdiction": "NATIONAL",
+            "section_key": "revision_history",
+            "document_title": "Adult Liver Transplantation",
+            "chunk_index": 16,
+            "display_id": "260.1",
+            "document_id": "70",
+            "effective_date": "06/21/2012",
+            "section_heading": "Revision History",
+            "effective_end_date": "N/A",
+            "document_type": "NCD",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3"
+          },
+          "distance": 0.19763541221618652,
+          "rerank_score": 0.0037611983716487885
+        }
+      ]
+    },
+    {
+      "id": "NCD-05",
+      "question": "Is acupuncture covered by Medicare, and for what condition?",
+      "expected_chunk_ids": [
+        "11:2:indications_limitations:0",
+        "11:2:revision_history:0"
+      ],
+      "expected_answer": "Acupuncture is covered only for chronic low back pain, effective for dates of service on and after January 21, 2020. All other indications remain non-covered.",
+      "retrieved_chunk_ids": [
+        "373:1:indications_limitations:0",
+        "373:1:indications_limitations:2",
+        "11:2:indications_limitations:0"
+      ],
+      "retrieved_grades": [
+        0,
+        0,
+        2
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "ndcg_at_3": 0.41311732856427996,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "373:1:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective for services performed on or after January 21, 2020, CMS will cover acupuncture for Medicare patients with chronic Lower Back Pain (cLBP). Up to 12 visits in 90 days are covered for Medicare beneficiaries under the following circumstance:\n- For the purpose of this decision, cLBP is defined as:\n- Lasting 12 weeks or longer;\n- nonspecific, in that it has no identifiable systemic cause (i.e., not associated with metastatic, inflammatory, infectious, etc.disease);\n- not associated with surgery; and,\n- not associated with pregnancy.\n- An additional 8 sessions will be covered for those patients demonstrating an improvement.\n- No more than 20 acupuncture treatments may be administered annually\n- Treatment must be discontinued if the patient is not improving or is regressing.\nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish acupuncture in accordance with applicable state requirements.",
+          "metadata": {
+            "chunk_index": 0,
+            "document_id": "373",
+            "effective_end_date": "N/A",
+            "document_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+            "jurisdiction": "NATIONAL",
+            "document_version": 1,
+            "display_id": "30.3.3",
+            "section_heading": "Indications and Limitations",
+            "source_url": "/data/ncd?ncdid=373&ncdver=1",
+            "document_type": "NCD",
+            "section_key": "indications_limitations",
+            "effective_date": "01/21/2020"
+          },
+          "distance": 0.11388039588928223,
+          "rerank_score": 0.9881858825683594
+        },
+        {
+          "chunk_id": "373:1:indications_limitations:2",
+          "content": "C. Nationally Non-Covered Indications\nAll types of acupuncture including dry needling for any condition other than cLBP are non-covered by Medicare.\nD. Other\nN/A\n(This NCD last reviewed January 2020.)",
+          "metadata": {
+            "effective_date": "01/21/2020",
+            "jurisdiction": "NATIONAL",
+            "document_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+            "display_id": "30.3.3",
+            "chunk_index": 2,
+            "effective_end_date": "N/A",
+            "document_type": "NCD",
+            "source_url": "/data/ncd?ncdid=373&ncdver=1",
+            "section_heading": "Indications and Limitations",
+            "document_id": "373",
+            "document_version": 1,
+            "section_key": "indications_limitations"
+          },
+          "distance": 0.11356329917907715,
+          "rerank_score": 0.9869542717933655
+        },
+        {
+          "chunk_id": "11:2:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective for claims with dates of service on and after January 21, 2020, acupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) of the Social Security Act (the Act). See National Coverage Determination section 30.3.3 for specific coverage criteria.\nC. Nationally Non-Covered Indications\nMedicare reimbursement for acupuncture, as an anesthetic, or as an analgesic or for other therapeutic purposes, may not be made unless the specific indication is excepted. All indications for acupuncture outside of NCD section 30.3.3 remain non-covered.\nD. Other\nN/A\n(This NCD last reviewed January 2020.)",
+          "metadata": {
+            "chunk_index": 0,
+            "document_id": "11",
+            "effective_date": "01/21/2020",
+            "document_version": 2,
+            "source_url": "/data/ncd?ncdid=11&ncdver=2",
+            "section_heading": "Indications and Limitations",
+            "document_type": "NCD",
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "jurisdiction": "NATIONAL",
+            "document_title": "Acupuncture",
+            "display_id": "30.3"
+          },
+          "distance": 0.11363738775253296,
+          "rerank_score": 0.9836897253990173
+        }
+      ]
+    },
+    {
+      "id": "NCD-06",
+      "question": "How many acupuncture visits are covered for chronic low back pain, and what is the annual cap?",
+      "expected_chunk_ids": [
+        "373:1:indications_limitations:0",
+        "373:1:indications_limitations:1",
+        "11:2:indications_limitations:0"
+      ],
+      "expected_answer": "Up to 12 visits in 90 days, plus 8 more sessions for patients who are improving, with no more than 20 treatments per year. Treatment must stop if the patient is not improving or is regressing.",
+      "retrieved_chunk_ids": [
+        "373:1:indications_limitations:0",
+        "11:2:revision_history:0",
+        "11:2:indications_limitations:0"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        1
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8472668887613066,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "373:1:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective for services performed on or after January 21, 2020, CMS will cover acupuncture for Medicare patients with chronic Lower Back Pain (cLBP). Up to 12 visits in 90 days are covered for Medicare beneficiaries under the following circumstance:\n- For the purpose of this decision, cLBP is defined as:\n- Lasting 12 weeks or longer;\n- nonspecific, in that it has no identifiable systemic cause (i.e., not associated with metastatic, inflammatory, infectious, etc.disease);\n- not associated with surgery; and,\n- not associated with pregnancy.\n- An additional 8 sessions will be covered for those patients demonstrating an improvement.\n- No more than 20 acupuncture treatments may be administered annually\n- Treatment must be discontinued if the patient is not improving or is regressing.\nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish acupuncture in accordance with applicable state requirements.",
+          "metadata": {
+            "jurisdiction": "NATIONAL",
+            "display_id": "30.3.3",
+            "section_heading": "Indications and Limitations",
+            "section_key": "indications_limitations",
+            "chunk_index": 0,
+            "document_type": "NCD",
+            "document_version": 1,
+            "document_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+            "effective_end_date": "N/A",
+            "source_url": "/data/ncd?ncdid=373&ncdver=1",
+            "effective_date": "01/21/2020",
+            "document_id": "373"
+          },
+          "distance": 0.12600010633468628,
+          "rerank_score": 0.991686999797821
+        },
+        {
+          "chunk_id": "11:2:revision_history:0",
+          "content": "05/2020 - The purpose of this change request is to inform MACs that CMS will cover acupuncture for chronic low back pain (cLBP) effective for claims with dates of service on and after January 21, 2020. ( TN 10128 ) (CR11755)",
+          "metadata": {
+            "document_title": "Acupuncture",
+            "jurisdiction": "NATIONAL",
+            "section_heading": "Revision History",
+            "document_version": 2,
+            "effective_end_date": "N/A",
+            "source_url": "/data/ncd?ncdid=11&ncdver=2",
+            "effective_date": "01/21/2020",
+            "document_type": "NCD",
+            "document_id": "11",
+            "chunk_index": 0,
+            "display_id": "30.3",
+            "section_key": "revision_history"
+          },
+          "distance": 0.1250506043434143,
+          "rerank_score": 0.4881557524204254
+        },
+        {
+          "chunk_id": "11:2:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective for claims with dates of service on and after January 21, 2020, acupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) of the Social Security Act (the Act). See National Coverage Determination section 30.3.3 for specific coverage criteria.\nC. Nationally Non-Covered Indications\nMedicare reimbursement for acupuncture, as an anesthetic, or as an analgesic or for other therapeutic purposes, may not be made unless the specific indication is excepted. All indications for acupuncture outside of NCD section 30.3.3 remain non-covered.\nD. Other\nN/A\n(This NCD last reviewed January 2020.)",
+          "metadata": {
+            "section_key": "indications_limitations",
+            "effective_date": "01/21/2020",
+            "document_version": 2,
+            "document_title": "Acupuncture",
+            "display_id": "30.3",
+            "document_id": "11",
+            "source_url": "/data/ncd?ncdid=11&ncdver=2",
+            "jurisdiction": "NATIONAL",
+            "effective_end_date": "N/A",
+            "section_heading": "Indications and Limitations",
+            "document_type": "NCD",
+            "chunk_index": 0
+          },
+          "distance": 0.13299810886383057,
+          "rerank_score": 0.44203007221221924
+        }
+      ]
+    },
+    {
+      "id": "NCD-07",
+      "question": "Can physician assistants or nurse practitioners furnish acupuncture for chronic low back pain?",
+      "expected_chunk_ids": [
+        "373:1:indications_limitations:1",
+        "373:1:indications_limitations:0"
+      ],
+      "expected_answer": "Yes, if they meet all applicable state requirements and hold a master's or doctoral degree in acupuncture or Oriental Medicine from an ACAOM-accredited school, plus a current, full, unrestricted state license. Auxiliary personnel must be supervised under 42 CFR 410.26 and 410.27.",
+      "retrieved_chunk_ids": [
+        "373:1:indications_limitations:1",
+        "373:1:indications_limitations:0",
+        "11:2:revision_history:0"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 1.0,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "373:1:indications_limitations:1",
+          "content": "Physicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish acupuncture in accordance with applicable state requirements.\nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists (CNSs) (as identified in 1861(aa)(5) of the Act), and auxiliary personnel may furnish acupuncture if they meet all applicable state requirements and have:\n- a masters or doctoral level degree in acupuncture or Oriental Medicine from a school accredited by the Accreditation Commission on Acupuncture and Oriental Medicine (ACAOM); and,\n- a current, full, active, and unrestricted license to practice acupuncture in a State, Territory, or Commonwealth (i.e. Puerto Rico) of the United States, or District of Columbia.\nAuxiliary personnel furnishing acupuncture must be under the appropriate level of supervision of a physician, PA, or NP/CNS required by our regulations at 42 CFR §§ 410.26 and 410.27.\nC. Nationally Non-Covered Indications",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "document_id": "373",
+            "jurisdiction": "NATIONAL",
+            "effective_date": "01/21/2020",
+            "document_type": "NCD",
+            "document_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+            "chunk_index": 1,
+            "source_url": "/data/ncd?ncdid=373&ncdver=1",
+            "display_id": "30.3.3",
+            "section_key": "indications_limitations",
+            "section_heading": "Indications and Limitations",
+            "document_version": 1
+          },
+          "distance": 0.0861859917640686,
+          "rerank_score": 0.9923336505889893
+        },
+        {
+          "chunk_id": "373:1:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective for services performed on or after January 21, 2020, CMS will cover acupuncture for Medicare patients with chronic Lower Back Pain (cLBP). Up to 12 visits in 90 days are covered for Medicare beneficiaries under the following circumstance:\n- For the purpose of this decision, cLBP is defined as:\n- Lasting 12 weeks or longer;\n- nonspecific, in that it has no identifiable systemic cause (i.e., not associated with metastatic, inflammatory, infectious, etc.disease);\n- not associated with surgery; and,\n- not associated with pregnancy.\n- An additional 8 sessions will be covered for those patients demonstrating an improvement.\n- No more than 20 acupuncture treatments may be administered annually\n- Treatment must be discontinued if the patient is not improving or is regressing.\nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish acupuncture in accordance with applicable state requirements.",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "document_type": "NCD",
+            "document_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+            "document_id": "373",
+            "source_url": "/data/ncd?ncdid=373&ncdver=1",
+            "effective_date": "01/21/2020",
+            "display_id": "30.3.3",
+            "jurisdiction": "NATIONAL",
+            "document_version": 1,
+            "section_heading": "Indications and Limitations",
+            "chunk_index": 0
+          },
+          "distance": 0.11596852540969849,
+          "rerank_score": 0.9485411047935486
+        },
+        {
+          "chunk_id": "11:2:revision_history:0",
+          "content": "05/2020 - The purpose of this change request is to inform MACs that CMS will cover acupuncture for chronic low back pain (cLBP) effective for claims with dates of service on and after January 21, 2020. ( TN 10128 ) (CR11755)",
+          "metadata": {
+            "effective_date": "01/21/2020",
+            "section_key": "revision_history",
+            "effective_end_date": "N/A",
+            "jurisdiction": "NATIONAL",
+            "source_url": "/data/ncd?ncdid=11&ncdver=2",
+            "section_heading": "Revision History",
+            "document_type": "NCD",
+            "document_version": 2,
+            "document_id": "11",
+            "chunk_index": 0,
+            "document_title": "Acupuncture",
+            "display_id": "30.3"
+          },
+          "distance": 0.12687373161315918,
+          "rerank_score": 0.6977730393409729
+        }
+      ]
+    },
+    {
+      "id": "NCD-08",
+      "question": "Is acupuncture covered for fibromyalgia or osteoarthritis?",
+      "expected_chunk_ids": [
+        "283:2:indications_limitations:0",
+        "284:2:indications_limitations:0",
+        "284:2:revision_history:0"
+      ],
+      "expected_answer": "No. Both are nationally non-covered. CMS found no convincing evidence of benefit, effective April 16, 2004.",
+      "retrieved_chunk_ids": [
+        "284:2:indications_limitations:0",
+        "283:2:indications_limitations:0",
+        "40300:8:summary_of_evidence:109"
+      ],
+      "retrieved_grades": [
+        2,
+        2,
+        0
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.9072836011519267,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "284:2:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nN/A for acupuncture for osteoarthritis.\nC. Nationally Non-Covered Indications\nEffective for claims with dates of service on and after April 16, 2004, after careful reconsideration of its initial non-coverage determination for acupuncture, the Centers for Medicare & Medicaid Services (CMS) concludes that there is no convincing evidence for the use of acupuncture for pain relief in patients with osteoarthritis. Study design flaws presently prohibit assessing acupuncture’s utility for improving health outcomes. Accordingly, CMS determines that acupuncture is not considered reasonable and necessary for the treatment of osteoarthritis within the meaning of §1862(a)(1) of the Social Security Act, and the national non-coverage determination for acupuncture for osteoarthritis continues.\nD. Other\nN/A\n(This NCD last reviewed April 2004.)",
+          "metadata": {
+            "document_id": "284",
+            "document_type": "NCD",
+            "document_title": "Acupuncture for Osteoarthritis",
+            "source_url": "/data/ncd?ncdid=284&ncdver=2",
+            "section_key": "indications_limitations",
+            "effective_date": "01/21/2020",
+            "effective_end_date": "N/A",
+            "document_version": 2,
+            "display_id": "30.3.2",
+            "jurisdiction": "NATIONAL",
+            "section_heading": "Indications and Limitations",
+            "chunk_index": 0
+          },
+          "distance": 0.1287628412246704,
+          "rerank_score": 0.9403138160705566
+        },
+        {
+          "chunk_id": "283:2:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nN/A for acupuncture for fibromyalgia.\nC. Nationally Non-Covered Indications\nEffective for claims with dates of service on and after April 16, 2004, after careful reconsideration of its initial non-coverage determination for acupuncture, the Centers for Medicare & Medicaid Services (CMS) concludes that there is no convincing evidence for the use of acupuncture for pain relief in patients with fibromyalgia. Study design flaws presently prohibit assessing acupuncture’s utility for improving health outcomes. Accordingly, CMS determines that acupuncture is not considered reasonable and necessary for the treatment of fibromyalgia within the meaning of §1862(a)(1) of the Social Security Act, and the national non-coverage determination for acupuncture for fibromyalgia continues.\nD. Other\nN/A\n(This NCD last reviewed April 2004.)",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=283&ncdver=2",
+            "document_type": "NCD",
+            "document_id": "283",
+            "display_id": "30.3.1",
+            "document_title": "Acupuncture for Fibromyalgia",
+            "section_heading": "Indications and Limitations",
+            "document_version": 2,
+            "jurisdiction": "NATIONAL",
+            "effective_date": "01/21/2020",
+            "chunk_index": 0
+          },
+          "distance": 0.1303567886352539,
+          "rerank_score": 0.9229495525360107
+        },
+        {
+          "chunk_id": "40300:8:summary_of_evidence:109",
+          "content": "-\nMeasures with moderate recommendations, derived from 2 or more moderate quality studies or a single high-quality study, include weight loss, canes or braces, neuromuscular training, and IA corticosteroid injection.\n-\nMeasures with limited recommendations based on low-quality evidence include dietary supplements, manual therapy, massage, acupuncture, pulsed electromagnetic field therapy, extracorporeal shockwave, PRP injections, and denervation.\nRecommendations against HA injection, lateral wedge insoles, and oral narcotics.\nThe authors state there are 19 high-quality studies and 6 moderate level supporting IAI of corticosteroids, with the duration of benefit limited to 3 months.\nOsteoarthritis Research Society International (OARSI) Guidelines58\nRecommendations use the GRADE methodology and include:\n-\nConservative measures, including both pharmacologic and nonpharmacologic, received a strong recommendation.",
+          "metadata": {
+            "document_id": "40300",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "state_id": 39,
+            "chunk_index": 109,
+            "section_heading": "Summary of Evidence",
+            "document_type": "LCD",
+            "document_version": 8,
+            "section_key": "summary_of_evidence",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "effective_date": "10/25/2026",
+            "jurisdiction": "LOCAL"
+          },
+          "distance": 0.1757214069366455,
+          "rerank_score": 0.2887327969074249
+        }
+      ]
+    },
+    {
+      "id": "NCD-09",
+      "question": "Under what conditions can Medicare cover an adult liver transplant for hepatocellular carcinoma?",
+      "expected_chunk_ids": [
+        "70:3:indications_limitations:0",
+        "70:3:indications_limitations:1",
+        "70:3:indications_limitations:3"
+      ],
+      "expected_answer": "The patient is not a candidate for subtotal liver resection, the tumor is 5 cm or less, there is no macrovascular involvement, there is no identifiable extrahepatic spread, and the transplant is performed at a CMS-approved facility.",
+      "retrieved_chunk_ids": [
+        "70:3:indications_limitations:0",
+        "70:3:revision_history:15",
+        "70:3:indications_limitations:1"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        2
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8344475896326595,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "70:3:indications_limitations:0",
+          "content": "B. Nationally Covered Indications\nEffective July 15, 1996, adult liver transplantation when performed on beneficiaries with end- stage liver disease other than hepatitis B or malignancies is covered under Medicare when performed in a facility which is approved by the Centers for Medicare & Medicaid Services (CMS) as meeting institutional coverage criteria.\nEffective December 10, 1999, adult liver transplantation when performed on beneficiaries with end-stage liver disease other than malignancies is covered under Medicare when performed in a facility which is approved by CMS as meeting institutional coverage criteria.\nEffective September 1, 2001, Medicare covers adult liver transplantation for hepatocellular carcinoma when the following conditions are met:\n- The patient is not a candidate for subtotal liver resection;\n- The patient’s tumor(s) is less than or equal to 5 cm in diameter;\n- There is no macrovascular involvement;",
+          "metadata": {
+            "section_heading": "Indications and Limitations",
+            "document_id": "70",
+            "effective_end_date": "N/A",
+            "document_type": "NCD",
+            "effective_date": "06/21/2012",
+            "document_title": "Adult Liver Transplantation",
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3",
+            "display_id": "260.1",
+            "jurisdiction": "NATIONAL",
+            "document_version": 3,
+            "chunk_index": 0
+          },
+          "distance": 0.08870232105255127,
+          "rerank_score": 0.998957633972168
+        },
+        {
+          "chunk_id": "70:3:revision_history:15",
+          "content": "08/2012 - Effective for claims with dates of service June 21, 2012 and later, contractors may, at their discretion cover adult liver transplantation for patients with extrahepatic unresectable cholangiocarcinoma (CCA), (2) liver metastases due to a neuroendocrine tumor (NET) or (3) hemangioendothelimo (HAE) when furnished in an approved Liver Transplant Center. All other nationally non-covered malignancies continue to remain nationally non-covered. ( TN 146 ) (CR7908)\n03/2006 - Delete coding information. Effective/Implementation date 06/19/2006. ( TN 48 ) (CR4278)\n07/17/2001 - Revised to provide coverage for patients with hepatocellular carcinoma under certain circumstances. Liver transplantation for other forms of malignancies remains noncovered. Effective and implementation dates 09/01/2001. ( TN 142 ) (CR 1738)\n12/1999 - Revised to remove hepatitis B as a noncovered condition. Effective date 12/10/1999 and implementation date 01/17/2000. (TN 121) (CR 1071)",
+          "metadata": {
+            "chunk_index": 15,
+            "document_id": "70",
+            "document_type": "NCD",
+            "document_title": "Adult Liver Transplantation",
+            "display_id": "260.1",
+            "effective_date": "06/21/2012",
+            "jurisdiction": "NATIONAL",
+            "section_key": "revision_history",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3",
+            "document_version": 3,
+            "effective_end_date": "N/A",
+            "section_heading": "Revision History"
+          },
+          "distance": 0.11512362957000732,
+          "rerank_score": 0.9767439365386963
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:1",
+          "content": "- The patient’s tumor(s) is less than or equal to 5 cm in diameter;\n- There is no macrovascular involvement;\n- There is no identifiable extrahepatic spread of tumor to surrounding lymph nodes, lungs, abdominal organs or bone; and,\n- The transplant is furnished in a facility that is approved by CMS as meeting institutional coverage criteria for liver transplants (see 65 FR 15006).\nEffective June 21, 2012, Medicare Adminstrative Contractors acting within their respective jurisdictions may determine coverage of adult liver transplantation for the following malignancies: (1) extrahepatic unresectable cholangiocarcinoma (CCA); (2) liver metastases due to a neuroendocrine tumor (NET); and, (3) hemangioendothelioma (HAE).\n1. Follow-Up Care",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "section_key": "indications_limitations",
+            "document_title": "Adult Liver Transplantation",
+            "display_id": "260.1",
+            "chunk_index": 1,
+            "effective_date": "06/21/2012",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3",
+            "document_type": "NCD",
+            "document_id": "70",
+            "section_heading": "Indications and Limitations",
+            "jurisdiction": "NATIONAL",
+            "document_version": 3
+          },
+          "distance": 0.10200023651123047,
+          "rerank_score": 0.9561965465545654
+        }
+      ]
+    },
+    {
+      "id": "NCD-10",
+      "question": "Which malignancies may MACs cover for adult liver transplant, and which remain excluded?",
+      "expected_chunk_ids": [
+        "70:3:indications_limitations:1",
+        "70:3:indications_limitations:3",
+        "70:3:indications_limitations:0"
+      ],
+      "expected_answer": "Since June 21, 2012, MACs may cover extrahepatic unresectable cholangiocarcinoma, liver metastases from neuroendocrine tumor, and hemangioendothelioma. Other malignancies remain excluded.",
+      "retrieved_chunk_ids": [
+        "70:3:revision_history:15",
+        "70:3:indications_limitations:3",
+        "70:3:indications_limitations:1"
+      ],
+      "retrieved_grades": [
+        0,
+        2,
+        2
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_3": 0.6291344046077069,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "70:3:revision_history:15",
+          "content": "08/2012 - Effective for claims with dates of service June 21, 2012 and later, contractors may, at their discretion cover adult liver transplantation for patients with extrahepatic unresectable cholangiocarcinoma (CCA), (2) liver metastases due to a neuroendocrine tumor (NET) or (3) hemangioendothelimo (HAE) when furnished in an approved Liver Transplant Center. All other nationally non-covered malignancies continue to remain nationally non-covered. ( TN 146 ) (CR7908)\n03/2006 - Delete coding information. Effective/Implementation date 06/19/2006. ( TN 48 ) (CR4278)\n07/17/2001 - Revised to provide coverage for patients with hepatocellular carcinoma under certain circumstances. Liver transplantation for other forms of malignancies remains noncovered. Effective and implementation dates 09/01/2001. ( TN 142 ) (CR 1738)\n12/1999 - Revised to remove hepatitis B as a noncovered condition. Effective date 12/10/1999 and implementation date 01/17/2000. (TN 121) (CR 1071)",
+          "metadata": {
+            "effective_date": "06/21/2012",
+            "document_type": "NCD",
+            "section_key": "revision_history",
+            "effective_end_date": "N/A",
+            "document_title": "Adult Liver Transplantation",
+            "section_heading": "Revision History",
+            "document_id": "70",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3",
+            "display_id": "260.1",
+            "document_version": 3,
+            "jurisdiction": "NATIONAL",
+            "chunk_index": 15
+          },
+          "distance": 0.14396041631698608,
+          "rerank_score": 0.9696230888366699
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:3",
+          "content": "C. Nationally Non-Covered Indications\nAdult liver transplantation for other malignancies remains excluded from coverage.\nD. Other\nCoverage of adult liver transplantation is effective as of the date of the facility’s approval, but for applications received before July 13, 1991, can be effective as early as March 8, 1990. (See 56 FR 15006 dated April 12, 1991.)\n(This NCD last reviewed June 2012.)",
+          "metadata": {
+            "effective_date": "06/21/2012",
+            "document_id": "70",
+            "document_title": "Adult Liver Transplantation",
+            "section_heading": "Indications and Limitations",
+            "chunk_index": 3,
+            "jurisdiction": "NATIONAL",
+            "document_type": "NCD",
+            "effective_end_date": "N/A",
+            "display_id": "260.1",
+            "document_version": 3,
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3"
+          },
+          "distance": 0.14337158203125,
+          "rerank_score": 0.9617784023284912
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:1",
+          "content": "- The patient’s tumor(s) is less than or equal to 5 cm in diameter;\n- There is no macrovascular involvement;\n- There is no identifiable extrahepatic spread of tumor to surrounding lymph nodes, lungs, abdominal organs or bone; and,\n- The transplant is furnished in a facility that is approved by CMS as meeting institutional coverage criteria for liver transplants (see 65 FR 15006).\nEffective June 21, 2012, Medicare Adminstrative Contractors acting within their respective jurisdictions may determine coverage of adult liver transplantation for the following malignancies: (1) extrahepatic unresectable cholangiocarcinoma (CCA); (2) liver metastases due to a neuroendocrine tumor (NET); and, (3) hemangioendothelioma (HAE).\n1. Follow-Up Care",
+          "metadata": {
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=70&ncdver=3",
+            "effective_end_date": "N/A",
+            "document_type": "NCD",
+            "display_id": "260.1",
+            "jurisdiction": "NATIONAL",
+            "document_id": "70",
+            "section_heading": "Indications and Limitations",
+            "chunk_index": 1,
+            "document_version": 3,
+            "document_title": "Adult Liver Transplantation",
+            "effective_date": "06/21/2012"
+          },
+          "distance": 0.1297593116760254,
+          "rerank_score": 0.9518585205078125
+        }
+      ]
+    },
+    {
+      "id": "NCD-11",
+      "question": "What must be true before Medicare covers an air-fluidized bed for a pressure sore?",
+      "expected_chunk_ids": [
+        "228:1:indications_limitations:0",
+        "228:1:indications_limitations:1",
+        "228:1:indications_limitations:3"
+      ],
+      "expected_answer": "A stage 3 or 4 pressure sore; the patient is bedridden or chair-bound; institutionalization would otherwise be required; and a physician has ordered it after at least one month of conservative treatment without progression.",
+      "retrieved_chunk_ids": [
+        "228:1:indications_limitations:0",
+        "228:1:indications_limitations:5",
+        "228:1:revision_history:0"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.5562983930884396,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "228:1:indications_limitations:0",
+          "content": "Air fluidized beds are covered for services rendered on or after: July 30, 1990.\nMedicare payment for home use of the air-fluidized bed for treatment of pressure sores can be made if such use is reasonable and necessary for the individual patient.\nA decision that use of an air-fluidized bed is reasonable and necessary requires that:\n- The patient has a stage 3 (full thickness tissue loss) or stage 4 (deep tissue destruction) pressure sore;\n- The patient is bedridden or chair bound as a result of severely limited mobility;\n- In the absence of an air-fluidized bed, the patient would require institutionalization;",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "jurisdiction": "NATIONAL",
+            "source_url": "/data/ncd?ncdid=228&ncdver=1",
+            "section_heading": "Indications and Limitations",
+            "document_type": "NCD",
+            "document_version": 1,
+            "chunk_index": 0,
+            "section_key": "indications_limitations",
+            "effective_date": "11/01/2000",
+            "document_title": "Air-Fluidized Bed",
+            "display_id": "280.8",
+            "document_id": "228"
+          },
+          "distance": 0.07208520174026489,
+          "rerank_score": 0.9616498351097107
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:5",
+          "content": "- Electrical system is insufficient for the anticipated increase in energy consumption; or\n- Other known contraindications exist.\nCoverage of an air-fluidized bed is limited to the equipment itself. Payment for this covered item may only be made if the written order from the attending physician is furnished to the supplier prior to the delivery of the equipment. Payment is not included for the caregiver or for architectural adjustments such as electrical or structural improvement.",
+          "metadata": {
+            "document_version": 1,
+            "section_key": "indications_limitations",
+            "section_heading": "Indications and Limitations",
+            "display_id": "280.8",
+            "effective_end_date": "N/A",
+            "document_id": "228",
+            "document_type": "NCD",
+            "jurisdiction": "NATIONAL",
+            "document_title": "Air-Fluidized Bed",
+            "chunk_index": 5,
+            "effective_date": "11/01/2000",
+            "source_url": "/data/ncd?ncdid=228&ncdver=1"
+          },
+          "distance": 0.14083057641983032,
+          "rerank_score": 0.48551928997039795
+        },
+        {
+          "chunk_id": "228:1:revision_history:0",
+          "content": "10/2000 - Defined what is meant by conservative treatment that must be tried before a patient can qualify for coverage of an air-fluidized bed. Effective and implementaiton dates 11/01/2000. ( TN 128 ) (CR 1294)\n01/1992 - Clarified that use is noncoverage when patient requires treatment with wet soaks or moist wound dressings that are not protected with an impervious covering such as plastic wrap or other occlusive material. Effective date NA. (TN 55)\n07/1990 - Permitted coverage for home use under special circumstances for beneficiaries who meet specific selection criteria. Effective date 07/30/1990. (TN 44)",
+          "metadata": {
+            "display_id": "280.8",
+            "document_type": "NCD",
+            "document_id": "228",
+            "section_key": "revision_history",
+            "document_version": 1,
+            "effective_date": "11/01/2000",
+            "effective_end_date": "N/A",
+            "jurisdiction": "NATIONAL",
+            "chunk_index": 0,
+            "source_url": "/data/ncd?ncdid=228&ncdver=1",
+            "document_title": "Air-Fluidized Bed",
+            "section_heading": "Revision History"
+          },
+          "distance": 0.14594441652297974,
+          "rerank_score": 0.4743276536464691
+        }
+      ]
+    },
+    {
+      "id": "NCD-12",
+      "question": "When is home use of an air-fluidized bed not covered?",
+      "expected_chunk_ids": [
+        "228:1:indications_limitations:4",
+        "228:1:indications_limitations:5"
+      ],
+      "expected_answer": "When the patient has coexisting pulmonary disease, needs wet soaks or moist dressings without an occlusive covering, has a caregiver who is unwilling or unable to provide care, has inadequate structural support or electrical capacity, or has other known contraindications.",
+      "retrieved_chunk_ids": [
+        "228:1:indications_limitations:4",
+        "228:1:indications_limitations:0",
+        "228:1:indications_limitations:2"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "228:1:indications_limitations:4",
+          "content": "- Maintenance of a clean, moist bed of granulation tissue with appropriate moist dressings protected by an occlusive covering, while the wound heals.\nHome use of the air-fluidized bed is not covered under any of the following circumstances:\n- The patient has coexisting pulmonary disease (the lack of firm back support makes coughing ineffective and dry air inhalation thickens pulmonary secretions);\n- The patient requires treatment with wet soaks or moist wound dressings that are not protected with an impervious covering such as plastic wrap or other occlusive material;\n- The caregiver is unwilling or unable to provide the type of care required by the patient on an air-fluidized bed;\n- Structural support is inadequate to support the weight of the air-fluidized bed system (it generally weighs 1600 pounds or more);\n- Electrical system is insufficient for the anticipated increase in energy consumption; or\n- Other known contraindications exist.",
+          "metadata": {
+            "effective_end_date": "N/A",
+            "document_version": 1,
+            "jurisdiction": "NATIONAL",
+            "document_id": "228",
+            "document_title": "Air-Fluidized Bed",
+            "source_url": "/data/ncd?ncdid=228&ncdver=1",
+            "section_heading": "Indications and Limitations",
+            "section_key": "indications_limitations",
+            "document_type": "NCD",
+            "effective_date": "11/01/2000",
+            "chunk_index": 4,
+            "display_id": "280.8"
+          },
+          "distance": 0.11518615484237671,
+          "rerank_score": 0.9989321827888489
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:0",
+          "content": "Air fluidized beds are covered for services rendered on or after: July 30, 1990.\nMedicare payment for home use of the air-fluidized bed for treatment of pressure sores can be made if such use is reasonable and necessary for the individual patient.\nA decision that use of an air-fluidized bed is reasonable and necessary requires that:\n- The patient has a stage 3 (full thickness tissue loss) or stage 4 (deep tissue destruction) pressure sore;\n- The patient is bedridden or chair bound as a result of severely limited mobility;\n- In the absence of an air-fluidized bed, the patient would require institutionalization;",
+          "metadata": {
+            "document_version": 1,
+            "effective_date": "11/01/2000",
+            "document_type": "NCD",
+            "section_key": "indications_limitations",
+            "jurisdiction": "NATIONAL",
+            "effective_end_date": "N/A",
+            "document_id": "228",
+            "section_heading": "Indications and Limitations",
+            "display_id": "280.8",
+            "chunk_index": 0,
+            "source_url": "/data/ncd?ncdid=228&ncdver=1",
+            "document_title": "Air-Fluidized Bed"
+          },
+          "distance": 0.09932661056518555,
+          "rerank_score": 0.9482186436653137
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:2",
+          "content": "- Use of wet-to-dry dressings for wound debridement, begun during the period of conservative treatment and which continue beyond 30 days, will not preclude coverage of air-fluidized bed. Should additional debridement again become necessary, while a patient is using an air-fluidized bed (after the first 30-day course of conservative treatment) that will not cause the air-fluidized bed to become non-covered. In all instances documentation verifying the continued need for the bed must be available.\n- A trained adult caregiver is available to assist the patient with activities of daily living, fluid balance, dry skin care, repositioning, recognition and management of altered mental status, dietary needs, prescribed treatments, and management and support of the air-fluidized bed system and its problems such as leakage;\n- A physician directs the home treatment regimen, and reevaluates and recertifies the need for the air-fluidized bed on a monthly basis; and",
+          "metadata": {
+            "document_title": "Air-Fluidized Bed",
+            "effective_end_date": "N/A",
+            "display_id": "280.8",
+            "document_type": "NCD",
+            "chunk_index": 2,
+            "document_version": 1,
+            "section_heading": "Indications and Limitations",
+            "section_key": "indications_limitations",
+            "source_url": "/data/ncd?ncdid=228&ncdver=1",
+            "jurisdiction": "NATIONAL",
+            "effective_date": "11/01/2000",
+            "document_id": "228"
+          },
+          "distance": 0.12793749570846558,
+          "rerank_score": 0.9413508176803589
+        }
+      ]
+    },
+    {
+      "id": "LCD-01",
+      "question": "Which external infusion pump codes are covered for which indications?",
+      "expected_chunk_ids": [
+        "33794:180:indication:2",
+        "33794:180:indication:22"
+      ],
+      "expected_answer": "E0779, E0780, E0781, E0788, and E0791 are covered for indications I-III, V(A)-V(D), V(F), V(G), V(I), and V(J). Other pumps fall under IV, V(E), and V(H).",
+      "retrieved_chunk_ids": [
+        "33794:180:indication:2",
+        "33794:180:indication:22",
+        "33794:180:indication:24"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 1.0,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33794:180:indication:2",
+          "content": "Payment may be made for supplies that are necessary for the effective use of durable medical equipment. Such supplies include those drugs and biologicals which must be put directly into the equipment in order to achieve the therapeutic benefit of the durable medical equipment or to assure the proper functioning of the equipment. However, the coverage of such drugs or biologicals does not preclude the need for a determination that the drug or biological itself is reasonable and necessary for treatment of the illness or injury or to improve the functioning of a malformed body member.\nAn external infusion pump is covered for the following indications (I-V):\nAn infusion pump described by codes E0779, E0780, E0781, E0788, or E0791 is covered for indications I – III, V(A) – V(D), V(F), V(G), V(I) and/or V(J). Coverage of other pumps is addressed under indications IV, V(E), and V(H).\n- Administration of deferoxamine for the treatment of chronic iron overload.",
+          "metadata": {
+            "document_type": "LCD",
+            "effective_date": "10/01/2026",
+            "jurisdiction": "LOCAL",
+            "document_version": 180,
+            "document_id": "33794",
+            "state_id": 39,
+            "chunk_index": 2,
+            "section_heading": "Indications",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "section_key": "indication",
+            "document_title": "External Infusion Pumps"
+          },
+          "distance": 0.12105333805084229,
+          "rerank_score": 0.9959253072738647
+        },
+        {
+          "chunk_id": "33794:180:indication:22",
+          "content": "GENERAL\nExternal infusion pumps and related drugs and supplies will be denied as not reasonable and necessary when the criteria described by indication (I), (II), (III), (IV) or (V) are not met.\nWhen an infusion pump is covered, the drug necessitating the use of the pump and necessary supplies are also covered. When a pump has been purchased by the Medicare program, other insurer, the beneficiary, or the rental cap has been reached, the drug necessitating the use of the pump and supplies are covered as long as the coverage criteria for the pump are met.\nAn external infusion pump and related drugs and supplies will be denied as not reasonable and necessary in the home setting for the treatment of thromboembolic disease and/or pulmonary embolism by heparin infusion.\nAn infusion controller device (E1399) is not reasonable and necessary.",
+          "metadata": {
+            "effective_date": "10/01/2026",
+            "jurisdiction": "LOCAL",
+            "section_key": "indication",
+            "state_id": 39,
+            "document_id": "33794",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "document_version": 180,
+            "section_heading": "Indications",
+            "chunk_index": 22,
+            "document_title": "External Infusion Pumps",
+            "document_type": "LCD"
+          },
+          "distance": 0.1362220048904419,
+          "rerank_score": 0.9810793399810791
+        },
+        {
+          "chunk_id": "33794:180:indication:24",
+          "content": "Supplies used with an external infusion pump, A4222 and K0552 or supplies used with an insulin infusion pump (A4225) are covered during the period of covered use of an infusion pump. Allowance is based on the number of cassettes or bags (A4222) prepared or syringes (A4225, K0552) used. For intermittent infusions, no more than one cassette or bag is covered for each dose of drug. For continuous infusion, the concentration of the drug and the size of the cassette, bag, or syringe should be maximized to result in the fewest cassettes, bags, or syringes in keeping with good pharmacologic and medical practice.\nClaims with dates of service on or after January 01, 2017 for supply HCPCS codes A4224 and A4225 used with an external infusion pump other than HCPCS code E0784 will be denied as incorrect coding.",
+          "metadata": {
+            "document_version": 180,
+            "section_key": "indication",
+            "document_title": "External Infusion Pumps",
+            "section_heading": "Indications",
+            "state_id": 39,
+            "document_id": "33794",
+            "jurisdiction": "LOCAL",
+            "chunk_index": 24,
+            "effective_date": "10/01/2026",
+            "document_type": "LCD",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+          },
+          "distance": 0.12172466516494751,
+          "rerank_score": 0.95907062292099
+        }
+      ]
+    },
+    {
+      "id": "LCD-02",
+      "question": "How often must a beneficiary on continuous subcutaneous insulin be evaluated to keep coverage?",
+      "expected_chunk_ids": [
+        "33794:180:indication:7",
+        "33794:180:indication:6"
+      ],
+      "expected_answer": "At least every 3 months.",
+      "retrieved_chunk_ids": [
+        "33794:180:indication:7",
+        "52507:164:description:5",
+        "33794:180:indication:3"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33794:180:indication:7",
+          "content": "Continued coverage of an external insulin pump and supplies requires that the beneficiary be seen and evaluated by the treating practitioner at least every 3 months. In addition, the external insulin infusion pump must be ordered and follow-up care rendered by a practitioner who manages multiple beneficiaries on continuous subcutaneous insulin infusion therapy and who works closely with a team including nurses, diabetic educators, and dieticians who are knowledgeable in the use of continuous subcutaneous insulin infusion therapy.\nSubcutaneous insulin is administered using ambulatory infusion pump E0784. Claims for usage of infusion pumps other than E0784 will be denied as not reasonable and necessary.",
+          "metadata": {
+            "section_key": "indication",
+            "document_version": 180,
+            "chunk_index": 7,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "document_id": "33794",
+            "document_type": "LCD",
+            "section_heading": "Indications",
+            "effective_date": "10/01/2026",
+            "jurisdiction": "LOCAL",
+            "document_title": "External Infusion Pumps",
+            "state_id": 39
+          },
+          "distance": 0.09011733531951904,
+          "rerank_score": 0.9927914142608643
+        },
+        {
+          "chunk_id": "52507:164:description:5",
+          "content": "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS\nCoverage of an external infusion pump for the administration of continuous subcutaneous insulin as outlined in the related LCD’s “Coverage Indications, Limitations, and/or Medical” section under criteria IV. C. and D. requires a frequency of glucose self-testing an average of at least 4 times per day. A beneficiary using a continuous glucose monitor (CGM) is inherently testing more than the 4 times per day glucose monitoring requirement. Documentation of the use of a CGM device in the beneficiary’s medical records would meet the testing requirement in the External Infusion Pump LCD.\nIn addition to policy specific documentation requirements, there are general documentation requirements that are applicable to all DMEPOS policies. These general requirements are located in the DOCUMENTATION REQUIREMENTS section of the LCD.",
+          "metadata": {
+            "document_id": "52507",
+            "chunk_index": 5,
+            "effective_date": "10/01/2026",
+            "section_heading": "Description",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164",
+            "jurisdiction": "LOCAL",
+            "document_type": "ARTICLE",
+            "state_id": 39,
+            "document_version": 164,
+            "document_title": "External Infusion Pumps - Policy Article",
+            "section_key": "description"
+          },
+          "distance": 0.14331161975860596,
+          "rerank_score": 0.7197480797767639
+        },
+        {
+          "chunk_id": "33794:180:indication:3",
+          "content": "- Administration of deferoxamine for the treatment of chronic iron overload.\n- Administration of chemotherapy for the treatment of primary hepatocellular carcinoma or colorectal cancer where this disease is unresectable or where the beneficiary refuses surgical excision of the tumor. Anticancer chemotherapy drugs used in these conditions are not required to meet the criteria described by indication V, situation A.\n- Administration of morphine when used in the treatment of intractable pain caused by cancer.\n- Administration of continuous subcutaneous insulin for the treatment of diabetes mellitus (Refer to the ICD-10 code list in the LCD-related Policy Article for applicable diagnoses.) if criterion A or B is met and if criterion C or D is met:\n- C-peptide testing requirement – must meet criterion 1 or 2 and criterion 3:\n- C-peptide level is less than or equal to 110 percent of the lower limit of normal of the laboratory's measurement method.",
+          "metadata": {
+            "chunk_index": 3,
+            "document_version": 180,
+            "section_key": "indication",
+            "effective_date": "10/01/2026",
+            "document_type": "LCD",
+            "section_heading": "Indications",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "jurisdiction": "LOCAL",
+            "document_id": "33794",
+            "state_id": 39,
+            "document_title": "External Infusion Pumps"
+          },
+          "distance": 0.1567109227180481,
+          "rerank_score": 0.041166067123413086
+        }
+      ]
+    },
+    {
+      "id": "LCD-03",
+      "question": "What are the minimum criteria for an external insulin pump?",
+      "expected_chunk_ids": [
+        "33794:180:indication:4",
+        "33794:180:indication:5",
+        "33794:180:indication:6"
+      ],
+      "expected_answer": "At least 3 injections per day for 6 months before pump start, with glucose self-testing averaging 4 or more times per day over the prior 2 months, plus one qualifying criterion (HbA1c above 7%, recurring hypoglycemia, wide pre-meal fluctuations, dawn phenomenon above 200 mg/dL, or severe glycemic excursions), along with the C-peptide and autoantibody requirements.",
+      "retrieved_chunk_ids": [
+        "33794:180:indication:6",
+        "52507:164:description:5",
+        "33794:180:indication:8"
+      ],
+      "retrieved_grades": [
+        1,
+        0,
+        0
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.18543279769614657,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "33794:180:indication:6",
+          "content": "- Dawn phenomenon with fasting blood sugars frequently exceeding 200 mg/dL\n- History of severe glycemic excursions\n- The beneficiary has been on an external insulin infusion pump prior to enrollment in Medicare and has documented frequency of glucose self-testing an average of at least 4 times per day during the month prior to Medicare enrollment.\nIf criterion A or B is not met, the pump and related accessories, supplies, and insulin will be denied as not reasonable and necessary. If criterion C or D is not met, the pump and related accessories, supplies, and insulin will be denied as not reasonable and necessary.",
+          "metadata": {
+            "document_type": "LCD",
+            "effective_date": "10/01/2026",
+            "state_id": 39,
+            "document_version": 180,
+            "document_id": "33794",
+            "section_heading": "Indications",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "jurisdiction": "LOCAL",
+            "chunk_index": 6,
+            "section_key": "indication",
+            "document_title": "External Infusion Pumps"
+          },
+          "distance": 0.13440269231796265,
+          "rerank_score": 0.8772073984146118
+        },
+        {
+          "chunk_id": "52507:164:description:5",
+          "content": "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS\nCoverage of an external infusion pump for the administration of continuous subcutaneous insulin as outlined in the related LCD’s “Coverage Indications, Limitations, and/or Medical” section under criteria IV. C. and D. requires a frequency of glucose self-testing an average of at least 4 times per day. A beneficiary using a continuous glucose monitor (CGM) is inherently testing more than the 4 times per day glucose monitoring requirement. Documentation of the use of a CGM device in the beneficiary’s medical records would meet the testing requirement in the External Infusion Pump LCD.\nIn addition to policy specific documentation requirements, there are general documentation requirements that are applicable to all DMEPOS policies. These general requirements are located in the DOCUMENTATION REQUIREMENTS section of the LCD.",
+          "metadata": {
+            "chunk_index": 5,
+            "effective_date": "10/01/2026",
+            "document_title": "External Infusion Pumps - Policy Article",
+            "section_heading": "Description",
+            "document_id": "52507",
+            "document_type": "ARTICLE",
+            "document_version": 164,
+            "section_key": "description",
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164",
+            "state_id": 39
+          },
+          "distance": 0.11822474002838135,
+          "rerank_score": 0.8747102618217468
+        },
+        {
+          "chunk_id": "33794:180:indication:8",
+          "content": "The HCPCS code combination of E0784 plus E2103 is used to describe external ambulatory insulin infusion pumps that incorporate dose rate adjustment using non-adjunctive continuous glucose sensing. Coverage for this HCPCS code combination is only met if the beneficiary meets all of the coverage criteria for insulin pumps outlined in this policy and all criteria for CGMs as outlined in the Glucose Monitors LCD (L33822).\nFor claims with dates of service on or after April 1, 2022, the HCPCS code combination of E0784 plus E2102 is used to describe external ambulatory insulin infusion pumps with integrated adjunctive continuous glucose monitor receiver functionality. Coverage for this HCPCS code combination is only met if the beneficiary meets all of the coverage criteria for insulin pumps outlined in this policy and all criteria for CGMs as outlined in the Glucose Monitors LCD (L33822).",
+          "metadata": {
+            "effective_date": "10/01/2026",
+            "section_key": "indication",
+            "document_version": 180,
+            "state_id": 39,
+            "document_id": "33794",
+            "section_heading": "Indications",
+            "document_title": "External Infusion Pumps",
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "chunk_index": 8
+          },
+          "distance": 0.13765358924865723,
+          "rerank_score": 0.8534811735153198
+        }
+      ]
+    },
+    {
+      "id": "LCD-04",
+      "question": "Can a supplier ship a 3-month supply of insulin pump supplies automatically on a schedule?",
+      "expected_chunk_ids": [
+        "33794:180:indication:30",
+        "33794:180:indication:31",
+        "33794:180:indication:29"
+      ],
+      "expected_answer": "No. The supplier must contact the beneficiary and document an affirmative response before each refill, no sooner than 30 days before the supply ends. Delivery may occur no sooner than 10 days before the expected end. Supply may not exceed 3 months at a time.",
+      "retrieved_chunk_ids": [
+        "52507:164:description:9",
+        "33794:180:indication:7",
+        "33794:180:indication:30"
+      ],
+      "retrieved_grades": [
+        0,
+        0,
+        2
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "ndcg_at_3": 0.2781491965442198,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "52507:164:description:9",
+          "content": "- For a one-month or less supply of insulin, JK modifier must be added to HCPCS codes J1811, J1813 or J1817\n- For a three-month supply of insulin, JL modifier must be added to HCPCS codes J1811, J1813 or J1817\nEffective for claims with dates of service on or after July 1, 2023, a beneficiary’s coinsurance for a month’s supply of insulin (J1811, J1813 or J1817) furnished through an external insulin infusion pump (E0784) is not to exceed $35. In order to ensure beneficiaries are not charged more than the $35 maximum allowed for the month of July 2023, suppliers must not bill a three-month supply of insulin (J1817) between May 1, 2023 and June 30, 2023.\nFor claims with dates of service in May or June 2023, suppliers must only bill a one-month supply of insulin (J1817) and append the JK modifier. Claims with dates of service in May or June 2023 with the JL modifier appended will be returned as unprocessable.\nJW AND JZ MODIFIERS",
+          "metadata": {
+            "effective_date": "10/01/2026",
+            "document_id": "52507",
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164",
+            "state_id": 39,
+            "section_heading": "Description",
+            "chunk_index": 9,
+            "section_key": "description",
+            "document_title": "External Infusion Pumps - Policy Article",
+            "document_version": 164,
+            "document_type": "ARTICLE"
+          },
+          "distance": 0.14642107486724854,
+          "rerank_score": 0.6234541535377502
+        },
+        {
+          "chunk_id": "33794:180:indication:7",
+          "content": "Continued coverage of an external insulin pump and supplies requires that the beneficiary be seen and evaluated by the treating practitioner at least every 3 months. In addition, the external insulin infusion pump must be ordered and follow-up care rendered by a practitioner who manages multiple beneficiaries on continuous subcutaneous insulin infusion therapy and who works closely with a team including nurses, diabetic educators, and dieticians who are knowledgeable in the use of continuous subcutaneous insulin infusion therapy.\nSubcutaneous insulin is administered using ambulatory infusion pump E0784. Claims for usage of infusion pumps other than E0784 will be denied as not reasonable and necessary.",
+          "metadata": {
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "document_type": "LCD",
+            "document_version": 180,
+            "effective_date": "10/01/2026",
+            "section_heading": "Indications",
+            "document_id": "33794",
+            "chunk_index": 7,
+            "section_key": "indication",
+            "document_title": "External Infusion Pumps",
+            "state_id": 39,
+            "jurisdiction": "LOCAL"
+          },
+          "distance": 0.162017822265625,
+          "rerank_score": 0.1810453236103058
+        },
+        {
+          "chunk_id": "33794:180:indication:30",
+          "content": "REFILL REQUIREMENTS\nFor DMEPOS items and supplies provided on a recurring basis, billing must be based on prospective, not retrospective use. For DMEPOS products that are supplied as refills to the original order, suppliers must contact the beneficiary, and document an affirmative response, prior to dispensing the refill and not automatically ship on a pre-determined basis, even if authorized by the beneficiary. This shall be done to ensure that the refilled item remains reasonable and necessary, existing supplies are expected to end, and to confirm any changes or modifications to the order. Contact with the beneficiary or designee regarding refills must take place no sooner than 30 calendar days prior to the expected end of the current supply. For delivery of refills, the supplier must deliver the DMEPOS product no sooner than 10 calendar days prior to the expected end of the current supply. This is regardless of which delivery method is utilized.",
+          "metadata": {
+            "document_title": "External Infusion Pumps",
+            "state_id": 39,
+            "document_version": 180,
+            "section_heading": "Indications",
+            "document_id": "33794",
+            "document_type": "LCD",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "jurisdiction": "LOCAL",
+            "effective_date": "10/01/2026",
+            "chunk_index": 30,
+            "section_key": "indication"
+          },
+          "distance": 0.16404759883880615,
+          "rerank_score": 0.160544291138649
+        }
+      ]
+    },
+    {
+      "id": "LCD-05",
+      "question": "Is an IV pole (E0776) covered with an ambulatory infusion pump?",
+      "expected_chunk_ids": [
+        "33794:180:indication:23",
+        "33794:180:indication:22"
+      ],
+      "expected_answer": "No. It is covered only with a stationary pump (E0791). Billing it with an ambulatory pump is considered not reasonable and necessary.",
+      "retrieved_chunk_ids": [
+        "33794:180:indication:23",
+        "52507:164:description:18",
+        "33794:180:indication:2"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33794:180:indication:23",
+          "content": "An infusion controller device (E1399) is not reasonable and necessary.\nAn IV pole (E0776) is covered only when a stationary infusion pump (E0791) is covered. It is considered not reasonable and necessary if it is billed with an ambulatory infusion pump (E0779, E0780, E0781, E0784, E0788, or K0455).\nSupplies for the maintenance of a parenteral drug infusion catheter (A4221), supplies for the maintenance for an insulin infusion pump (A4224), or supplies for the maintenance of a drug-pump combination (A4228) are covered during the period of covered use of an infusion pump. They are also covered for the weeks in between covered infusion pump use, not to exceed 4 weeks per episode.",
+          "metadata": {
+            "document_id": "33794",
+            "section_key": "indication",
+            "effective_date": "10/01/2026",
+            "jurisdiction": "LOCAL",
+            "document_type": "LCD",
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "document_version": 180,
+            "section_heading": "Indications",
+            "chunk_index": 23,
+            "document_title": "External Infusion Pumps"
+          },
+          "distance": 0.06688123941421509,
+          "rerank_score": 0.9995442032814026
+        },
+        {
+          "chunk_id": "52507:164:description:18",
+          "content": "CODING GUIDELINES\nAn ambulatory infusion pump coded E0781 is an electrical or battery-operated device, which is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate. It is small, portable, and designed to be worn or carried by the beneficiary.\nA stationary infusion pump (E0791) is an electrical device, which serves the same purpose as an ambulatory pump but is larger and typically mounted on a pole.\nA disposable drug delivery system (A4305, A4306, A9274) is a device used to deliver solutions containing injectable drugs that is not reusable, i.e., it is used by a single beneficiary for a limited time and then discarded.\nAn infusion controller (E1399) is an electrical device, which regulates the flow of parenteral solutions under gravity pressure.",
+          "metadata": {
+            "state_id": 39,
+            "section_heading": "Description",
+            "document_type": "ARTICLE",
+            "document_version": 164,
+            "effective_date": "10/01/2026",
+            "jurisdiction": "LOCAL",
+            "document_id": "52507",
+            "section_key": "description",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164",
+            "document_title": "External Infusion Pumps - Policy Article",
+            "chunk_index": 18
+          },
+          "distance": 0.1070290207862854,
+          "rerank_score": 0.7194027304649353
+        },
+        {
+          "chunk_id": "33794:180:indication:2",
+          "content": "Payment may be made for supplies that are necessary for the effective use of durable medical equipment. Such supplies include those drugs and biologicals which must be put directly into the equipment in order to achieve the therapeutic benefit of the durable medical equipment or to assure the proper functioning of the equipment. However, the coverage of such drugs or biologicals does not preclude the need for a determination that the drug or biological itself is reasonable and necessary for treatment of the illness or injury or to improve the functioning of a malformed body member.\nAn external infusion pump is covered for the following indications (I-V):\nAn infusion pump described by codes E0779, E0780, E0781, E0788, or E0791 is covered for indications I – III, V(A) – V(D), V(F), V(G), V(I) and/or V(J). Coverage of other pumps is addressed under indications IV, V(E), and V(H).\n- Administration of deferoxamine for the treatment of chronic iron overload.",
+          "metadata": {
+            "section_key": "indication",
+            "document_id": "33794",
+            "chunk_index": 2,
+            "effective_date": "10/01/2026",
+            "section_heading": "Indications",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180",
+            "document_type": "LCD",
+            "state_id": 39,
+            "jurisdiction": "LOCAL",
+            "document_title": "External Infusion Pumps",
+            "document_version": 180
+          },
+          "distance": 0.1309993863105774,
+          "rerank_score": 0.4856221079826355
+        }
+      ]
+    },
+    {
+      "id": "LCD-06",
+      "question": "When are elevating legrests covered for a wheelchair?",
+      "expected_chunk_ids": [
+        "33792:50:indication:2",
+        "33792:50:indication:1"
+      ],
+      "expected_answer": "When the beneficiary has a musculoskeletal condition or cast or brace that prevents 90-degree knee flexion, has significant lower-extremity edema requiring an elevating legrest, or meets the criteria for a reclining back.",
+      "retrieved_chunk_ids": [
+        "33792:50:indication:2",
+        "33792:50:indication:5",
+        "52504:66:description:20"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33792:50:indication:2",
+          "content": "If these criteria are not met, the item will be denied as not reasonable and necessary.\nARM OF CHAIR:\nAdjustable arm height option (E0973, K0017, K0018, K0020) is covered if the beneficiary requires an arm height that is different from that available using nonadjustable arms and the beneficiary spends at least 2 hours per day in the wheelchair.\nAn arm trough (E2209) is covered if the beneficiary has quadriplegia, hemiplegia, or uncontrolled arm movements.\nFOOTREST/ LEGREST:\nElevating legrests (E0990, K0046, K0047, K0053, K0195) are covered if:\n-\nThe beneficiary has a musculoskeletal condition or the presence of a cast or brace which prevents 90 degree flexion at the knee; or\n-\nThe beneficiary has significant edema of the lower extremities that requires an elevating legrest; or\n-\nThe beneficiary meets the criteria for and has a reclining back on the wheelchair.\nNONSTANDARD SEAT FRAME DIMENSIONS:",
+          "metadata": {
+            "document_version": 50,
+            "effective_date": "12/20/2026",
+            "document_title": "Wheelchair Options/Accessories",
+            "section_heading": "Indications",
+            "chunk_index": 2,
+            "document_type": "LCD",
+            "section_key": "indication",
+            "jurisdiction": "LOCAL",
+            "document_id": "33792",
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50"
+          },
+          "distance": 0.13815683126449585,
+          "rerank_score": 0.9903164505958557
+        },
+        {
+          "chunk_id": "33792:50:indication:5",
+          "content": "The usual maximum frequency of replacement for a lithium-based battery (E2397) is one every 3 years. Only one battery is allowed at any one time.\nPOWER TILT AND/OR RECLINE SEATING SYSTEMS (E1002, E1003, E1004, E1005, E1006, E1007, E1008, E1009, E1010, E1012):\nA power seating system – tilt only, recline only, or combination tilt and recline – with or without power elevating legrests will be covered if criteria 1, 2, and 3 are met and if criterion 4, 5, or 6 is met:\n-\nThe beneficiary meets all the coverage criteria for a power wheelchair described in the Power Mobility Devices LCD; and\n-\nA specialty evaluation that was performed by an LCMP, such as a PT or OT or practitioner who has specific training and experience in rehabilitation wheelchair evaluations of the beneficiary’s seating and positioning needs. The PT, OT, or practitioner may have no financial relationship with the supplier; and\n-",
+          "metadata": {
+            "section_key": "indication",
+            "chunk_index": 5,
+            "jurisdiction": "LOCAL",
+            "document_id": "33792",
+            "document_version": 50,
+            "effective_date": "12/20/2026",
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50",
+            "document_type": "LCD",
+            "document_title": "Wheelchair Options/Accessories",
+            "section_heading": "Indications"
+          },
+          "distance": 0.1585264801979065,
+          "rerank_score": 0.8840458989143372
+        },
+        {
+          "chunk_id": "52504:66:description:20",
+          "content": "FOOTREST/ LEGREST:\nA footbox, E0954, is a padded box designed to position a beneficiary’s foot. This item comes in multiple configurations, i.e., it may be for a single foot or for both feet. Regardless of configuration, the unit of service (UOS) is per foot. E0954 includes both prefabricated and custom fabricated products. The code also includes all mounting hardware.\nElevating legrests that are used with a wheelchair that is purchased or owned by the beneficiary are coded E0990. This code is per legrest. Elevating legrests that are used with a capped rental wheelchair base are coded K0195. This code is per pair of legrests.\nNONSTANDARD SEAT FRAME DIMENSIONS:",
+          "metadata": {
+            "chunk_index": 20,
+            "section_key": "description",
+            "document_id": "52504",
+            "document_version": 66,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66",
+            "document_type": "ARTICLE",
+            "jurisdiction": "LOCAL",
+            "document_title": "Wheelchair Options&sol;Accessories - Policy Article",
+            "state_id": 39,
+            "section_heading": "Description",
+            "effective_date": "12/20/2026"
+          },
+          "distance": 0.14463704824447632,
+          "rerank_score": 0.8497135043144226
+        }
+      ]
+    },
+    {
+      "id": "LCD-07",
+      "question": "What must be documented for a non-complex Group 2 seat elevator power wheelchair (K0830/K0831)?",
+      "expected_chunk_ids": [
+        "33789:49:indication:11",
+        "33789:49:indication:12",
+        "33789:49:indication:10"
+      ],
+      "expected_answer": "The PWC must be the primary means of mobility in the home. The patient must rely on the upper extremities for transfers or reaching, and need at least 50% assistance for transfers or MRADLs. A specialty evaluation by an LCMP and an ATP assessment by a RESNA-certified supplier are required.",
+      "retrieved_chunk_ids": [
+        "52498:68:description:9",
+        "33789:49:indication:12",
+        "52504:66:description:7"
+      ],
+      "retrieved_grades": [
+        0,
+        2,
+        0
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_3": 0.35098520806348704,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "52498:68:description:9",
+          "content": "If documentation of the medical necessity for a non-complex Group 2 seat elevator power wheelchair is requested, contractors must be able to determine that the power seat elevation system is medically reasonable and necessary. Documentation must include a detailed description of the beneficiary’s daily mobility and functional limitations that necessitate a power seat elevation system. This justification should demonstrate that the beneficiary requires substantial assistance (at least 50% of the effort required) to accomplish transfers or to perform one or more mobility-related activities of daily living (MRADLs) as measured on a standardized rating scale (e.g. [not all inclusive] the Functional Independence Measurement [FIM], Section GG of the Medicare Functional Assessment, or the International Classification of Functioning, Disability and Health [ICF] framework).\nSPECIALTY EVALUATION:",
+          "metadata": {
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498&ver=68",
+            "state_id": 39,
+            "document_title": "Power Mobility Devices - Policy Article",
+            "chunk_index": 9,
+            "document_version": 68,
+            "section_heading": "Description",
+            "effective_date": "12/20/2026",
+            "jurisdiction": "LOCAL",
+            "section_key": "description",
+            "document_type": "ARTICLE",
+            "document_id": "52498"
+          },
+          "distance": 0.10048574209213257,
+          "rerank_score": 0.9962888956069946
+        },
+        {
+          "chunk_id": "33789:49:indication:12",
+          "content": "- The beneficiary has had a specialty evaluation that was performed by a licensed/certified medical professional (LCMP), such as a physical therapist (PT) or occupational therapist (OT), or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the wheelchair and its special features including seat elevation (refer to the documentation requirements section). The PT, OT, or practitioner may have no financial relationship with the supplier; and\n- The wheelchair is provided by a supplier that employs a Rehabilitation Engineering and Assistive Technology Society of North America (RESNA)-certified Assistive Technology Professional (ATP) who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary.\nIf a non-complex Group 2 seat elevator PWC is provided and if criteria II(A) – II(G) are not met, it will be denied as not reasonable and necessary.",
+          "metadata": {
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49",
+            "document_id": "33789",
+            "section_heading": "Indications",
+            "document_type": "LCD",
+            "section_key": "indication",
+            "state_id": 39,
+            "jurisdiction": "LOCAL",
+            "chunk_index": 12,
+            "effective_date": "12/20/2026",
+            "document_title": "Power Mobility Devices",
+            "document_version": 49
+          },
+          "distance": 0.12794923782348633,
+          "rerank_score": 0.9742942452430725
+        },
+        {
+          "chunk_id": "52504:66:description:7",
+          "content": "If documentation of the medical necessity for a power seat elevation system added on to a Medicare-covered non-complex power wheelchair is requested, contractors must be able to determine that the power seat elevation system is medically reasonable and necessary. Documentation must include a detailed description of the beneficiary’s daily mobility and functional limitations that necessitate a power seat elevation system. This justification should demonstrate that the beneficiary requires substantial assistance (at least 50% of the effort required) to accomplish transfers or to perform one or more mobility-related activities of daily living (MRADLs) as measured on a standardized assessment scale (e.g. [not all inclusive] the Functional Independence Measurement [FIM], Section GG of the Medicare Functional Assessment, or the International Classification of Functioning, Disability and Health [ICF] framework).\nSPECIALTY EVALUATION:",
+          "metadata": {
+            "state_id": 39,
+            "document_type": "ARTICLE",
+            "chunk_index": 7,
+            "effective_date": "12/20/2026",
+            "section_key": "description",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66",
+            "document_version": 66,
+            "section_heading": "Description",
+            "document_id": "52504",
+            "document_title": "Wheelchair Options&sol;Accessories - Policy Article",
+            "jurisdiction": "LOCAL"
+          },
+          "distance": 0.12836670875549316,
+          "rerank_score": 0.9308372735977173
+        }
+      ]
+    },
+    {
+      "id": "LCD-08",
+      "question": "Does the seat elevation NCD cover non-complex power wheelchairs automatically?",
+      "expected_chunk_ids": [
+        "33792:50:summary_of_evidence:8",
+        "33792:50:summary_of_evidence:9",
+        "33792:50:summary_of_evidence:7"
+      ],
+      "expected_answer": "No. NCD 280.16 covers complex rehabilitative PWCs. It gives DME MACs discretion to determine coverage for seat elevation on non-complex PWCs.",
+      "retrieved_chunk_ids": [
+        "33792:50:indication:7",
+        "33792:50:analysis_of_evidence:7",
+        "33789:49:analysis_of_evidence:7"
+      ],
+      "retrieved_grades": [
+        0,
+        0,
+        0
+      ],
+      "recall_at_3": 0.0,
+      "precision_at_3": 0.0,
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0,
+      "ndcg_at_3": 0.0,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "33792:50:indication:7",
+          "content": "If these criteria are not met, the power seating component(s) will be denied as not reasonable and necessary.\nPOWER SEAT ELEVATION SYSTEM:\nA power seat elevation system (E2298) will be covered if a beneficiary meets the coverage criteria for either a Group 2 single power option or multiple power option power-driven wheelchair, or a Group 3 power-driven wheelchair as described in the Power Mobility Devices LCD and meets the coverage criteria for seat elevation equipment as described in CMS Medicare National Coverage Determinations (NCD) Manual (Pub. 100-03) Chapter 1, Part 4, Section 280.16 Seat Elevation Equipment (Power Operated) on Power Wheelchairs.\nIf all of the above criteria are not met, the power seat elevation system (E2298) will be denied as not reasonable and necessary.",
+          "metadata": {
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50",
+            "document_id": "33792",
+            "section_heading": "Indications",
+            "document_type": "LCD",
+            "section_key": "indication",
+            "state_id": 39,
+            "document_version": 50,
+            "document_title": "Wheelchair Options/Accessories",
+            "effective_date": "12/20/2026",
+            "chunk_index": 7
+          },
+          "distance": 0.10063397884368896,
+          "rerank_score": 0.9287029504776001
+        },
+        {
+          "chunk_id": "33792:50:analysis_of_evidence:7",
+          "content": "Although derived from populations using more complex devices, the underlying biomechanical mechanisms by which seat elevation improves transfer height alignment, reduces required upper extremity force, and enhances reach capability are not specific to wheelchair classification. Therefore, it is reasonable to consider that these functional benefits may be transferable to appropriately selected beneficiaries using non-complex PWCs when similar time spent in wheelchair and physical limitations are present. Non-complex power wheelchairs with seat elevation systems may result in a net health benefit for Medicare beneficiaries with substantial mobility limitations whose primary means of mobility within the home is the power wheelchair and who rely upon their upper extremities for transfers and MRADLs.",
+          "metadata": {
+            "section_heading": "Analysis of Evidence",
+            "document_version": 50,
+            "jurisdiction": "LOCAL",
+            "document_id": "33792",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50",
+            "section_key": "analysis_of_evidence",
+            "document_type": "LCD",
+            "document_title": "Wheelchair Options/Accessories",
+            "state_id": 39,
+            "effective_date": "12/20/2026",
+            "chunk_index": 7
+          },
+          "distance": 0.12146276235580444,
+          "rerank_score": 0.8894264698028564
+        },
+        {
+          "chunk_id": "33789:49:analysis_of_evidence:7",
+          "content": "Although derived from populations using more complex devices, the underlying biomechanical mechanisms by which seat elevation improves transfer height alignment, reduces required upper extremity force, and enhances reach capability are not specific to wheelchair classification. Therefore, it is reasonable to consider that these functional benefits may be transferable to appropriately selected beneficiaries using non-complex PWCs when similar time spent in wheelchair and physical limitations are present. Non-complex power wheelchairs with seat elevation systems may result in a net health benefit for Medicare beneficiaries with substantial mobility limitations whose primary means of mobility within the home is the power wheelchair and who rely upon their upper extremities for transfers and MRADLs.",
+          "metadata": {
+            "state_id": 39,
+            "section_heading": "Analysis of Evidence",
+            "jurisdiction": "LOCAL",
+            "document_version": 49,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49",
+            "section_key": "analysis_of_evidence",
+            "chunk_index": 7,
+            "effective_date": "12/20/2026",
+            "document_id": "33789",
+            "document_type": "LCD",
+            "document_title": "Power Mobility Devices"
+          },
+          "distance": 0.12146276235580444,
+          "rerank_score": 0.8894264698028564
+        }
+      ]
+    },
+    {
+      "id": "LCD-09",
+      "question": "What must be documented for urine-based biomarker testing in microhematuria to be covered?",
+      "expected_chunk_ids": [
+        "40378:38:indication:0",
+        "40378:38:indication:1",
+        "40378:38:indication:2"
+      ],
+      "expected_answer": "Clinical presentation of MH, all other causes ruled out, no urologic malignancy history, intermediate risk per guidelines, no cystoscopy for hematuria in the prior 6 months, counseling with intent to forgo cystoscopy, and no same or similar test in the prior 6 months.",
+      "retrieved_chunk_ids": [
+        "60424:11:description:0",
+        "40378:38:associated_info:0",
+        "40378:38:indication:0"
+      ],
+      "retrieved_grades": [
+        0,
+        0,
+        2
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "ndcg_at_3": 0.2781491965442198,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "60424:11:description:0",
+          "content": "This Billing and Coding Article provides billing and coding guidance for Local Coverage Determination (LCD) L40378, Urine-based Biomarkers in Patients with Microhematuria. Please refer to the LCD for reasonable and necessary requirements.\nCoding Guidance\nNotice: It is not appropriate to bill Medicare for services that are not covered (as described by the entire LCD) as if they are covered. When billing for non-covered services, use the appropriate modifier.\nUtilization Parameters\nConsistent with the LCD, claims for urine-based biomarker testing will be denied if:\n- The patient has undergone cystoscopy for hematuria within the preceding 6 months.\n- The same or similar biomarker testing is done within a 6-month timeframe.\n- In patients who are clinically risk‑stratified as low risk according to applicable specialty society guidelines.\n- In patients who are clinically risk‑stratified as high risk according to applicable specialty society guidelines.\nDocumentation Requirements",
+          "metadata": {
+            "chunk_index": 0,
+            "section_heading": "Description",
+            "jurisdiction": "LOCAL",
+            "document_version": 11,
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11",
+            "section_key": "description",
+            "document_type": "ARTICLE",
+            "document_id": "60424",
+            "document_title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria"
+          },
+          "distance": 0.11140429973602295,
+          "rerank_score": 0.9635094404220581
+        },
+        {
+          "chunk_id": "40378:38:associated_info:0",
+          "content": "Please refer to the related Local Coverage Article: Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria (A60424) for documentation requirements, utilization parameters and all coding information as applicable.",
+          "metadata": {
+            "document_id": "40378",
+            "section_heading": "Associated Information",
+            "document_title": "Urine-based Biomarkers in Patients with Microhematuria",
+            "document_version": 38,
+            "state_id": 39,
+            "section_key": "associated_info",
+            "jurisdiction": "LOCAL",
+            "document_type": "LCD",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38",
+            "chunk_index": 0
+          },
+          "distance": 0.07756727933883667,
+          "rerank_score": 0.8661714196205139
+        },
+        {
+          "chunk_id": "40378:38:indication:0",
+          "content": "Note: Compliance with the provisions in this LCD may be monitored and addressed through post-payment data analysis and subsequent medical review audits.\nCovered Indications\nUrine-based biomarker tests used to aid in risk stratification of patients with MH are considered reasonable and necessary when ALL of the following conditions are met:\n- The patient1:\n- Has a clinical presentation of MH; AND\n- All other potential causes have been ruled out; AND\n- Does not have a current or previous diagnosis of a urothelial or other urologic malignancy; AND\n- Is considered intermediate risk as defined by published guidelines; AND\n- Has not received a cystoscopy for hematuria in the previous 6 months; AND\n- Has been appropriately counseled and intends to forgo a cystoscopy contingent on test results; AND\n- Has not been tested with the same or similar test within the previous 6 months; AND\n- Falls within the intended-use population for which the test was developed and validated.",
+          "metadata": {
+            "document_title": "Urine-based Biomarkers in Patients with Microhematuria",
+            "jurisdiction": "LOCAL",
+            "chunk_index": 0,
+            "document_version": 38,
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38",
+            "document_type": "LCD",
+            "section_heading": "Indications",
+            "section_key": "indication",
+            "document_id": "40378"
+          },
+          "distance": 0.1120252013206482,
+          "rerank_score": 0.8479541540145874
+        }
+      ]
+    },
+    {
+      "id": "LCD-10",
+      "question": "Can urine-based biomarker testing be used for patients classified as high risk?",
+      "expected_chunk_ids": [
+        "40378:38:indication:2",
+        "40378:38:indication:0"
+      ],
+      "expected_answer": "No. High-risk stratification under applicable specialty society guidelines is listed as a limitation.",
+      "retrieved_chunk_ids": [
+        "60424:11:description:1",
+        "40378:38:indication:0",
+        "40378:38:analysis_of_evidence:18"
+      ],
+      "retrieved_grades": [
+        0,
+        1,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_3": 0.17376534287144002,
+      "required_chunk_success": 0,
+      "retrieved_results": [
+        {
+          "chunk_id": "60424:11:description:1",
+          "content": "- In patients who are clinically risk‑stratified as high risk according to applicable specialty society guidelines.\nDocumentation Requirements\n- All documentation must be maintained in the patient's medical record and made available to the contractor upon request.\n- Every page of the record must be legible and include appropriate patient identification information (e.g., complete name, dates of service[s]). The documentation must include the legible signature of the physician or non-physician practitioner responsible for and providing the care to the patient.\n- The submitted medical record must support the use of the selected ICD-10-CM code(s). The submitted CPT/HCPCS code must describe the service performed.\n- Documentation must show that the patient was counseled on urine-based biomarker testing, and the provider elicited patient understanding of how the test result will impact the patient’s condition.",
+          "metadata": {
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11",
+            "document_id": "60424",
+            "section_key": "description",
+            "document_type": "ARTICLE",
+            "state_id": 39,
+            "document_version": 11,
+            "section_heading": "Description",
+            "chunk_index": 1,
+            "document_title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria"
+          },
+          "distance": 0.13005220890045166,
+          "rerank_score": 0.9913374185562134
+        },
+        {
+          "chunk_id": "40378:38:indication:0",
+          "content": "Note: Compliance with the provisions in this LCD may be monitored and addressed through post-payment data analysis and subsequent medical review audits.\nCovered Indications\nUrine-based biomarker tests used to aid in risk stratification of patients with MH are considered reasonable and necessary when ALL of the following conditions are met:\n- The patient1:\n- Has a clinical presentation of MH; AND\n- All other potential causes have been ruled out; AND\n- Does not have a current or previous diagnosis of a urothelial or other urologic malignancy; AND\n- Is considered intermediate risk as defined by published guidelines; AND\n- Has not received a cystoscopy for hematuria in the previous 6 months; AND\n- Has been appropriately counseled and intends to forgo a cystoscopy contingent on test results; AND\n- Has not been tested with the same or similar test within the previous 6 months; AND\n- Falls within the intended-use population for which the test was developed and validated.",
+          "metadata": {
+            "chunk_index": 0,
+            "state_id": 39,
+            "section_key": "indication",
+            "document_type": "LCD",
+            "document_id": "40378",
+            "document_title": "Urine-based Biomarkers in Patients with Microhematuria",
+            "section_heading": "Indications",
+            "jurisdiction": "LOCAL",
+            "document_version": 38,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+          },
+          "distance": 0.1116454005241394,
+          "rerank_score": 0.9892383813858032
+        },
+        {
+          "chunk_id": "40378:38:analysis_of_evidence:18",
+          "content": "Consistent with the 2025 AUA/SUFU Microhematuria Guideline and appraisal of the currently available evidence base, there is insufficient evidence to demonstrate the safety and effectiveness of using UBBs or urine cytology to eliminate the need for cystoscopy in the initial evaluation of high-risk patients. Similarly, while the guideline recognizes a potential role for validated urinary biomarkers in appropriately counseled intermediate-risk MH patients through shared decision-making, it does not support their routine use as adjunctive testing in addition to cystoscopy during the initial evaluation of MH. The additional value of biomarker testing following a negative cystoscopy is likewise unsupported, given the already high negative predictive value of cystoscopy alone.1",
+          "metadata": {
+            "document_id": "40378",
+            "state_id": 39,
+            "document_title": "Urine-based Biomarkers in Patients with Microhematuria",
+            "chunk_index": 18,
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "section_heading": "Analysis of Evidence",
+            "document_version": 38,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38",
+            "section_key": "analysis_of_evidence"
+          },
+          "distance": 0.10145735740661621,
+          "rerank_score": 0.9825751781463623
+        }
+      ]
+    },
+    {
+      "id": "LCD-11",
+      "question": "How many facet joint diagnostic, therapeutic, and radiofrequency sessions are allowed per region in a rolling 12 months?",
+      "expected_chunk_ids": [
+        "34892:130:indication:4",
+        "34892:130:indication:6",
+        "34892:130:indication:7"
+      ],
+      "expected_answer": "Up to 4 diagnostic facet joint sessions and up to 4 therapeutic facet injection sessions per covered spinal region in a rolling 12 months.",
+      "retrieved_chunk_ids": [
+        "34892:130:indication:6",
+        "34892:130:indication:7",
+        "34892:130:indication:4"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        2
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 1.0,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.9514426589871553,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "34892:130:indication:6",
+          "content": "Frequency limitation: For each covered spinal region no more than 4 therapeutic facet joint injection sessions will be reimbursed per rolling 12 months.\nC. Facet Joint Denervation:\nThe thermal radiofrequency destruction of cervical, thoracic, or lumbar paravertebral facet joint (medial branch) nerves is considered medically reasonable and necessary for patients who meet the following criteria:\n- Initial RFA: After the patient has had at least two medically reasonable and necessary diagnostic MBBs, with each one providing a consistent minimum of 80% sustained relief of primary (index) pain (with the duration of relief being consistent with the agent used).",
+          "metadata": {
+            "section_heading": "Indications",
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "document_type": "LCD",
+            "document_version": 130,
+            "effective_date": "12/06/2026",
+            "jurisdiction": "LOCAL",
+            "section_key": "indication",
+            "document_id": "34892",
+            "state_id": 39,
+            "chunk_index": 6,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+          },
+          "distance": 0.11293721199035645,
+          "rerank_score": 0.9940078258514404
+        },
+        {
+          "chunk_id": "34892:130:indication:7",
+          "content": "- Repeat6 facet joint RFA at the same anatomic site is considered medically reasonable and necessary provided the patient had a minimum of consistent 50% improvement in pain for at least six months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale.\nFrequency limitation: For each covered spinal region no more than two radiofrequency sessions will be reimbursed per rolling 12 months.\nD. Facet Cyst Aspiration/Rupture\nIntra-articular facet joint injection performed with synovial cyst aspiration is considered medically reasonable and necessary when BOTH of the following criteria are met:\n- Advanced diagnostic imaging study (e.g., magnetic resonance imaging [MRI]/computed tomography [CT]/myelogram) confirm compression or displacement of the corresponding nerve root by a facet joint synovial cyst; AND",
+          "metadata": {
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "jurisdiction": "LOCAL",
+            "document_id": "34892",
+            "document_version": 130,
+            "chunk_index": 7,
+            "effective_date": "12/06/2026",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130",
+            "section_key": "indication",
+            "document_type": "LCD",
+            "state_id": 39,
+            "section_heading": "Indications"
+          },
+          "distance": 0.1207541823387146,
+          "rerank_score": 0.9712992906570435
+        },
+        {
+          "chunk_id": "34892:130:indication:4",
+          "content": "- The patient meets the criteria for the first diagnostic injection; AND\n- After the first diagnostic facet joint injection, there must be a consistent positive response of at least 80% relief of primary (index) pain (with the duration of relief being consistent with the agent used).6\nFrequency limitation: For each covered spinal region no more than four diagnostic joint sessions will be considered medically reasonable and necessary per rolling 12 months, in recognition that the pain generator cannot always be identified with the initial and confirmatory diagnostic procedure.\nB. Therapeutic Facet Joint Injection Procedures (IA or MBB):\nTherapeutic facet joint injections are considered medically reasonable and necessary for patients who meet ALL the following criteria:",
+          "metadata": {
+            "section_key": "indication",
+            "chunk_index": 4,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130",
+            "effective_date": "12/06/2026",
+            "document_type": "LCD",
+            "state_id": 39,
+            "section_heading": "Indications",
+            "jurisdiction": "LOCAL",
+            "document_version": 130,
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "document_id": "34892"
+          },
+          "distance": 0.10770821571350098,
+          "rerank_score": 0.9304920434951782
+        }
+      ]
+    },
+    {
+      "id": "LCD-12",
+      "question": "Is moderate sedation or general anesthesia covered for facet joint injections?",
+      "expected_chunk_ids": [
+        "34892:130:indication:8",
+        "34892:130:indication:9"
+      ],
+      "expected_answer": "No. Moderate or deep sedation, general anesthesia, and MAC are not medically reasonable and necessary during facet injections. Facet procedures without CT or fluoroscopic guidance are also non-covered, and ultrasound guidance is not acceptable.",
+      "retrieved_chunk_ids": [
+        "34892:130:indication:9",
+        "34892:130:indication:8",
+        "34892:130:indication:11"
+      ],
+      "retrieved_grades": [
+        1,
+        2,
+        0
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.7967075809905066,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "34892:130:indication:9",
+          "content": "- The use of Moderate Sedation for RFA or cyst rupture/aspiration will be considered in individual cases with documentation of medical necessity such as a longstanding well-documented history of inability to cooperate, medical conditions that would prohibit performance of the procedure, or inability to remain motionless. Patient anxiety or preference alone is not sufficient justification. Routine use of Moderate Sedation or Monitored Anesthesia Care (MAC) or use of General Anesthesia or Deep Sedation for RFA is not considered reasonable and necessary.13\n- It is not expected that patients will routinely present with pain in both cervical/thoracic and lumbar spinal regions. Therefore, facet joint interventions (both diagnostic and therapeutic) are limited to one spinal region per session.",
+          "metadata": {
+            "document_version": 130,
+            "document_type": "LCD",
+            "document_id": "34892",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130",
+            "jurisdiction": "LOCAL",
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "chunk_index": 9,
+            "section_heading": "Indications",
+            "section_key": "indication",
+            "effective_date": "12/06/2026",
+            "state_id": 39
+          },
+          "distance": 0.10022842884063721,
+          "rerank_score": 0.9815177321434021
+        },
+        {
+          "chunk_id": "34892:130:indication:8",
+          "content": "- Clinical and physical symptoms related to synovial facet cyst are documented in the medical record.\nFrequency limitation: Cyst aspiration/rupture may be repeated once per individual cyst and only if there is 50% or more consistent improvement in pain for at least 3 months.6\nLimitations\n- Facet joint interventions done without CT or fluoroscopic guidance are considered not medically reasonable and necessary. This includes facet joint interventions done without any guidance, performed under ultrasound guidance,4,6 or with MRI.4\n- The use of Moderate or Deep Sedation, General Anesthesia, and Monitored Anesthesia Care (MAC) is not considered medically reasonable and necessary during facet injections.13",
+          "metadata": {
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "chunk_index": 8,
+            "state_id": 39,
+            "document_version": 130,
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130",
+            "effective_date": "12/06/2026",
+            "section_heading": "Indications",
+            "document_type": "LCD",
+            "document_id": "34892",
+            "section_key": "indication"
+          },
+          "distance": 0.12929922342300415,
+          "rerank_score": 0.9584445953369141
+        },
+        {
+          "chunk_id": "34892:130:indication:11",
+          "content": "- Facet joint intraarticular injections and medial branch blocks may involve the use of anesthetics, corticosteroids, anti-inflammatories and/or contrast agents and does not include injections of biologicals or other substances not U.S. Food and Drug Administration (FDA) designated for this use.\n- One to two levels, either unilateral or bilateral, are allowed per session per spine region. Three or four level procedures are not medically necessary and therefore are non-covered. A session is a time period, which includes all procedures (i.e., MBB, IA, facet cyst ruptures, and RFA ablations) that are performed during the same day.\n- If there is a question as to the source of the recurrent pain then diagnostic procedures must be repeated.\n- Therapeutic facet injections are not covered unless there is justification in the medical documentation on why RFA cannot be performed.5,10-12",
+          "metadata": {
+            "effective_date": "12/06/2026",
+            "document_id": "34892",
+            "document_version": 130,
+            "state_id": 39,
+            "chunk_index": 11,
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "section_heading": "Indications",
+            "document_title": "Facet Joint Interventions for Pain Management",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130",
+            "section_key": "indication"
+          },
+          "distance": 0.12720060348510742,
+          "rerank_score": 0.6724080443382263
+        }
+      ]
+    },
+    {
+      "id": "LCD-13",
+      "question": "How many corticosteroid injections are covered for carpal tunnel syndrome?",
+      "expected_chunk_ids": [
+        "40300:8:summary_of_evidence:19",
+        "40300:8:summary_of_evidence:16"
+      ],
+      "expected_answer": "Up to 3 injections involving the same median nerve, at intervals of no less than 2 months.",
+      "retrieved_chunk_ids": [
+        "40300:8:summary_of_evidence:15",
+        "40300:8:summary_of_evidence:19",
+        "40300:8:summary_of_evidence:9"
+      ],
+      "retrieved_grades": [
+        0,
+        2,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_3": 0.52129602861432,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "40300:8:summary_of_evidence:15",
+          "content": "Clinical Guidelines and Positions of National and Specialty Organizations\nThe 2024 American Academy of Orthopaedic Surgeons (AAOS) evidence-based clinical practice guideline “Management of Carpal Tunnel Syndrome” summarized their recommendation, “Strong evidence suggests corticosteroid injection does not provide long-term improvement of carpal tunnel syndrome” (Quality of Evidence: High, Strength of Recommendation: Strong).23\nA 2014 consensus-based multidisciplinary treatment guideline on the treatment of CTS found strong evidence for effectiveness in favor of corticosteroid injection compared with placebo in the short term.24 The following recommendations achieved consensus:\n- Intermediate-acting corticosteroid injections (e.g., methylprednisolone, triamcinolone) should be used in the treatment of CTS.\n- The number of corticosteroid injections should be restricted to a maximum of 3.",
+          "metadata": {
+            "document_version": 8,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "section_key": "summary_of_evidence",
+            "effective_date": "10/25/2026",
+            "document_type": "LCD",
+            "chunk_index": 15,
+            "state_id": 39,
+            "jurisdiction": "LOCAL",
+            "document_id": "40300",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "section_heading": "Summary of Evidence"
+          },
+          "distance": 0.09711474180221558,
+          "rerank_score": 0.9355307817459106
+        },
+        {
+          "chunk_id": "40300:8:summary_of_evidence:19",
+          "content": "Corticosteroid injections may be considered reasonable and necessary for the short-term management of CTS for up to 3 injections involving the same median nerve, at intervals of no less than 2 months, when supported by a documented clinical indication and expected therapeutic benefit. Repeat injections should be individualized based on documented clinical response, including objective or patient-reported improvement, and ongoing need for treatment. The application of more than 3 injections involving the same median nerve is not supported by current evidence.\nB. Sympathetic nerve blocks (SNB)\nSNBs include stellate ganglion blocks (SGB) and lumbar sympathetic blocks (LSB). Blocking sympathetic nervous activity may be achieved by injection of an anesthetic directly into sympathetic neural structures such as the stellate ganglion or the lumbar sympathetic chain.",
+          "metadata": {
+            "effective_date": "10/25/2026",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "section_heading": "Summary of Evidence",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "document_version": 8,
+            "jurisdiction": "LOCAL",
+            "state_id": 39,
+            "chunk_index": 19,
+            "section_key": "summary_of_evidence",
+            "document_type": "LCD",
+            "document_id": "40300"
+          },
+          "distance": 0.12901628017425537,
+          "rerank_score": 0.8963180780410767
+        },
+        {
+          "chunk_id": "40300:8:summary_of_evidence:9",
+          "content": "A prospective observational study reported on 1,564 consecutive patients with CTS.18 The patients were treated with corticosteroid injection as primary treatment (n=824), and the remaining underwent surgical decompression. A survivorship analysis was conducted on the non-surgical cohort to determine the rate of re-intervention and found that at 1 year, 15%, and 5 years, 33% underwent surgical management. Three hundred seventy-two (45%) of subjects received a second injection. Female gender, positive nerve conduction studies at diagnosis, and diabetes were associated with a higher rate of re-intervention. The strength of this study was consecutive enrollment, clear inclusion criteria, and large numbers, while limitations include risk of selection bias, uncontrolled variables like splinting, and a mean age below the Medicare population.\nUndesirable Effects",
+          "metadata": {
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "state_id": 39,
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "chunk_index": 9,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "section_key": "summary_of_evidence",
+            "section_heading": "Summary of Evidence",
+            "document_version": 8,
+            "effective_date": "10/25/2026",
+            "document_id": "40300"
+          },
+          "distance": 0.13285791873931885,
+          "rerank_score": 0.737138032913208
+        }
+      ]
+    },
+    {
+      "id": "LCD-14",
+      "question": "Is therapeutic ganglion impar block covered?",
+      "expected_chunk_ids": [
+        "40300:8:summary_of_evidence:40",
+        "40300:8:summary_of_evidence:41"
+      ],
+      "expected_answer": "No. Therapeutic ganglion impar block and denervation are considered investigational and non-covered.",
+      "retrieved_chunk_ids": [
+        "40300:8:summary_of_evidence:40",
+        "40300:8:analysis_of_evidence:14",
+        "40300:8:indication:2"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "40300:8:summary_of_evidence:40",
+          "content": "Analysis of Evidence/Rationale for Decision Making\nAside from a single small RCT, the available literature on DNBs for the management of chronic pain from RA or other etiologies was primarily comprised of case reports and literature reviews that lacked the high-quality studies necessary to establish efficacy and safety. In the absence of adequate evidence of clinical benefit, the statutory standard for reasonable and necessary care under §1862(a)(1)(A) is not met.\nD. Ganglion Impar Blocks\nBackground\nThe ganglion impar is located on the anterior surface of the sacrum, and nerve blocks can impact the lower pelvis, perineum, and coccyx. Coccydynia is pain at the coccyx or lowest region of the vertebral spine. Chronic pain from coccydynia is uncommon.\nCoverage\nTherapeutic ganglion impar block (GIB) and denervation procedures are considered investigational and therefore are non-covered.\nSummary of Evidence\nEfficacy/Effectiveness\nSystematic reviews",
+          "metadata": {
+            "document_type": "LCD",
+            "effective_date": "10/25/2026",
+            "document_id": "40300",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "document_version": 8,
+            "chunk_index": 40,
+            "jurisdiction": "LOCAL",
+            "state_id": 39,
+            "section_key": "summary_of_evidence",
+            "section_heading": "Summary of Evidence",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+          },
+          "distance": 0.12199127674102783,
+          "rerank_score": 0.9928213953971863
+        },
+        {
+          "chunk_id": "40300:8:analysis_of_evidence:14",
+          "content": "Systematic Reviews: Sir43 (2019) [Retrospective cohort]\nColumn 2: 39\nColumn 3: Patients were diagnosed with chronic coccygodynia (intractable pain for >3 months) and were unresponsive to conservative treatments, including NSAIDs, topical local anesthetics, and physical therapy. (Mean age = 44.6 years) [Single center, Turkey]\nColumn 4: GIB\nColumn 5: Pulsed RFA\n\nGIB = ganglion Impar block; ESWT = extracorporeal shockwave therapy; NSAIDs = nonsteroidal anti-inflammatory drugs; RFA = radiofrequency ablation\nTable D: Ganglion Impar Blocks: Findings of included studies",
+          "metadata": {
+            "effective_date": "10/25/2026",
+            "document_type": "LCD",
+            "section_key": "analysis_of_evidence",
+            "jurisdiction": "LOCAL",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "section_heading": "Analysis of Evidence",
+            "chunk_index": 14,
+            "document_id": "40300",
+            "document_version": 8,
+            "state_id": 39
+          },
+          "distance": 0.12854653596878052,
+          "rerank_score": 0.6775338649749756
+        },
+        {
+          "chunk_id": "40300:8:indication:2",
+          "content": "The injection types are in the following order:\n- Median Nerve Injection(s)\n- Sympathetic block(s)- Stellate Ganglion Block and Lumbar Sympathetic Block(s)\n- Digital nerve block(s)\n- Ganglion Impar Block(s)\n- Genicular nerve block(s) (GNB)\n- Morton’s Neuroma Nerve Injection(s)\n- Occipital Nerve Block(s)\n- Posterior tibial nerve block(s)\n- Pudendal Nerve Block (s)\n- Suprascapular Nerve Block (s)\n- Trigeminal Neuralgia Nerve Block(s)\n- Thoracic Nerve Block(s)\nIndications and Limitations of Coverage\n- A PNI involves the use of an anesthetic with or without corticosteroids, and does not include injections of biologics (e.g., platelet rich plasma, stem cells, amniotic ﬂuid, dextrose, etc.) and/or any other injectates (e.g., vitamins, ozone, etc.).",
+          "metadata": {
+            "section_key": "indication",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8",
+            "jurisdiction": "LOCAL",
+            "document_id": "40300",
+            "document_type": "LCD",
+            "state_id": 39,
+            "section_heading": "Indications",
+            "chunk_index": 2,
+            "document_version": 8,
+            "effective_date": "10/25/2026",
+            "document_title": "Peripheral Nerve Injections and Procedures for Chronic Pain"
+          },
+          "distance": 0.14207416772842407,
+          "rerank_score": 0.48992085456848145
+        }
+      ]
+    },
+    {
+      "id": "LCD-15",
+      "question": "What is the weight threshold for a heavy duty walker?",
+      "expected_chunk_ids": [
+        "33791:18:indication:2",
+        "33791:18:indication:1"
+      ],
+      "expected_answer": "Over 300 pounds. A heavy duty walker (E0148, E0149) denied if the beneficiary weighs 300 pounds or less.",
+      "retrieved_chunk_ids": [
+        "33791:18:indication:2",
+        "33789:49:indication:24",
+        "33789:49:indication:6"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33791:18:indication:2",
+          "content": "A mobility limitation is one that:\n-\nPrevents the beneficiary from accomplishing the MRADL entirely, or\n-\nPlaces the beneficiary at reasonably determined heightened risk of morbidity or mortality secondary to the attempts to perform the MRADL, or\n-\nPrevents the beneficiary from completing the MRADL within a reasonable time frame; and\n-\nThe beneficiary is able to safely use the walker; and\n- The functional mobility deficit can be sufficiently resolved with use of a walker.\nIf all of the criteria are not met, the walker will be denied as not reasonable and necessary.\nA heavy duty walker (E0148, E0149) is covered for beneficiaries who meet coverage criteria for a standard walker and who weigh more than 300 pounds. If an E0148 or E0149 walker is provided and if the beneficiary weighs 300 pounds or less, it will be denied as not reasonable and necessary.",
+          "metadata": {
+            "chunk_index": 2,
+            "section_key": "indication",
+            "section_heading": "Indications",
+            "jurisdiction": "LOCAL",
+            "effective_date": "10/01/2026",
+            "state_id": 39,
+            "document_id": "33791",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33791&ver=18",
+            "document_type": "LCD",
+            "document_title": "Walkers",
+            "document_version": 18
+          },
+          "distance": 0.13147848844528198,
+          "rerank_score": 0.8212139010429382
+        },
+        {
+          "chunk_id": "33789:49:indication:24",
+          "content": "If a heavy duty, very heavy duty, or extra heavy duty PWC or POV is provided and if the beneficiary’s weight is outside the range listed in criterion G or L above (i.e., for heavy duty – 285 – 450 pounds, for very heavy duty – 428 – 600 pounds, for extra heavy duty – 570 pounds or more), it will be denied as not reasonable and necessary.\nFor PWCs that go through Advance Determination of Medicare Coverage (ADMC) or Prior Authorization (PA) and receive an affirmative determination, the delivery must be within 6 months following the determination.\nAn add-on to convert a manual wheelchair to a joystick-controlled power mobility device (E0983) or to a tiller-controlled power mobility device (E0984) will be denied as not reasonable and necessary.\nPayment is made for only one wheelchair at a time. Backup chairs are denied as not reasonable and necessary.",
+          "metadata": {
+            "document_type": "LCD",
+            "chunk_index": 24,
+            "document_id": "33789",
+            "jurisdiction": "LOCAL",
+            "document_title": "Power Mobility Devices",
+            "section_key": "indication",
+            "state_id": 39,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49",
+            "document_version": 49,
+            "section_heading": "Indications",
+            "effective_date": "12/20/2026"
+          },
+          "distance": 0.1467726230621338,
+          "rerank_score": 0.24290557205677032
+        },
+        {
+          "chunk_id": "33789:49:indication:6",
+          "content": "- The beneficiary’s home provides adequate access between rooms, maneuvering space, and surfaces for the operation of the POV that is provided.\n- The beneficiary’s weight is less than or equal to the weight capacity of the POV that is provided and greater than or equal to 95% of the weight capacity of the next lower weight class POV (i.e., a Heavy Duty POV is covered for a beneficiary weighing 285 – 450 pounds; a Very Heavy Duty POV is covered for a beneficiary weighing 428 – 600 pounds).\n- Use of a POV will significantly improve the beneficiary’s ability to participate in MRADLs and the beneficiary will use it in the home.\n- The beneficiary has not expressed an unwillingness to use a POV in the home.\nIf a POV will be used inside the home and coverage criteria A-I are not met, it will be denied as not reasonable and necessary.",
+          "metadata": {
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "state_id": 39,
+            "chunk_index": 6,
+            "section_heading": "Indications",
+            "document_title": "Power Mobility Devices",
+            "section_key": "indication",
+            "document_version": 49,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49",
+            "effective_date": "12/20/2026",
+            "document_id": "33789"
+          },
+          "distance": 0.17701220512390137,
+          "rerank_score": 0.15588930249214172
+        }
+      ]
+    },
+    {
+      "id": "LCD-16",
+      "question": "How many breast prostheses are covered per side?",
+      "expected_chunk_ids": [
+        "33317:44:indication:2",
+        "33317:44:indication:1"
+      ],
+      "expected_answer": "One per side for the useful lifetime of the prosthesis. Two (one per side) for beneficiaries with bilateral mastectomy. More than one per side is denied.",
+      "retrieved_chunk_ids": [
+        "33317:44:indication:2",
+        "33317:44:summary_of_evidence:4",
+        "33317:44:summary_of_evidence:2"
+      ],
+      "retrieved_grades": [
+        2,
+        0,
+        0
+      ],
+      "recall_at_3": 0.5,
+      "precision_at_3": 0.3333333333333333,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.8262346571285599,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33317:44:indication:2",
+          "content": "A mastectomy bra (L8000) is covered for a beneficiary who has a covered mastectomy form (L8020) or silicone (or equal) breast prosthesis (L8030, L8031) when the pocket of the bra is used to hold the form/prosthesis.\nAn external breast prosthesis of a different type can be covered at any time if there is a change in the beneficiary’s medical condition necessitating a different type of item.\nThe Medicare program will cover one breast prosthesis per side for the useful lifetime of the prosthesis. Two prostheses, one per side, are covered for those beneficiaries who have had bilateral mastectomies. More than one external breast prosthesis per side will be denied as not reasonable and necessary.\nThe medical necessity for the additional features of a custom fabricated prosthesis (L8035) compared to a prefabricated silicone breast prosthesis has not been established, and therefore, if an L8035 breast prosthesis is billed, it will be denied as not reasonable and necessary.\nGENERAL",
+          "metadata": {
+            "document_title": "External Breast Prostheses",
+            "document_type": "LCD",
+            "document_id": "33317",
+            "section_heading": "Indications",
+            "chunk_index": 2,
+            "section_key": "indication",
+            "jurisdiction": "LOCAL",
+            "effective_date": "12/20/2026",
+            "document_version": 44,
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "state_id": 39
+          },
+          "distance": 0.13133513927459717,
+          "rerank_score": 0.9851222038269043
+        },
+        {
+          "chunk_id": "33317:44:summary_of_evidence:4",
+          "content": "At the time of this literature analysis, EBP, including silicone breast prostheses without integral adhesive, are covered for Medicare beneficiaries who have undergone a mastectomy. 16 Separate adhesive skin supports for use with non-adhesive EBP are also covered; however, breast prostheses, silicone or equal, with integral adhesive are denied as not reasonable and necessary. 16,17 The focus of this analysis is to determine whether the use of breast prostheses, silicone or equal, with integral adhesive compared to conventional (non-adhesive) breast prosthesis used with or without separate adhesive skin support is medically reasonable and necessary to improve health and quality of life outcomes in beneficiaries who have undergone a mastectomy.\nProduct Description",
+          "metadata": {
+            "section_heading": "Summary of Evidence",
+            "jurisdiction": "LOCAL",
+            "section_key": "summary_of_evidence",
+            "state_id": 39,
+            "chunk_index": 4,
+            "document_id": "33317",
+            "document_version": 44,
+            "effective_date": "12/20/2026",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "document_title": "External Breast Prostheses",
+            "document_type": "LCD"
+          },
+          "distance": 0.16940826177597046,
+          "rerank_score": 0.05652536824345589
+        },
+        {
+          "chunk_id": "33317:44:summary_of_evidence:2",
+          "content": "An external breast prosthesis (EBP) is a type of artificial breast form and represents a non-surgical alternative to breast reconstruction after mastectomy. 10 Most prostheses are made from silicone, but can also be made from lightweight foam or fiberfill, or may be filled with polypropylene beads. 11,12 Properly weighted EBP, typically made from silicone gel, may help to provide balance and correct postural asymmetry. 9,11 A breast prosthesis can either be worn in a specially designed pocket in a post-mastectomy bra, or attached directly to the skin of the chest wall using either a separate adhesive skin support or an adhesive material integrated into the back surface of the prosthetic itself. 10,13 Silicone external breast prostheses that adhere to the chest wall bear their own weight and can help avoid the strain to the shoulder and back that may be caused by the weight of a silicone EBP held in a post-mastectomy bra pocket",
+          "metadata": {
+            "section_heading": "Summary of Evidence",
+            "jurisdiction": "LOCAL",
+            "state_id": 39,
+            "chunk_index": 2,
+            "document_title": "External Breast Prostheses",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "effective_date": "12/20/2026",
+            "document_type": "LCD",
+            "document_version": 44,
+            "section_key": "summary_of_evidence",
+            "document_id": "33317"
+          },
+          "distance": 0.16785776615142822,
+          "rerank_score": 0.027600590139627457
+        }
+      ]
+    },
+    {
+      "id": "LCD-17",
+      "question": "Are breast prostheses with integral adhesive covered?",
+      "expected_chunk_ids": [
+        "33317:44:summary_of_evidence:4",
+        "33317:44:analysis_of_evidence:2",
+        "33317:44:analysis_of_evidence:1"
+      ],
+      "expected_answer": "The current LCD summary states that prostheses with integral adhesive are denied as not reasonable and necessary. The analysis says the LCD will be updated to remove that determination, so the answer should note the current denial and the proposed change.",
+      "retrieved_chunk_ids": [
+        "33317:44:summary_of_evidence:5",
+        "33317:44:summary_of_evidence:4",
+        "33317:44:analysis_of_evidence:2"
+      ],
+      "retrieved_grades": [
+        0,
+        2,
+        2
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_3": 0.6291344046077069,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "33317:44:summary_of_evidence:5",
+          "content": "Product Description\nExternal breast prostheses with integral adhesive (also known as self-supporting, attachable, stick-on, or contact external breast prostheses) are often made of silicone, or other similar material, and include an adhesive surface integrated into the back surface of the prosthesis itself. This integrated adhesive holds the breast prosthesis in position against the skin of the chest wall without the need for a separate adhesive skin support.\nFood and Drug Administration (FDA) Approval\nExternal breast prostheses used with adhesive are Class I devices that fall under the FDA product code KCZ, are regulated under 21 CFR 878.3800, and are 510(K) exempt.\nSee : https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?id=KCZ\nEvidence Questions",
+          "metadata": {
+            "document_version": 44,
+            "document_id": "33317",
+            "section_heading": "Summary of Evidence",
+            "document_title": "External Breast Prostheses",
+            "state_id": 39,
+            "chunk_index": 5,
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "section_key": "summary_of_evidence",
+            "effective_date": "12/20/2026",
+            "document_type": "LCD"
+          },
+          "distance": 0.1085389256477356,
+          "rerank_score": 0.9979846477508545
+        },
+        {
+          "chunk_id": "33317:44:summary_of_evidence:4",
+          "content": "At the time of this literature analysis, EBP, including silicone breast prostheses without integral adhesive, are covered for Medicare beneficiaries who have undergone a mastectomy. 16 Separate adhesive skin supports for use with non-adhesive EBP are also covered; however, breast prostheses, silicone or equal, with integral adhesive are denied as not reasonable and necessary. 16,17 The focus of this analysis is to determine whether the use of breast prostheses, silicone or equal, with integral adhesive compared to conventional (non-adhesive) breast prosthesis used with or without separate adhesive skin support is medically reasonable and necessary to improve health and quality of life outcomes in beneficiaries who have undergone a mastectomy.\nProduct Description",
+          "metadata": {
+            "document_type": "LCD",
+            "section_key": "summary_of_evidence",
+            "document_version": 44,
+            "chunk_index": 4,
+            "section_heading": "Summary of Evidence",
+            "effective_date": "12/20/2026",
+            "document_id": "33317",
+            "jurisdiction": "LOCAL",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "state_id": 39,
+            "document_title": "External Breast Prostheses"
+          },
+          "distance": 0.09866201877593994,
+          "rerank_score": 0.9976308345794678
+        },
+        {
+          "chunk_id": "33317:44:analysis_of_evidence:2",
+          "content": ". Finally, there was no differential effect on QoL based on the type of EBP utilized. No studies directly comparing EBP with integral adhesive to EBP without integral adhesive used with separate adhesive skin support were identified; therefore, there is no evidence to support that the mechanism of EBP adhesion would alter the findings of the analyzed studies.\n\nAs a result of this analysis, the External Breast Prostheses Local Coverage Determination will be updated to remove the not reasonable and necessary (R&N) determination that states “[b]reast prostheses, silicone or equal, with integral adhesive (L8031) have not been demonstrated to have a clinical advantage over those without the integral adhesive.” Removal of the not R&N determination will provide beneficiaries who have undergone mastectomy with another EBP option based on individual preferences.",
+          "metadata": {
+            "document_type": "LCD",
+            "jurisdiction": "LOCAL",
+            "section_key": "analysis_of_evidence",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44",
+            "effective_date": "12/20/2026",
+            "chunk_index": 2,
+            "document_version": 44,
+            "state_id": 39,
+            "document_id": "33317",
+            "section_heading": "Analysis of Evidence",
+            "document_title": "External Breast Prostheses"
+          },
+          "distance": 0.11434996128082275,
+          "rerank_score": 0.9932699799537659
+        }
+      ]
+    },
+    {
+      "id": "ART-01",
+      "question": "Are CPT 81355 and 81227 covered for warfarin testing?",
+      "expected_chunk_ids": [
+        "58801:91:description:2",
+        "58801:91:cms_cov_policy:1",
+        "58801:91:description:6"
+      ],
+      "expected_answer": "No. They are not considered reasonable and necessary for warfarin testing.",
+      "retrieved_chunk_ids": [
+        "58801:91:description:2",
+        "58801:91:description:6",
+        "58801:91:description:18"
+      ],
+      "retrieved_grades": [
+        2,
+        1,
+        0
+      ],
+      "recall_at_3": 0.6666666666666666,
+      "precision_at_3": 0.6666666666666666,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_3": 0.878961873034099,
+      "required_chunk_success": 1,
+      "retrieved_results": [
+        {
+          "chunk_id": "58801:91:description:2",
+          "content": "CPT codes 81355 (VKORC1) and 81227 (CYP2C9) are not considered reasonable and necessary for warfarin testing. Please refer to the CMS IOM Publication 100-03, Medicare National Coverage Determinations (NCD) Manual , Chapter 1, Part 2, Section 90.1 Pharmacogenomic Testing to Predict Warfarin Responsiveness.\nIf a treating clinician orders a single gene test or a test for a particular allele(s), but as a matter of operational practicality, the laboratory tests that single gene or allele on a platform that looks for variants in other genes/alleles as well, that particular test done in that particular instance is considered a single gene/allele test for coverage purposes. In this scenario the provider may bill for the component of the test that was reasonable and necessary (in this example, the single gene test).",
+          "metadata": {
+            "document_id": "58801",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91",
+            "document_version": 91,
+            "jurisdiction": "LOCAL",
+            "document_title": "Billing and Coding: Pharmacogenomics Testing",
+            "section_key": "description",
+            "effective_date": "09/11/2026",
+            "document_type": "ARTICLE",
+            "section_heading": "Description",
+            "chunk_index": 2,
+            "state_id": 39
+          },
+          "distance": 0.10267341136932373,
+          "rerank_score": 0.9988093376159668
+        },
+        {
+          "chunk_id": "58801:91:description:6",
+          "content": "Gene/Test: CYP2C9\nCPT Code: 81227, 0349U\nIntended use for Drug: phenytoin, fosphenytoin\nBrand Name: Dilantin, Cerebyx\n\nGene/Test: CYP2C9\nCPT Code: 81227, 0349U\nIntended use for Drug: NSAIDs (class): celecoxib, flurbiprofen, ibuprofen, lornoxicam, meloxicam, piroxicam, tenoxicam\nBrand Name: Celebrex, Ocufen, Chlortenoxicam, Mobic, Feldene, Mobiflex\n\nGene/Test: CYP2C9\nCPT Code: 81227, 0349U\nIntended use for Drug: fluvastatin\nBrand Name: Lescol\n\nGene/Test: HLA-B\nCPT Code: 81381, 81374, 0349U\nIntended use for Drug: abacavir, allopurinol, oxcarbazepine, phenytoin, carbamazepine, fosphenytoin\nBrand Name: Ziagen, Zyloprim, Aloprim, Trileptal, Oxtellar, Dilantin, Tegretol, Cerebyx\n\nGene/Test: CYP4F2\nCPT Code: 81479\nIntended use for Drug: warfarin\nBrand Name: Jantoven, Coumadin",
+          "metadata": {
+            "chunk_index": 6,
+            "effective_date": "09/11/2026",
+            "document_id": "58801",
+            "jurisdiction": "LOCAL",
+            "section_key": "description",
+            "document_version": 91,
+            "document_title": "Billing and Coding: Pharmacogenomics Testing",
+            "document_type": "ARTICLE",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91",
+            "state_id": 39,
+            "section_heading": "Description"
+          },
+          "distance": 0.16565322875976562,
+          "rerank_score": 0.9132012128829956
+        },
+        {
+          "chunk_id": "58801:91:description:18",
+          "content": "Gene: CYP2D6\nCPT Code: 81226, 81418, 0070U, 0071U, 0072U, 0073U, 0074U, 0075U, 0076U, 0349U\nDrug: oliceridine\nBrand Name: Olinvyk\nAffected Subgroups+: poor metabolizers\n\nGene: CYP2D6\nCPT Code: 81226, 81418, 0070U, 0071U, 0072U, 0073U, 0074U, 0075U, 0076U, 0349U\nDrug: pitolisant\nBrand Name: Wakix\nAffected Subgroups+: poor metabolizers\n\nGene: CYP3A5\nCPT Code: 81231, 0349U\nDrug: tacrolimus\nBrand Name: Prograf\nAffected Subgroups+: intermediate or normal metabolizers\n\nGene: CYP4F2\nCPT Code: 81479, 0349U\nDrug: warfarin\nBrand Name: Coumadin\nAffected Subgroups+: V433M variant carriers\n\nGene: DPYD\nCPT Code: 81232, 0349U\nDrug: capecitabine\nBrand Name: Xeloda\nAffected Subgroups+: intermediate or poor metabolizers\n\nGene: DPYD\nCPT Code: 81232, 0349U\nDrug: fluorouracil\nBrand Name: Fluoroplex, Tolak, Efudex\nAffected Subgroups+: intermediate or poor metabolizer\n\nGene: HLA-A\nCPT Code: 81381, 81374, 0349U\nDrug: carbamazepine\nBrand Name: Tegretol\nAffected Subgroups+: *31:01 allele positive",
+          "metadata": {
+            "chunk_index": 18,
+            "effective_date": "09/11/2026",
+            "document_id": "58801",
+            "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91",
+            "document_type": "ARTICLE",
+            "state_id": 39,
+            "document_version": 91,
+            "document_title": "Billing and Coding: Pharmacogenomics Testing",
+            "jurisdiction": "LOCAL",
+            "section_heading": "Description",
+            "section_key": "description"
+          },
+          "distance": 0.17600154876708984,
+          "rerank_score": 0.30032792687416077
+        }
+      ]
+    }
+  ]
+}

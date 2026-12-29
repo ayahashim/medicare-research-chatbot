@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": "RET001",
+    "question": "What are the coverage requirements for non-invasive vascular studies in Ohio?",
+    "filters": {
+      "document_type": "LCD",
+      "jurisdiction": "LOCAL",
+      "state_id": 39
+    },
+    "relevant_documents": [
+      "L34045"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "coverage_requirements"
+  },
+  {
+    "id": "RET002",
+    "question": "What documentation is required for non-invasive vascular studies in Ohio?",
+    "filters": {
+      "document_type": "ARTICLE",
+      "jurisdiction": "LOCAL",
+      "state_id": 39
+    },
+    "relevant_documents": [
+      "A56697"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "documentation"
+  }
+]

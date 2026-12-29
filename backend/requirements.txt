@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+httpx
+pytest
+pytest-asyncio
+langchain-text-splitters
+sentence-transformers 
+chromadb
+google-genai
+
+# install cuda enalbed torch torchvision --index-url https://download.pytorch.org/whl/cu132
+torch
+torchvision
+torchaudio
+langgraph

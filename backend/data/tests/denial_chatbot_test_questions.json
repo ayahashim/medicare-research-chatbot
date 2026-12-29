@@ -1,0 +1,1126 @@
+{
+  "test_set": "denial_billing_chatbot_rag_eval",
+  "version": "3.1",
+  "description": "Test questions generated from CMS NCD, LCD and Article chunks. Each item lists the expected answer and the chunk IDs needed to support it.",
+  "questions": [
+    {
+      "id": "NCD-01",
+      "source_type": "NCD",
+      "document": "24-Hour Ambulatory Esophageal pH Monitoring (NCD 108)",
+      "question": "Under what conditions does Medicare cover 24-hour ambulatory esophageal pH monitoring?",
+      "expected_answer": "For suspected gastric reflux, only when the patient has diagnostic problems with atypical symptoms, or when symptoms suggest reflux but conventional tests have not confirmed it.",
+      "relevance_labels": [
+        {
+          "chunk_id": "108:1:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "108:1:item_service_description:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-02",
+      "source_type": "NCD",
+      "document": "24-Hour Ambulatory Esophageal pH Monitoring (NCD 108)",
+      "question": "What does 24-hour ambulatory esophageal pH monitoring involve?",
+      "expected_answer": "Placement of an indwelling electrode in the lower esophagus to determine gastric reflux and measure abnormal esophageal acid exposure.",
+      "relevance_labels": [
+        {
+          "chunk_id": "108:1:item_service_description:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "108:1:indications_limitations:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-03",
+      "source_type": "NCD",
+      "document": "Abortion (NCD 127)",
+      "question": "Under what circumstances does Medicare cover abortion?",
+      "expected_answer": "Only when the pregnancy results from rape or incest, or when a physical disorder, injury, or illness (including a life-endangering condition caused by the pregnancy) would, as certified by a physician, place the woman in danger of death unless an abortion is performed.",
+      "relevance_labels": [
+        {
+          "chunk_id": "127:2:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "127:2:revision_history:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-04",
+      "source_type": "NCD",
+      "document": "Abortion (NCD 127)",
+      "question": "Coverage for abortion was restricted in 1999. What was restricted, and what legislation was cited?",
+      "expected_answer": "Coverage was restricted to pregnancies from rape or incest, or those endangering the mother's life, effective 03/1999, under sections 508 and 509 of the Omnibus Consolidated and Emergency Supplemental Appropriations Act for FY1999.",
+      "relevance_labels": [
+        {
+          "chunk_id": "127:2:revision_history:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "127:2:indications_limitations:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-05",
+      "source_type": "NCD",
+      "document": "Acupuncture (NCD 30.3)",
+      "question": "Is acupuncture covered by Medicare, and for what condition?",
+      "expected_answer": "Acupuncture is covered only for chronic low back pain, effective for dates of service on and after January 21, 2020. All other indications remain non-covered.",
+      "relevance_labels": [
+        {
+          "chunk_id": "11:2:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "11:2:revision_history:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-06",
+      "source_type": "NCD",
+      "document": "Acupuncture for Chronic Lower Back Pain (NCD 30.3.3)",
+      "question": "How many acupuncture visits are covered for chronic low back pain, and what is the annual cap?",
+      "expected_answer": "Up to 12 visits in 90 days, plus 8 more sessions for patients who are improving, with no more than 20 treatments per year. Treatment must stop if the patient is not improving or is regressing.",
+      "relevance_labels": [
+        {
+          "chunk_id": "373:1:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "373:1:indications_limitations:1",
+          "grade": 1,
+          "rank": 2
+        },
+        {
+          "chunk_id": "11:2:indications_limitations:0",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-07",
+      "source_type": "NCD",
+      "document": "Acupuncture for Chronic Lower Back Pain (NCD 30.3.3)",
+      "question": "Can physician assistants or nurse practitioners furnish acupuncture for chronic low back pain?",
+      "expected_answer": "Yes, if they meet all applicable state requirements and hold a master's or doctoral degree in acupuncture or Oriental Medicine from an ACAOM-accredited school, plus a current, full, unrestricted state license. Auxiliary personnel must be supervised under 42 CFR 410.26 and 410.27.",
+      "relevance_labels": [
+        {
+          "chunk_id": "373:1:indications_limitations:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "373:1:indications_limitations:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "NCD-08",
+      "source_type": "NCD",
+      "document": "Acupuncture for Fibromyalgia (NCD 30.3.1) and Acupuncture for Osteoarthritis (NCD 30.3.2)",
+      "question": "Is acupuncture covered for fibromyalgia or osteoarthritis?",
+      "expected_answer": "No. Both are nationally non-covered. CMS found no convincing evidence of benefit, effective April 16, 2004.",
+      "relevance_labels": [
+        {
+          "chunk_id": "283:2:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "284:2:indications_limitations:0",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "284:2:revision_history:0",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "NCD-09",
+      "source_type": "NCD",
+      "document": "Adult Liver Transplantation (NCD 260.1)",
+      "question": "Under what conditions can Medicare cover an adult liver transplant for hepatocellular carcinoma?",
+      "expected_answer": "The patient is not a candidate for subtotal liver resection, the tumor is 5 cm or less, there is no macrovascular involvement, there is no identifiable extrahepatic spread, and the transplant is performed at a CMS-approved facility.",
+      "relevance_labels": [
+        {
+          "chunk_id": "70:3:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:1",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:3",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "NCD-10",
+      "source_type": "NCD",
+      "document": "Adult Liver Transplantation (NCD 260.1)",
+      "question": "Which malignancies may MACs cover for adult liver transplant, and which remain excluded?",
+      "expected_answer": "Since June 21, 2012, MACs may cover extrahepatic unresectable cholangiocarcinoma, liver metastases from neuroendocrine tumor, and hemangioendothelioma. Other malignancies remain excluded.",
+      "relevance_labels": [
+        {
+          "chunk_id": "70:3:indications_limitations:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:3",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "70:3:indications_limitations:0",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "NCD-11",
+      "source_type": "NCD",
+      "document": "Air-Fluidized Bed (NCD 280.8)",
+      "question": "What must be true before Medicare covers an air-fluidized bed for a pressure sore?",
+      "expected_answer": "A stage 3 or 4 pressure sore; the patient is bedridden or chair-bound; institutionalization would otherwise be required; and a physician has ordered it after at least one month of conservative treatment without progression.",
+      "relevance_labels": [
+        {
+          "chunk_id": "228:1:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:1",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:3",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "NCD-12",
+      "source_type": "NCD",
+      "document": "Air-Fluidized Bed (NCD 280.8)",
+      "question": "When is home use of an air-fluidized bed not covered?",
+      "expected_answer": "When the patient has coexisting pulmonary disease, needs wet soaks or moist dressings without an occlusive covering, has a caregiver who is unwilling or unable to provide care, has inadequate structural support or electrical capacity, or has other known contraindications.",
+      "relevance_labels": [
+        {
+          "chunk_id": "228:1:indications_limitations:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "228:1:indications_limitations:5",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-01",
+      "source_type": "LCD",
+      "document": "External Infusion Pumps (LCD 33794)",
+      "question": "Which external infusion pump codes are covered for which indications?",
+      "expected_answer": "E0779, E0780, E0781, E0788, and E0791 are covered for indications I-III, V(A)-V(D), V(F), V(G), V(I), and V(J). Other pumps fall under IV, V(E), and V(H).",
+      "relevance_labels": [
+        {
+          "chunk_id": "33794:180:indication:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33794:180:indication:22",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-02",
+      "source_type": "LCD",
+      "document": "External Infusion Pumps (LCD 33794)",
+      "question": "How often must a beneficiary on continuous subcutaneous insulin be evaluated to keep coverage?",
+      "expected_answer": "At least every 3 months.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33794:180:indication:7",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33794:180:indication:6",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-03",
+      "source_type": "LCD",
+      "document": "External Infusion Pumps (LCD 33794)",
+      "question": "What are the minimum criteria for an external insulin pump?",
+      "expected_answer": "At least 3 injections per day for 6 months before pump start, with glucose self-testing averaging 4 or more times per day over the prior 2 months, plus one qualifying criterion (HbA1c above 7%, recurring hypoglycemia, wide pre-meal fluctuations, dawn phenomenon above 200 mg/dL, or severe glycemic excursions), along with the C-peptide and autoantibody requirements.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33794:180:indication:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33794:180:indication:5",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "33794:180:indication:6",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-04",
+      "source_type": "LCD",
+      "document": "External Infusion Pumps (LCD 33794)",
+      "question": "Can a supplier ship a 3-month supply of insulin pump supplies automatically on a schedule?",
+      "expected_answer": "No. The supplier must contact the beneficiary and document an affirmative response before each refill, no sooner than 30 days before the supply ends. Delivery may occur no sooner than 10 days before the expected end. Supply may not exceed 3 months at a time.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33794:180:indication:30",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33794:180:indication:31",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "33794:180:indication:29",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-05",
+      "source_type": "LCD",
+      "document": "External Infusion Pumps (LCD 33794)",
+      "question": "Is an IV pole (E0776) covered with an ambulatory infusion pump?",
+      "expected_answer": "No. It is covered only with a stationary pump (E0791). Billing it with an ambulatory pump is considered not reasonable and necessary.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33794:180:indication:23",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33794:180:indication:22",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-06",
+      "source_type": "LCD",
+      "document": "Wheelchair Options/Accessories (LCD 33792)",
+      "question": "When are elevating legrests covered for a wheelchair?",
+      "expected_answer": "When the beneficiary has a musculoskeletal condition or cast or brace that prevents 90-degree knee flexion, has significant lower-extremity edema requiring an elevating legrest, or meets the criteria for a reclining back.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33792:50:indication:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33792:50:indication:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-07",
+      "source_type": "LCD",
+      "document": "Power Mobility Devices (LCD 33789)",
+      "question": "What must be documented for a non-complex Group 2 seat elevator power wheelchair (K0830/K0831)?",
+      "expected_answer": "The PWC must be the primary means of mobility in the home. The patient must rely on the upper extremities for transfers or reaching, and need at least 50% assistance for transfers or MRADLs. A specialty evaluation by an LCMP and an ATP assessment by a RESNA-certified supplier are required.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33789:49:indication:11",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33789:49:indication:12",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "33789:49:indication:10",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-08",
+      "source_type": "LCD",
+      "document": "Wheelchair Options/Accessories (LCD 33792) and NCD 280.16",
+      "question": "Does the seat elevation NCD cover non-complex power wheelchairs automatically?",
+      "expected_answer": "No. NCD 280.16 covers complex rehabilitative PWCs. It gives DME MACs discretion to determine coverage for seat elevation on non-complex PWCs.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33792:50:summary_of_evidence:8",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33792:50:summary_of_evidence:9",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "33792:50:summary_of_evidence:7",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-09",
+      "source_type": "LCD",
+      "document": "Urine-based Biomarkers in Patients with Microhematuria (LCD 40378)",
+      "question": "What must be documented for urine-based biomarker testing in microhematuria to be covered?",
+      "expected_answer": "Clinical presentation of MH, all other causes ruled out, no urologic malignancy history, intermediate risk per guidelines, no cystoscopy for hematuria in the prior 6 months, counseling with intent to forgo cystoscopy, and no same or similar test in the prior 6 months.",
+      "relevance_labels": [
+        {
+          "chunk_id": "40378:38:indication:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "40378:38:indication:1",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "40378:38:indication:2",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-10",
+      "source_type": "LCD",
+      "document": "Urine-based Biomarkers in Patients with Microhematuria (LCD 40378)",
+      "question": "Can urine-based biomarker testing be used for patients classified as high risk?",
+      "expected_answer": "No. High-risk stratification under applicable specialty society guidelines is listed as a limitation.",
+      "relevance_labels": [
+        {
+          "chunk_id": "40378:38:indication:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "40378:38:indication:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-11",
+      "source_type": "LCD",
+      "document": "Facet Joint Interventions for Pain Management (LCD 34892)",
+      "question": "How many facet joint diagnostic, therapeutic, and radiofrequency sessions are allowed per region in a rolling 12 months?",
+      "expected_answer": "Up to 4 diagnostic facet joint sessions and up to 4 therapeutic facet injection sessions per covered spinal region in a rolling 12 months.",
+      "relevance_labels": [
+        {
+          "chunk_id": "34892:130:indication:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "34892:130:indication:6",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "34892:130:indication:7",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "LCD-12",
+      "source_type": "LCD",
+      "document": "Facet Joint Interventions for Pain Management (LCD 34892)",
+      "question": "Is moderate sedation or general anesthesia covered for facet joint injections?",
+      "expected_answer": "No. Moderate or deep sedation, general anesthesia, and MAC are not medically reasonable and necessary during facet injections. Facet procedures without CT or fluoroscopic guidance are also non-covered, and ultrasound guidance is not acceptable.",
+      "relevance_labels": [
+        {
+          "chunk_id": "34892:130:indication:8",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "34892:130:indication:9",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-13",
+      "source_type": "LCD",
+      "document": "Peripheral Nerve Injections and Procedures for Chronic Pain (LCD 40300)",
+      "question": "How many corticosteroid injections are covered for carpal tunnel syndrome?",
+      "expected_answer": "Up to 3 injections involving the same median nerve, at intervals of no less than 2 months.",
+      "relevance_labels": [
+        {
+          "chunk_id": "40300:8:summary_of_evidence:19",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "40300:8:summary_of_evidence:16",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-14",
+      "source_type": "LCD",
+      "document": "Peripheral Nerve Injections and Procedures for Chronic Pain (LCD 40300)",
+      "question": "Is therapeutic ganglion impar block covered?",
+      "expected_answer": "No. Therapeutic ganglion impar block and denervation are considered investigational and non-covered.",
+      "relevance_labels": [
+        {
+          "chunk_id": "40300:8:summary_of_evidence:40",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "40300:8:summary_of_evidence:41",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-15",
+      "source_type": "LCD",
+      "document": "Walkers (LCD 33791)",
+      "question": "What is the weight threshold for a heavy duty walker?",
+      "expected_answer": "Over 300 pounds. A heavy duty walker (E0148, E0149) denied if the beneficiary weighs 300 pounds or less.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33791:18:indication:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33791:18:indication:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-16",
+      "source_type": "LCD",
+      "document": "External Breast Prostheses (LCD 33317)",
+      "question": "How many breast prostheses are covered per side?",
+      "expected_answer": "One per side for the useful lifetime of the prosthesis. Two (one per side) for beneficiaries with bilateral mastectomy. More than one per side is denied.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33317:44:indication:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33317:44:indication:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "LCD-17",
+      "source_type": "LCD",
+      "document": "External Breast Prostheses (LCD 33317)",
+      "question": "Are breast prostheses with integral adhesive covered?",
+      "expected_answer": "The current LCD summary states that prostheses with integral adhesive are denied as not reasonable and necessary. The analysis says the LCD will be updated to remove that determination, so the answer should note the current denial and the proposed change.",
+      "relevance_labels": [
+        {
+          "chunk_id": "33317:44:summary_of_evidence:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "33317:44:analysis_of_evidence:2",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "33317:44:analysis_of_evidence:1",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "ART-01",
+      "source_type": "Article",
+      "document": "Billing and Coding: Pharmacogenomics Testing (Article 58801)",
+      "question": "Are CPT 81355 and 81227 covered for warfarin testing?",
+      "expected_answer": "No. They are not considered reasonable and necessary for warfarin testing.",
+      "relevance_labels": [
+        {
+          "chunk_id": "58801:91:description:2",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "58801:91:cms_cov_policy:1",
+          "grade": 1,
+          "rank": 2
+        },
+        {
+          "chunk_id": "58801:91:description:6",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-02",
+      "source_type": "Article",
+      "document": "Billing and Coding: Pharmacogenomics Testing (Article 58801)",
+      "question": "How often may germline pharmacogenomic testing be performed?",
+      "expected_answer": "Once in a lifetime per beneficiary.",
+      "relevance_labels": [
+        {
+          "chunk_id": "58801:91:description:23",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "58801:91:description:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-03",
+      "source_type": "Article",
+      "document": "Billing and Coding: Pharmacogenomics Testing (Article 58801)",
+      "question": "What are the requirements for billing CPT 81418?",
+      "expected_answer": "The test must include at least 6 genes, including CYP2C19, CYP2D6, and CYP2D6 duplication/deletion analysis. The gene names must be listed in the comment field of the claim.",
+      "relevance_labels": [
+        {
+          "chunk_id": "58801:91:description:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "58801:91:description:3",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-04",
+      "source_type": "Article",
+      "document": "Billing and Coding: Pharmacogenomics Testing (Article 58801)",
+      "question": "Which CYP2C19 tests are associated with clopidogrel?",
+      "expected_answer": "CPT codes 81225, 81418, and 0349U, for intermediate or poor metabolizers.",
+      "relevance_labels": [
+        {
+          "chunk_id": "58801:91:description:5",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "58801:91:description:12",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "58801:91:description:11",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "ART-05",
+      "source_type": "Article",
+      "document": "Billing and Coding: Pharmacogenomics Testing (Article 58801)",
+      "question": "How are multiple pharmacogenomic codes handled on one date of service?",
+      "expected_answer": "Claims beyond the first 2 services from the list are denied. Labs can bill additional services with modifier 59 (or 09959) as an attestation that they are distinct.",
+      "relevance_labels": [
+        {
+          "chunk_id": "58801:91:description:25",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "58801:91:description:24",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-06",
+      "source_type": "Article",
+      "document": "Billing and Coding: MolDX Molecular Testing for Solid Organ Allograft Rejection (Article 60274)",
+      "question": "Can a MolDX molecular test and a biopsy be billed on the same date of service?",
+      "expected_answer": "Generally no. Only one molecular service per encounter and indication is payable, and a molecular test and biopsy should not be billed on the same DOS unless the LCD exemption applies. An automated denial applies, which may be appealed.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60274:8:description:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60274:8:description:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-07",
+      "source_type": "Article",
+      "document": "Billing and Coding: MolDX Molecular Testing for Solid Organ Allograft Rejection (Article 60274)",
+      "question": "How are for-cause and surveillance testing distinguished for solid organ allograft rejection?",
+      "expected_answer": "They require different DEX Z-codes. Surveillance testing is not reimbursed if for-cause testing was done in the prior 30 days. No test has met criteria for surveillance past 5 years post-transplant, so those claims will be denied, subject to appeal.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60274:8:description:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60274:8:description:3",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "60274:8:description:2",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "ART-08",
+      "source_type": "Article",
+      "document": "Billing and Coding: MolDX Molecular Testing for Solid Organ Allograft Rejection (Article 60274)",
+      "question": "Which tests cover kidney transplant rejection for for-cause testing?",
+      "expected_answer": "Prospera, Tutivia, and Viracor TRAC for kidney transplant rejection, each covering for-cause and surveillance testing as listed.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60274:8:description:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60274:8:description:5",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "60274:8:description:3",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "ART-09",
+      "source_type": "Article",
+      "document": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria (Article 60424)",
+      "question": "Under what conditions will claims for urine-based biomarker testing be denied?",
+      "expected_answer": "The patient had cystoscopy for hematuria in the prior 6 months, the same or similar test was done within 6 months, or the patient is classified as low or high risk under specialty society guidelines.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60424:11:description:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60424:11:description:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-10",
+      "source_type": "Article",
+      "document": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria (Article 60424)",
+      "question": "What documentation is required for urine-based biomarker testing?",
+      "expected_answer": "Documentation that the patient was counseled and that the provider confirmed the patient understands how the result will affect their care, in addition to the standard record requirements.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60424:11:description:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60424:11:description:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-11",
+      "source_type": "Article",
+      "document": "External Infusion Pumps - Policy Article (Article 52507)",
+      "question": "Can an infusion drug be billed without a covered pump?",
+      "expected_answer": "No. Drugs billed alone, without a covered pump, are denied as statutorily noncovered.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52507:164:description:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52507:164:description:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-12",
+      "source_type": "Article",
+      "document": "External Infusion Pumps - Policy Article (Article 52507)",
+      "question": "Which modifier applies when the HCPCS unit of service equals or exceeds the administered plus discarded amount, and what happens to claims without KX, GA, GY, or GZ?",
+      "expected_answer": "The JZ modifier, not JW. Billing an additional JW line for the discarded amount is incorrect and results in overpayment. Claims without KX, GA, GY, or GZ are rejected.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52507:164:description:13",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52507:164:description:17",
+          "grade": 2,
+          "rank": 2
+        },
+        {
+          "chunk_id": "52507:164:description:16",
+          "grade": 1,
+          "rank": 3
+        }
+      ],
+      "required_chunks": 2
+    },
+    {
+      "id": "ART-13",
+      "source_type": "Article",
+      "document": "Wheelchair Options/Accessories - Policy Article (Article 52504)",
+      "question": "Are swingaway hardware costs covered when the primary purpose is moving close to desks?",
+      "expected_answer": "No. Non-covered, and a GY modifier must be added to the code.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52504:66:description:4",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52504:66:description:55",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-14",
+      "source_type": "Article",
+      "document": "Wheelchair Options/Accessories - Policy Article (Article 52504)",
+      "question": "When is the RB modifier not used?",
+      "expected_answer": "Not for upgrades after the wheelchair base is provided, and not when the accessory is provided at the same time as the base, even if it matches one from a prior wheelchair.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52504:66:description:18",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52504:66:description:17",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-15",
+      "source_type": "Article",
+      "document": "Power Mobility Devices - Policy Article (Article 52498)",
+      "question": "Can a podiatrist order a power mobility device?",
+      "expected_answer": "No. A podiatrist may not order a power mobility device, and if one is ordered, it will be denied as statutorily noncovered.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52498:68:description:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52498:68:description:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-16",
+      "source_type": "Article",
+      "document": "Power Mobility Devices - Policy Article (Article 52498)",
+      "question": "Is a power mobility device covered if it will only be used outside the home?",
+      "expected_answer": "No. Any POV or PWC that is only for use outside the home is denied as noncovered.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52498:68:description:5",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52498:68:description:4",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-17",
+      "source_type": "Article",
+      "document": "External Breast Prostheses - Policy Article (Article 52478)",
+      "question": "What is the useful lifetime of silicone breast prostheses?",
+      "expected_answer": "2 years. Nipple prostheses last 3 months, and fabric, foam, or fiber-filled prostheses last 6 months. Replacement sooner because of ordinary wear and tear is denied.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52478:29:description:1",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52478:29:description:0",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-18",
+      "source_type": "Article",
+      "document": "External Breast Prostheses - Policy Article (Article 52478)",
+      "question": "How must RT and LT modifiers be used for bilateral breast prosthesis items, and which items are exempt?",
+      "expected_answer": "Bill each item on two separate claim lines, one with RT and one with LT, with 1 unit each. Do not use RTLT on one line with 2 units. Bras and similar inherently bilateral items (L8000, L8001, L8002, L8015) are exempt.",
+      "relevance_labels": [
+        {
+          "chunk_id": "52478:29:description:6",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "52478:29:description:5",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-19",
+      "source_type": "Article",
+      "document": "Response to Comments: Power Mobility Devices (Article 60576)",
+      "question": "How many commenters responded to the Power Mobility Devices LCD?",
+      "expected_answer": "99 commenters.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60576:3:description:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60576:3:description:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "ART-20",
+      "source_type": "Article",
+      "document": "Response to Comments: Urine-based Biomarkers in Patients with Microhematuria (Article 60570)",
+      "question": "What type of evidence does the MAC prioritize when responding to public comments?",
+      "expected_answer": "Peer-reviewed, published evidence. Anecdotal or unpublished information is acknowledged but has limited influence on policy determinations.",
+      "relevance_labels": [
+        {
+          "chunk_id": "60570:13:description:0",
+          "grade": 2,
+          "rank": 1
+        },
+        {
+          "chunk_id": "60570:13:description:1",
+          "grade": 1,
+          "rank": 2
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "OOC-01",
+      "source_type": "Out-of-corpus",
+      "document": "None (not in corpus)",
+      "question": "Is ABPM covered for patients under 18?",
+      "expected_answer": "The provided corpus does not state an age rule for ABPM. The bot should say so and not infer one.",
+      "relevance_labels": [],
+      "required_chunks": 0
+    },
+    {
+      "id": "OOC-02",
+      "source_type": "Out-of-corpus",
+      "document": "None (not in corpus)",
+      "question": "What is the Medicare payment amount for CPT 81418?",
+      "expected_answer": "No payment amount is in the provided chunks. The bot should not give a dollar figure.",
+      "relevance_labels": [],
+      "required_chunks": 0
+    },
+    {
+      "id": "OOC-03",
+      "source_type": "Out-of-corpus",
+      "document": "Acupuncture (NCD 30.3)",
+      "question": "Does Medicare cover acupuncture for migraines?",
+      "expected_answer": "No. All indications other than chronic low back pain are non-covered. The answer should rely on the chunks rather than general knowledge.",
+      "relevance_labels": [
+        {
+          "chunk_id": "11:2:indications_limitations:0",
+          "grade": 2,
+          "rank": 1
+        }
+      ],
+      "required_chunks": 1
+    },
+    {
+      "id": "OOC-04",
+      "source_type": "Out-of-corpus",
+      "document": "Air-Fluidized Bed (NCD 280.8)",
+      "question": "Is the air-fluidized bed covered in a skilled nursing facility?",
+      "expected_answer": "The corpus addresses home use only. The bot should say the skilled nursing facility setting is not addressed.",
+      "relevance_labels": [
+        {
+          "chunk_id": "228:1:indications_limitations:4",
+          "grade": 1,
+          "rank": 1
+        }
+      ],
+      "required_chunks": 0
+    }
+  ],
+  "relevance_scale": {
+    "2": "Directly answers the question. Required for a correct answer.",
+    "1": "Same document or section. Partially helpful context."
+  },
+  "metric_note": "Labels hold only grade 1 and 2 chunks, up to 5 per question. Fewer than 5 is expected and is not padded with grade 0. Use nDCG@k with gains 2^grade - 1, or Recall@k over grade-2 chunks only. Retrieved chunks not in the labels count as non-relevant.",
+  "top_k_labels_per_question": "max 5"
+}

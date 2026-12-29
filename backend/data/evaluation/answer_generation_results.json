@@ -1,0 +1,1732 @@
+[
+    {
+        "id": "NCD-01",
+        "question": "Under what conditions does Medicare cover 24-hour ambulatory esophageal pH monitoring?",
+        "expected_answer": "For suspected gastric reflux, only when the patient has diagnostic problems with atypical symptoms, or when symptoms suggest reflux but conventional tests have not confirmed it.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-02",
+        "question": "What does 24-hour ambulatory esophageal pH monitoring involve?",
+        "expected_answer": "Placement of an indwelling electrode in the lower esophagus to determine gastric reflux and measure abnormal esophageal acid exposure.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-03",
+        "question": "Under what circumstances does Medicare cover abortion?",
+        "expected_answer": "Only when the pregnancy results from rape or incest, or when a physical disorder, injury, or illness (including a life-endangering condition caused by the pregnancy) would, as certified by a physician, place the woman in danger of death unless an abortion is performed.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-04",
+        "question": "Coverage for abortion was restricted in 1999. What was restricted, and what legislation was cited?",
+        "expected_answer": "Coverage was restricted to pregnancies from rape or incest, or those endangering the mother's life, effective 03/1999, under sections 508 and 509 of the Omnibus Consolidated and Emergency Supplemental Appropriations Act for FY1999.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-05",
+        "question": "Is acupuncture covered by Medicare, and for what condition?",
+        "expected_answer": "Acupuncture is covered only for chronic low back pain, effective for dates of service on and after January 21, 2020. All other indications remain non-covered.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-06",
+        "question": "How many acupuncture visits are covered for chronic low back pain, and what is the annual cap?",
+        "expected_answer": "Up to 12 visits in 90 days, plus 8 more sessions for patients who are improving, with no more than 20 treatments per year. Treatment must stop if the patient is not improving or is regressing.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-07",
+        "question": "Can physician assistants or nurse practitioners furnish acupuncture for chronic low back pain?",
+        "expected_answer": "Yes, if they meet all applicable state requirements and hold a master's or doctoral degree in acupuncture or Oriental Medicine from an ACAOM-accredited school, plus a current, full, unrestricted state license. Auxiliary personnel must be supervised under 42 CFR 410.26 and 410.27.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "NCD-08",
+        "question": "Is acupuncture covered for fibromyalgia or osteoarthritis?",
+        "expected_answer": "No. Both are nationally non-covered. CMS found no convincing evidence of benefit, effective April 16, 2004.",
+        "generated_answer": "Acupuncture is **not covered** under Original Medicare for either **fibromyalgia** or **osteoarthritis**, based on current national coverage policies. Here's the detailed breakdown:\n\n### 1. **Osteoarthritis**\n- **Policy Reference**: [S1](/data/ncd?ncdid=284&ncdver=2) (NCD 30.3.2)  \n- **Coverage Status**: Nationally non-covered.  \n- **Rationale**: CMS determined that there is \"no convincing evidence\" for acupuncture's effectiveness in relieving pain for osteoarthritis. Study design flaws limit the ability to assess its utility, and thus acupuncture is deemed **not reasonable and necessary** under §1862(a)(1) of the Social Security Act. This determination applies to claims with dates of service on or after **April 16, 2004**.\n\n### 2. **Fibromyalgia**\n- **Policy Reference**: [S2](/data/ncd?ncdid=283&ncdver=2) (NCD 30.3.1)  \n- **Coverage Status**: Nationally non-covered.  \n- **Rationale**: Similar to osteoarthritis, CMS concluded that acupuncture lacks sufficient evidence to support its use for fibromyalgia pain relief. The policy explicitly states acupuncture is **not reasonable and necessary** for this condition, effective for claims on or after **April 16, 2004**.\n\n### 3. **Local Coverage Considerations**\n- **Policy Reference**: [S3](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8) (LCD for chronic pain, State ID 39)  \n- **Relevance**: This local policy mentions acupuncture as a measure with **limited recommendations** based on low-quality evidence. However, it applies only to **State 39** (likely a specific U.S. state) and is not binding for national Original Medicare. Providers in this jurisdiction may need to check local guidelines, but this does not override the national non-coverage determinations.\n\n### Key Limitations\n- The evidence does not mention exceptions, updates, or alternative coverage pathways for these conditions.  \n- The LCD reference ([S3]) is **local** and does not supersede the national non-coverage rulings.  \n\n### Conclusion\nUnder **Original Medicare (national policy)**, acupuncture is **not covered** for fibromyalgia or osteoarthritis. Providers should adhere to the national non-coverage determinations in [S1](#) and [S2](#). For local coverage details, providers in State 39 may need to consult the LCD in [S3](#), but this does not alter the national stance.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "284",
+                "display_id": "30.3.2",
+                "title": "Acupuncture for Osteoarthritis",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=284&ncdver=2"
+            },
+            {
+                "reference": "S2",
+                "document_id": "283",
+                "display_id": "30.3.1",
+                "title": "Acupuncture for Fibromyalgia",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=283&ncdver=2"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "NCD-09",
+        "question": "Under what conditions can Medicare cover an adult liver transplant for hepatocellular carcinoma?",
+        "expected_answer": "The patient is not a candidate for subtotal liver resection, the tumor is 5 cm or less, there is no macrovascular involvement, there is no identifiable extrahepatic spread, and the transplant is performed at a CMS-approved facility.",
+        "generated_answer": "Medicare covers an adult liver transplant for **hepatocellular carcinoma (HCC)** under specific conditions outlined in the National Coverage Determination (NCD) for Adult Liver Transplantation [S1], [S3]. Here are the key requirements:\n\n1. **Tumor Size**: The patient’s tumor(s) must be **less than or equal to 5 cm in diameter** [S1], [S3].  \n2. **No Macrovascular Involvement**: There must be **no macrovascular involvement** (e.g., tumor invasion of major blood vessels) [S1], [S3].  \n3. **No Extrahepatic Spread**: The tumor must **not have identifiable extrahepatic spread** to surrounding lymph nodes, lungs, abdominal organs, or bone [S3].  \n4. **Institutional Approval**: The transplant must be performed in a facility **approved by CMS as meeting institutional coverage criteria** for liver transplants [S1], [S3].  \n\n### Additional Context:\n- **Exclusions**: Coverage for HCC is **not extended to other malignancies** (e.g., cholangiocarcinoma, neuroendocrine tumors, or hemangioendothelioma), which remain nationally non-covered unless specified in later revisions [S2].  \n- **Historical Updates**: Coverage for HCC was explicitly added on **September 1, 2001**, and the criteria have remained largely unchanged since then [S1], [S2]. A 2012 update allowed coverage for specific cancers (e.g., extrahepatic cholangiocarcinoma) but did not alter the HCC criteria [S3].  \n\n### Limitations in Evidence:\n- The policies do not specify additional factors (e.g., patient age, overall health, or staging criteria beyond tumor size and spread).  \n- No documentation requirements for physician evaluation or multidisciplinary team input are explicitly mentioned in the retrieved evidence.  \n\nFor claims, ensure compliance with the facility’s CMS approval status and adherence to the listed tumor criteria. Always verify with the most current NCD (e.g., via [Source URL](/data/ncd?ncdid=70&ncdver=3)) for potential updates.  \n\n**References**: [S1], [S2], [S3]",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            },
+            {
+                "reference": "S2",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Revision History",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            },
+            {
+                "reference": "S3",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "NCD-10",
+        "question": "Which malignancies may MACs cover for adult liver transplant, and which remain excluded?",
+        "expected_answer": "Since June 21, 2012, MACs may cover extrahepatic unresectable cholangiocarcinoma, liver metastases from neuroendocrine tumor, and hemangioendothelioma. Other malignancies remain excluded.",
+        "generated_answer": "Medicare Administrative Contractors (MACs) may cover adult liver transplantation for specific malignancies under the **National Coverage Determination (NCD)** for Adult Liver Transplantation (Document ID: 70, Display ID: 260.1). Here’s the policy guidance:\n\n### **Covered Malignancies**  \nMACs may cover liver transplantation for the following malignancies **when furnished in an approved Liver Transplant Center** and meeting additional criteria:  \n1. **Extrahepatic unresectable cholangiocarcinoma (CCA)** [S1](#S1), [S3](#S3).  \n2. **Liver metastases due to a neuroendocrine tumor (NET)** [S1](#S1), [S3](#S3).  \n3. **Hemangioendothelioma (HAE)** [S1](#S1), [S3](#S3).  \n\nThese coverages became effective for claims with dates of service on or after **June 21, 2012** [S1](#S1).  \n\n### **Excluded Malignancies**  \nAll **other malignancies** are **nationally excluded** from coverage. The NCD explicitly states:  \n- \"All other nationally non-covered malignancies continue to remain nationally non-covered\" [S1](#S1).  \n- \"Adult liver transplantation for other malignancies remains excluded from coverage\" [S2](#S2).  \n\n### **Key Coverage Conditions**  \n1. **Facility Approval**: The transplant must occur at a CMS-approved Liver Transplant Center [S3](#S3).  \n2. **Tumor Characteristics**: For covered malignancies, the patient’s tumor(s) must meet specific criteria (e.g., ≤5 cm in diameter, no macrovascular involvement, no extrahepatic spread) [S3](#S3).  \n\n### **Limitations and Notes**  \n- The policies do **not list all excluded malignancies**, only stating that any malignancy not explicitly covered is excluded.  \n- MACs have discretion to determine coverage for the three specified malignancies [S1](#S1).  \n\n### **Policy References**  \n- **Covered Malignancies**: [S1](#S1), [S3](#S3).  \n- **Excluded Malignancies**: [S1](#S1), [S2](#S2).  \n- **Facility and Tumor Requirements**: [S3](#S3).  \n\nThis guidance reflects national policy. Local Coverage Determinations (LCDs) may impose additional restrictions, but no LCD evidence was provided in the query.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Revision History",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            },
+            {
+                "reference": "S2",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            },
+            {
+                "reference": "S3",
+                "document_id": "70",
+                "display_id": "260.1",
+                "title": "Adult Liver Transplantation",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=70&ncdver=3"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "NCD-11",
+        "question": "What must be true before Medicare covers an air-fluidized bed for a pressure sore?",
+        "expected_answer": "A stage 3 or 4 pressure sore; the patient is bedridden or chair-bound; institutionalization would otherwise be required; and a physician has ordered it after at least one month of conservative treatment without progression.",
+        "generated_answer": "To determine whether Medicare covers an air-fluidized bed for a pressure sore, the following conditions must be met under the **National Coverage Determination (NCD)** for air-fluidized beds (Document ID: 228, Display ID: 280.8) [S1], [S2], [S3]:\n\n### 1. **Stage of Pressure Sore**  \nThe patient must have a **stage 3 (full thickness tissue loss)** or **stage 4 (deep tissue destruction)** pressure sore. This is a core criterion for coverage under the NCD [S1].\n\n### 2. **Mobility Limitations**  \nThe patient must be **bedridden or chair-bound due to severely limited mobility**. This condition is explicitly required to justify the use of an air-fluidized bed for pressure sore management [S1].\n\n### 3. **Institutionalization Risk**  \nWithout an air-fluidized bed, the patient would **require institutionalization** (e.g., admission to a skilled nursing facility). This is a critical factor in determining the necessity of the equipment [S1].\n\n### 4. **Physician Order**  \nA **written order from the attending physician** must be provided to the supplier **before delivery** of the equipment. Payment for the bed itself is covered, but **caregiver costs or architectural modifications** (e.g., electrical upgrades) are explicitly excluded [S2].\n\n### 5. **Contraindications**  \nCoverage is limited to cases where there are **no contraindications**, such as:  \n- **Insufficient electrical systems** to support the bed’s energy consumption.  \n- **Other known contraindications** (e.g., specific medical conditions or safety risks).  \nThese exclusions are part of the NCD’s limitations [S2].\n\n### 6. **Conservative Treatment Requirement**  \nPer a policy revision effective **November 1, 2000**, **conservative treatment** (e.g., standard wound care, repositioning, or pressure-relieving devices) must be attempted **before** considering coverage for an air-fluidized bed. This requirement is part of the NCD’s revision history [S3].\n\n---\n\n### Key Limitations and Notes:  \n- **Coverage Scope**: Payment is limited to the **equipment itself**, not ancillary services or modifications.  \n- **Documentation**: The physician’s order and evidence of institutionalization risk must be documented.  \n- **Policy Updates**: The conservative treatment requirement (added in 2000) is a critical but less explicitly stated criterion in the main policy text [S3].  \n\nFor further details, refer to the full NCD: [CMS NCD 280.8](/data/ncd?ncdid=228&ncdver=1).  \n\nIf any of these conditions are not met, Medicare coverage for an air-fluidized bed may be denied. Always verify the most current policy language, as revisions may affect eligibility.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S2",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S3",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Revision History",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "NCD-12",
+        "question": "When is home use of an air-fluidized bed not covered?",
+        "expected_answer": "When the patient has coexisting pulmonary disease, needs wet soaks or moist dressings without an occlusive covering, has a caregiver who is unwilling or unable to provide care, has inadequate structural support or electrical capacity, or has other known contraindications.",
+        "generated_answer": "Home use of an air-fluidized bed under Original Medicare is **not covered** under the following specific circumstances, as outlined in the National Coverage Determination (NCD) for air-fluidized beds [S1]:\n\n1. **Coexisting pulmonary disease**: The patient has a condition such as chronic obstructive pulmonary disease (COPD) or other lung disorders. The lack of firm back support in the air-fluidized bed makes coughing ineffective, and dry air inhalation may thicken pulmonary secretions [S1].\n\n2. **Need for wet soaks or moist dressings without occlusive coverings**: The patient requires treatment with wet soaks or moist wound dressings that are not protected by an impervious covering (e.g., plastic wrap) [S1].\n\n3. **Inadequate caregiver support**: The caregiver is unwilling or unable to provide the specialized care required for the patient using the air-fluidized bed [S1].\n\n4. **Structural support limitations**: The home environment lacks sufficient structural support to bear the weight of the air-fluidized bed system (which generally weighs 1,600 pounds or more) [S1].\n\n5. **Insufficient electrical capacity**: The home’s electrical system cannot accommodate the increased energy consumption required by the air-fluidized bed [S1].\n\n6. **Other contraindications**: Any other clinically documented contraindications not explicitly listed above [S1].\n\n---\n\n### Key Coverage Criteria (for context):\nWhile the above conditions **exclude** coverage, the NCD also specifies **when home use is covered** [S2]:\n- The patient must have a **stage 3 or 4 pressure sore**.\n- The patient must be **bedridden or chair-bound** due to severe mobility limitations.\n- Institutionalization would be required **without** the air-fluidized bed.\n\nAdditionally, a **trained caregiver** and **physician oversight** (monthly reevaluation) are required for coverage [S3].\n\n---\n\n### Limitations in Evidence:\n- The retrieved evidence does not address **state-specific local coverage determinations (LCDs)**, which may impose additional restrictions.\n- No explicit conflicts exist in the cited policies, as [S1] is the sole source detailing exclusions.\n\nFor billing purposes, providers must ensure all **exclusion criteria** in [S1] are explicitly documented and that the patient meets the **coverage criteria** in [S2] and [S3]. \n\nSource: [S1](/data/ncd?ncdid=228&ncdver=1) (NCD 280.8).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S2",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S3",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-01",
+        "question": "Which external infusion pump codes are covered for which indications?",
+        "expected_answer": "E0779, E0780, E0781, E0788, and E0791 are covered for indications I-III, V(A)-V(D), V(F), V(G), V(I), and V(J). Other pumps fall under IV, V(E), and V(H).",
+        "generated_answer": "Under Original Medicare, the coverage of external infusion pump codes is governed by **Local Coverage Determination (LCD)** [S1], [S2], [S3], which applies to **State ID 39** (likely Florida). Here’s a structured summary of the policy:\n\n---\n\n### **Covered Infusion Pump Codes**\nThe following **external infusion pump codes** are covered for specific indications:  \n- **E0779, E0780, E0781, E0788, E0791**  \n  These codes are covered for **indications I–III, V(A)–V(D), V(F), V(G), V(I), and V(J)** [S1].  \n\n- **E0784** (insulin infusion pump) is explicitly mentioned in [S3] as an exception for supply codes A4224 and A4225, but the broader coverage for E0784 is not detailed in the retrieved text.\n\n---\n\n### **Specific Indications**\n1. **Deferoxamine for chronic iron overload**  \n   - Covered under **indication I–V** (specifically, the treatment of chronic iron overload is referenced in [S1]).  \n   - Requires documentation of the medical necessity for this use.\n\n2. **Other Indications**  \n   - The LCD specifies coverage for **indications I–III, V(A)–V(D), V(F), V(G), V(I), and V(J)**, but the **exact definitions of these indications** (e.g., IV therapy, chemotherapy, etc.) are **not detailed** in the retrieved text. This is a limitation in the evidence.\n\n---\n\n### **Denial Criteria**\n- **Denial for thromboembolic disease/pulmonary embolism**  \n  - Infusion pumps are denied for **home settings** when used for **heparin infusion** to treat thromboembolic disease or pulmonary embolism [S2].  \n  - This is a specific exclusion.\n\n- **Denial for infusion controller device (E1399)**  \n  - Not considered reasonable and necessary [S2].\n\n- **Supply coding restrictions**  \n  - Claims for **A4224 and A4225** (infusion supplies) with pumps other than **E0784** are denied as incorrect coding [S3].\n\n---\n\n### **Limitations in the Evidence**\n- The **exact definitions of indications I–V** are **not provided** in the retrieved text, limiting detailed guidance on specific use cases.  \n- The policy is a **Local Coverage Determination (LCD)**, meaning it applies only to **State ID 39** (Florida), not nationwide.  \n- No mention of **national coverage policies (NCDs)** for infusion pumps is included in the retrieved evidence.\n\n---\n\n### **Conclusion**\nThe codes **E0779, E0780, E0781, E0788, E0791** are covered for specific indications (I–III, V(A)–V(D), V(F), V(G), V(I), V(J)), including deferoxamine for chronic iron overload. Coverage depends on meeting the criteria for these indications and excludes certain uses (e.g., heparin for thromboembolic disease). For precise indication details or state-specific nuances, refer to the full LCD at [CMS LCD Link](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-02",
+        "question": "How often must a beneficiary on continuous subcutaneous insulin be evaluated to keep coverage?",
+        "expected_answer": "At least every 3 months.",
+        "generated_answer": "To maintain Medicare coverage for a beneficiary using a continuous subcutaneous insulin infusion (CSII), the **treating practitioner must evaluate the beneficiary at least every 3 months** [S1]. This evaluation is a required condition for continued coverage of the external insulin pump and associated supplies.  \n\n### Key Policy Details:\n1. **Evaluation Frequency**:  \n   - The beneficiary must be \"seen and evaluated by the treating practitioner at least every 3 months\" [S1].  \n   - The practitioner must manage multiple beneficiaries on CSII therapy and collaborate with a multidisciplinary team (e.g., nurses, diabetic educators, dieticians) familiar with CSII care [S1].  \n\n2. **Equipment Requirements**:  \n   - The infusion pump must be the ambulatory model **E0784** (as other pumps are denied as not reasonable and necessary) [S1].  \n\n3. **Documentation Needs**:  \n   - While not directly addressing evaluation frequency, related policies (e.g., [S2]) emphasize the need for **glucose self-testing at least 4 times daily** or use of a continuous glucose monitor (CGM) to meet monitoring requirements. These must be documented in the beneficiary’s medical records.  \n\n### Policy Scope and Limitations:\n- This requirement is part of a **local coverage policy (LCD)** specific to **State 39** [S1][S2]. It may not apply to other states, which could have different coverage rules.  \n- The evidence does not specify whether the 3-month interval applies to all beneficiaries or if exceptions exist for specific clinical scenarios.  \n\nFor healthcare billing professionals, ensure evaluations are documented and that the E0784 pump is used to avoid claim denials. Always verify local coverage rules for the beneficiary’s state.  \n\n**References**:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52507",
+                "display_id": null,
+                "title": "External Infusion Pumps - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-03",
+        "question": "What are the minimum criteria for an external insulin pump?",
+        "expected_answer": "At least 3 injections per day for 6 months before pump start, with glucose self-testing averaging 4 or more times per day over the prior 2 months, plus one qualifying criterion (HbA1c above 7%, recurring hypoglycemia, wide pre-meal fluctuations, dawn phenomenon above 200 mg/dL, or severe glycemic excursions), along with the C-peptide and autoantibody requirements.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "LCD-04",
+        "question": "Can a supplier ship a 3-month supply of insulin pump supplies automatically on a schedule?",
+        "expected_answer": "No. The supplier must contact the beneficiary and document an affirmative response before each refill, no sooner than 30 days before the supply ends. Delivery may occur no sooner than 10 days before the expected end. Supply may not exceed 3 months at a time.",
+        "generated_answer": "A supplier **cannot automatically ship a 3-month supply of insulin pump supplies on a schedule** under Medicare Part B (Original Fee-for-Service) policies. This restriction is explicitly outlined in **Local Coverage Determination (LCD)** [S3], which governs refill requirements for Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS).  \n\n### Key Policy Requirements:\n1. **Prospective Billing Requirement**:  \n   Refills for DMEPOS items (including insulin pump supplies) must be billed based on **prospective use**, not retrospective use. Suppliers cannot automatically ship supplies on a pre-determined schedule without prior beneficiary confirmation [S3].  \n\n2. **Beneficiary Contact Mandate**:  \n   Before dispensing a refill, the supplier must:  \n   - **Contact the beneficiary** (or designee) to obtain an **affirmative response** confirming the refill is needed.  \n   - Document this interaction in the medical records.  \n   - Ensure the refill is not shipped automatically, even if the beneficiary has previously authorized recurring supplies [S3].  \n\n3. **Timing Requirements**:  \n   - Contact with the beneficiary must occur **no sooner than 30 calendar days prior** to the expected end of the current supply.  \n   - Delivery of the refill must occur **no sooner than 10 calendar days prior** to the expected end of the current supply [S3].  \n\n### Exceptions and Context:\n- The **JL modifier** (for 3-month insulin supplies) is applicable for billing purposes under **Local Coverage Determination (LCD)** [S1], but this pertains to **modifier use** and **coinsurance limits**, not shipping schedules.  \n- **Medical necessity** for insulin pump supplies also requires regular evaluation by the treating practitioner every 3 months [S2], but this does not override the refill contact rules in [S3].  \n\n### Conclusion:\nAutomatic shipping of a 3-month insulin pump supply is **not permitted** under Medicare policies. Suppliers must **manually confirm** with the beneficiary before dispensing refills, regardless of prior authorization. This ensures compliance with prospective billing and beneficiary engagement requirements [S3].  \n\n**References**:  \n- [S3] Refill requirements for DMEPOS items.  \n- [S1] Modifier rules for insulin supplies (context only).  \n- [S2] Medical necessity and practitioner involvement (context only).  \n\n**Limitation**: The evidence does not specify whether the 3-month supply in question refers to insulin (J1817) or pump supplies (E0784). However, the refill rules in [S3] apply broadly to all DMEPOS items, including insulin pump supplies.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "52507",
+                "display_id": null,
+                "title": "External Infusion Pumps - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-05",
+        "question": "Is an IV pole (E0776) covered with an ambulatory infusion pump?",
+        "expected_answer": "No. It is covered only with a stationary pump (E0791). Billing it with an ambulatory pump is considered not reasonable and necessary.",
+        "generated_answer": "The coverage of an IV pole (E0776) with an ambulatory infusion pump is governed by **local coverage policy** [S1]. According to the policy:\n\n- **An IV pole (E0776) is covered only when a stationary infusion pump (E0791) is covered** [S1].  \n- **It is considered not reasonable and necessary if billed with an ambulatory infusion pump** (e.g., E0779, E0780, E0781, E0784, E0788, or K0455) [S1].  \n\n### Key Policy Details:\n1. **Ambulatory infusion pumps** (e.g., E0781) are portable, battery-operated devices designed for use by the beneficiary while moving [S2].  \n2. **Stationary infusion pumps** (E0791) are larger, fixed devices typically mounted on poles [S2].  \n3. Supplies for maintaining infusion catheters or pumps (e.g., A4221, A4224, A4228) are covered during active infusion pump use but are **not directly relevant to IV pole coverage** [S1].  \n\n### Limitations:\n- The policy applies to **state-specific local coverage** (State ID: 39) [S1].  \n- No national coverage policy (NCD) is explicitly referenced in the evidence.  \n\n### Conclusion:\n**An IV pole (E0776) is not covered when billed with an ambulatory infusion pump** (e.g., E0781) under this local coverage policy. Coverage of the IV pole is contingent on the use of a stationary infusion pump (E0791).  \n\nFor further details, refer to the full policy: [S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180).  \n\n**Note:** This guidance is specific to the jurisdiction and policy referenced. Always verify coverage with the applicable Medicare Administrative Contractor (MAC) for the beneficiary’s state.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52507",
+                "display_id": null,
+                "title": "External Infusion Pumps - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33794",
+                "display_id": null,
+                "title": "External Infusion Pumps",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33794&ver=180"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-06",
+        "question": "When are elevating legrests covered for a wheelchair?",
+        "expected_answer": "When the beneficiary has a musculoskeletal condition or cast or brace that prevents 90-degree knee flexion, has significant lower-extremity edema requiring an elevating legrest, or meets the criteria for a reclining back.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "LCD-07",
+        "question": "What must be documented for a non-complex Group 2 seat elevator power wheelchair (K0830/K0831)?",
+        "expected_answer": "The PWC must be the primary means of mobility in the home. The patient must rely on the upper extremities for transfers or reaching, and need at least 50% assistance for transfers or MRADLs. A specialty evaluation by an LCMP and an ATP assessment by a RESNA-certified supplier are required.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "LCD-08",
+        "question": "Does the seat elevation NCD cover non-complex power wheelchairs automatically?",
+        "expected_answer": "No. NCD 280.16 covers complex rehabilitative PWCs. It gives DME MACs discretion to determine coverage for seat elevation on non-complex PWCs.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "LCD-09",
+        "question": "What must be documented for urine-based biomarker testing in microhematuria to be covered?",
+        "expected_answer": "Clinical presentation of MH, all other causes ruled out, no urologic malignancy history, intermediate risk per guidelines, no cystoscopy for hematuria in the prior 6 months, counseling with intent to forgo cystoscopy, and no same or similar test in the prior 6 months.",
+        "generated_answer": "To determine what must be documented for urine-based biomarker testing in microhematuria (MH) to be covered under Original Medicare, the following requirements are specified in the **Local Coverage Determination (LCD) L40378** (reference [S3]) and its associated billing guidance (reference [S1]):\n\n---\n\n### **Required Documentation for Coverage**\n1. **Clinical Presentation of MH**:  \n   The patient must present with microhematuria, and **all other potential causes of hematuria must be ruled out** [S3]. Documentation should confirm exclusion of non-urologic causes (e.g., trauma, infection, or non-malignant conditions).\n\n2. **Absence of Urologic Malignancy**:  \n   The patient must **not have a current or previous diagnosis of urothelial or other urologic malignancy** [S3]. Documentation should include a clear history and/or imaging/cytology results to exclude malignancy.\n\n3. **Intermediate Risk Stratification**:  \n   The patient must be **classified as intermediate risk** according to published specialty society guidelines (e.g., AUA, EAU, or other recognized guidelines) [S3]. Documentation must include the risk stratification criteria used and the patient’s classification.\n\n4. **No Recent Cystoscopy**:  \n   The patient must **not have undergone cystoscopy for hematuria within the preceding 6 months** [S3]. Documentation should include the date of the last cystoscopy (if any) to confirm the 6-month exclusion period.\n\n5. **Counseling and Intent to Forgo Cystoscopy**:  \n   The patient must have been **appropriately counseled** about the role of biomarker testing and must **intend to forgo cystoscopy contingent on test results** [S3]. Documentation should include a record of counseling (e.g., signed consent) and the patient’s stated intent.\n\n6. **No Prior Similar Testing**:  \n   The patient must **not have been tested with the same or similar biomarker test within the previous 6 months** [S3]. Documentation should include prior testing dates and test names to confirm the 6-month gap.\n\n7. **Intended-Use Population**:  \n   The patient must **fall within the intended-use population** for which the biomarker test was developed and validated [S3]. Documentation should reference the test’s FDA clearance or approval and its specified patient population.\n\n---\n\n### **Utilization Parameters (Denial Triggers)**\nClaims will be denied if any of the following apply:  \n- Recent cystoscopy within 6 months [S1].  \n- Same/similar testing within 6 months [S1].  \n- Patient is classified as **low- or high-risk** according to guidelines [S1].  \n\nThese criteria are part of the LCD’s \"reasonable and necessary\" requirements and must be explicitly excluded in the documentation.\n\n---\n\n### **Coding and Billing Guidance**\n- Refer to the **billing and coding article (A60424)** for coding instructions [S1].  \n- Use appropriate modifiers for non-covered services (e.g., `-GA` for non-covered services) [S1].  \n\n---\n\n### **Limitations in Evidence**\n- The **specific documentation forms** (e.g., templates for counseling records) are not detailed in the retrieved evidence.  \n- The LCD (S3) is **state-specific** (State ID 39), so coverage may vary by jurisdiction.  \n\n---\n\n### **Summary**\nFor urine-based biomarker testing to be covered, **all conditions in [S3]** must be documented, including ruling out alternative causes, risk stratification, absence of recent cystoscopy/testing, and counseling. Billing guidance is provided in [S1], but local coverage policies (LCDs) may impose additional state-specific requirements. Always verify jurisdictional applicability and consult the full LCD for detailed criteria.  \n\n**References**:  \n- [S3]: [https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38)  \n- [S1]: [https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60424",
+                "display_id": null,
+                "title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11"
+            },
+            {
+                "reference": "S2",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Associated Information",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-10",
+        "question": "Can urine-based biomarker testing be used for patients classified as high risk?",
+        "expected_answer": "No. High-risk stratification under applicable specialty society guidelines is listed as a limitation.",
+        "generated_answer": "Urine-based biomarker testing is **not covered for patients classified as high risk** under Medicare's current policies. Here's the detailed analysis:\n\n### Key Policy Findings:\n1. **High-Risk Patients**:  \n   - **S1** states that urine-based biomarker testing may be considered for patients \"clinically risk-stratified as high risk\" per specialty guidelines. However, **S3 explicitly contradicts this**, noting there is **insufficient evidence** to support using urine-based biomarkers (UBBs) to eliminate the need for cystoscopy in **high-risk patients** during initial evaluation. The 2025 AUA/SUFU guidelines also do not endorse UBBs for high-risk patients [S3].\n\n2. **Intermediate-Risk Patients**:  \n   - **S2** and **S3** clarify that urine-based biomarkers are considered reasonable and necessary **only for intermediate-risk patients** who meet specific criteria (e.g., no prior urologic malignancy, no recent cystoscopy, and shared decision-making with the patient). These conditions do not apply to high-risk patients [S2][S3].\n\n3. **Documentation Requirements**:  \n   - If a provider attempts to use urine-based biomarker testing for high-risk patients, **S1** outlines documentation requirements (e.g., patient counseling, legible records, ICD-10-CM codes). However, **S3** indicates that such use would not meet Medicare's coverage criteria due to lack of evidence.\n\n### Limitations in Evidence:\n- **Conflict Between Policies**:  \n  While **S1** allows testing for high-risk patients, **S3** explicitly states there is **insufficient evidence** to support this use. This creates a conflict in the policies, but **S3** emphasizes the lack of evidence for high-risk patients, overriding the broader language in **S1**.\n- **No Coverage for High-Risk**:  \n  Medicare's LCD (S2/S3) and the analysis of evidence (S3) **do not support coverage** for high-risk patients. The policies focus on **intermediate-risk** patients, not high-risk.\n\n### Conclusion:\nUrine-based biomarker testing is **not covered** for patients classified as high risk under Medicare's current policies. Providers must adhere to **intermediate-risk criteria** (per S2/S3) and cannot rely on S1's language for high-risk patients, as the evidence does not support coverage for this group. \n\nFor further details, refer to:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38)  \n- [S3](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60424",
+                "display_id": null,
+                "title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11"
+            },
+            {
+                "reference": "S2",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Analysis of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-11",
+        "question": "How many facet joint diagnostic, therapeutic, and radiofrequency sessions are allowed per region in a rolling 12 months?",
+        "expected_answer": "Up to 4 diagnostic facet joint sessions and up to 4 therapeutic facet injection sessions per covered spinal region in a rolling 12 months.",
+        "generated_answer": "Under Original Medicare, the number of facet joint diagnostic, therapeutic, and radiofrequency (RFA) sessions allowed per spinal region in a rolling 12 months is governed by **local coverage policies** (LCDs), not national coverage determinations (NCDs). The specific policy referenced here is **LCD 34892** (State ID 39), which applies to **Part B** services in that jurisdiction. \n\n### Policy Details:\n1. **Diagnostic Facet Joint Sessions**  \n   - **Limit**: No more than **4 diagnostic sessions** per spinal region in a rolling 12 months.  \n   - **Conditions**: The patient must demonstrate a consistent positive response (≥80% pain relief) after the first diagnostic injection, with relief duration consistent with the agent used [S3].  \n\n2. **Therapeutic Facet Joint Injections**  \n   - **Limit**: No more than **4 therapeutic sessions** per spinal region in a rolling 12 months.  \n   - **Conditions**: Therapeutic injections are covered if the patient meets specific criteria, including a confirmed diagnosis of facet joint pain and response to diagnostic testing [S1].  \n\n3. **Radiofrequency (RFA) Sessions**  \n   - **Limit**: No more than **2 RFA sessions** per spinal region in a rolling 12 months.  \n   - **Conditions**: Repeat RFA requires at least **50% consistent improvement** in pain or functional outcomes (e.g., ADLs) for **6 months** following the initial procedure [S2].  \n\n### Key Notes:\n- **Local Policy**: This is a **state-specific** LCD (State ID 39) and may not apply nationwide. Coverage details can vary by Medicare Administrative Contractor (MAC) [S1][S2][S3].  \n- **Part B Coverage**: These limits apply to **Part B** services (e.g., outpatient procedures) under the referenced LCD.  \n- **Documentation Requirements**: Providers must document adherence to the specified criteria (e.g., pain relief percentages, duration of improvement) to justify coverage [S1][S2][S3].  \n\nFor precise application, confirm the state-specific LCD details via the [CMS Medicare Coverage Database](https://www.cms.gov/medicare-coverage-database/). If the user’s jurisdiction differs, additional local policies may apply.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            },
+            {
+                "reference": "S2",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            },
+            {
+                "reference": "S3",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-12",
+        "question": "Is moderate sedation or general anesthesia covered for facet joint injections?",
+        "expected_answer": "No. Moderate or deep sedation, general anesthesia, and MAC are not medically reasonable and necessary during facet injections. Facet procedures without CT or fluoroscopic guidance are also non-covered, and ultrasound guidance is not acceptable.",
+        "generated_answer": "Under the Local Coverage Determination (LCD) for **Facet Joint Interventions for Pain Management** (Document ID 34892, State ID 39), **moderate sedation** and **general anesthesia** are **not considered medically reasonable and necessary** for **facet joint injections** under standard circumstances. Here’s the detailed breakdown:\n\n### Key Policy Provisions:\n1. **Moderate Sedation**:  \n   - The LCD states that moderate sedation may be considered on a **case-by-case basis** only if there is **documented medical necessity**, such as a longstanding history of inability to cooperate, medical conditions precluding the procedure, or inability to remain motionless. However, **routine use** of moderate sedation or monitored anesthesia care (MAC) is explicitly excluded [S1].  \n   - For **facet injections**, the LCD explicitly states that **moderate or deep sedation, general anesthesia, and MAC are not considered medically reasonable and necessary** [S2].\n\n2. **General Anesthesia**:  \n   - Similar to moderate sedation, general anesthesia is **not covered** for facet joint injections unless specific conditions are met. The LCD emphasizes that **routine use** of these anesthetic techniques is not justified for this procedure [S2].\n\n3. **Limitations and Exclusions**:  \n   - The LCD applies to **spinal regions** (cervical, thoracic, lumbar) and limits interventions to **one spinal region per session** [S3].  \n   - **Facet injections without CT/fluoroscopic guidance** are also excluded [S2].  \n\n### Coverage Conditions:\n- **Documentation Requirements**: If a provider believes sedation is necessary, they must document **specific medical necessity** (e.g., patient inability to cooperate, contraindications). However, **patient anxiety or preference alone is insufficient** [S1].  \n- **Exclusions**: Routine use of sedation or general anesthesia is not covered. Coverage is limited to **diagnostic or therapeutic interventions** with clear justification (e.g., inability to perform RFA) [S3].\n\n### Jurisdiction and Scope:\n- These policies are **local coverage policies (LCDs)** specific to **State ID 39**. For **national coverage determinations (NCDs)**, the answer would require referencing CMS’s National Coverage Database (NCD) for facet joint injections, which may differ. However, the provided evidence does not include NCDs for this procedure.\n\n### Conclusion:\n**Medicare (via the LCD for State ID 39)** does **not cover** moderate sedation or general anesthesia for facet joint injections under standard circumstances. Coverage is limited to **specific cases with documented medical necessity**, and routine use is explicitly excluded. For national coverage, additional NCD references would be required, but the provided evidence does not include them.  \n\n**References**:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130)  \n- [S3](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130)  \n\nNote: This analysis applies to the **local coverage policy** for State ID 39. National coverage (NCD) requirements may vary.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            },
+            {
+                "reference": "S2",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            },
+            {
+                "reference": "S3",
+                "document_id": "34892",
+                "display_id": null,
+                "title": "Facet Joint Interventions for Pain Management",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34892&ver=130"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-13",
+        "question": "How many corticosteroid injections are covered for carpal tunnel syndrome?",
+        "expected_answer": "Up to 3 injections involving the same median nerve, at intervals of no less than 2 months.",
+        "generated_answer": "Under Original Medicare, the coverage for corticosteroid injections for carpal tunnel syndrome (CTS) is governed by **local coverage policies** (LCDs), not national coverage determinations (NCDs). The relevant policy is **LCD 40300** (State ID 39, jurisdiction: Kentucky), which outlines specific conditions for coverage. Here's the breakdown:\n\n### Maximum Number of Injections\n- **Up to 3 corticosteroid injections** involving the same median nerve are considered reasonable and necessary for short-term management of CTS, provided they meet specific criteria [S2].  \n- The policy explicitly states that **more than 3 injections** are not supported by current evidence [S2].  \n\n### Coverage Conditions\n1. **Clinical Indication**: Injections must be supported by a documented clinical indication and expected therapeutic benefit [S2].  \n2. **Interval Requirement**: Injections should be spaced **at least 2 months apart** [S2].  \n3. **Individualized Treatment**: Repeat injections should be based on documented clinical response (e.g., objective or patient-reported improvement) and ongoing treatment need [S2].  \n\n### Key Evidence\n- A 2014 consensus guideline recommended **up to 3 injections** of intermediate-acting corticosteroids (e.g., methylprednisolone, triamcinolone) for CTS [S1].  \n- A 2024 AAOS guideline noted **limited long-term efficacy** of corticosteroid injections for CTS, though short-term benefits may still justify their use [S1].  \n\n### Limitations\n- The **LCD is jurisdictional** (State ID 39), so this policy applies only to Medicare beneficiaries in Kentucky. Other states may have different local policies.  \n- The **study in S3** reported some patients receiving a second injection (45% of cases), but this reflects real-world practice, not a policy endorsement for more than 3 injections.  \n\n### Conclusion\nOriginal Medicare (via LCD 40300) covers **up to 3 corticosteroid injections** for CTS under specific conditions. Providers must document clinical justification, intervals, and response to treatment. Coverage beyond 3 injections is not supported by the evidence provided.  \n\nFor national coverage policies, further clarification would be needed, as the retrieved evidence pertains exclusively to local coverage.  \n\n**References**:  \n[S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8), [S2](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            },
+            {
+                "reference": "S2",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-14",
+        "question": "Is therapeutic ganglion impar block covered?",
+        "expected_answer": "No. Therapeutic ganglion impar block and denervation are considered investigational and non-covered.",
+        "generated_answer": "Therapeutic ganglion impar block (GIB) is **not covered** under the **local coverage policy** (LCD) referenced in the evidence provided. Specifically, **LCD 40300** (State ID 39) explicitly states that GIB and denervation procedures are considered **investigational** and therefore **non-covered** due to insufficient evidence of clinical benefit [S1]. \n\n### Key Policy Details:\n1. **Coverage Decision**:  \n   - The LCD concludes that while some studies (e.g., a retrospective cohort study in Turkey) describe GIB use for chronic coccygodynia, these studies lack high-quality evidence (e.g., randomized controlled trials) to meet the statutory standard for Medicare coverage [S2].  \n   - The absence of robust efficacy data leads to the determination that GIB is **investigational** [S1].\n\n2. **Limitations**:  \n   - The LCD applies only to **State ID 39** (a local jurisdiction) and does not represent federal (national) coverage policy.  \n   - Original Medicare (Medicare Part B) typically follows **National Coverage Determinations (NCDs)**, not local LCDs. If the user is enrolled in a Medicare Advantage plan or a state-specific Medicare program that adopts this LCD, coverage may differ.\n\n3. **Documentation Requirements**:  \n   - The LCD does not specify documentation requirements for coverage, as the procedure is deemed non-covered. Providers should consult the **Medicare Coverage Database** for state-specific policies or contact Medicare Administrative Contractors (MACs) for clarification.\n\n### Conclusion:\nUnder the **LCD 40300** (State ID 39), therapeutic ganglion impar blocks are **non-covered**. For **Original Medicare Fee-for-Service**, coverage depends on **national policies** (NCDs), which were not provided in the evidence. Providers should verify coverage with the relevant MAC or check the [Medicare Coverage Database](https://www.cms.gov/medicare-coverage-database) for state-specific rules. \n\n**References**:  \n[S1] LCD 40300: Coverage section.  \n[S2] LCD 40300: Systematic review analysis.  \n[S3] LCD 40300: Indications list (does not address coverage).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            },
+            {
+                "reference": "S2",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Analysis of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40300",
+                "display_id": null,
+                "title": "Peripheral Nerve Injections and Procedures for Chronic Pain",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40300&ver=8"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-15",
+        "question": "What is the weight threshold for a heavy duty walker?",
+        "expected_answer": "Over 300 pounds. A heavy duty walker (E0148, E0149) denied if the beneficiary weighs 300 pounds or less.",
+        "generated_answer": "The weight threshold for a **heavy duty walker** (E0148, E0149) under Original Medicare is **more than 300 pounds**. According to CMS Local Coverage Determination (LCD) [S1], a heavy duty walker is covered for beneficiaries who meet the standard walker criteria **and** weigh **more than 300 pounds**. If a beneficiary weighs **300 pounds or less**, the heavy duty walker is denied as not reasonable and necessary.  \n\n### Key Policy Details:\n- **Coverage Criteria**: The beneficiary must meet the standard walker criteria (e.g., mobility limitations, safety use, functional improvement) and exceed the 300-pound threshold [S1].  \n- **Documentation Requirements**: Providers must document the beneficiary’s weight and functional mobility deficits to justify the heavy duty walker [S1].  \n- **Exclusions**: If the beneficiary’s weight is 300 pounds or less, the device is denied, even if other criteria are met [S1].  \n\n### Limitations in Evidence:\n- The policy does not specify whether the 300-pound threshold applies to **static weight** or **weight during use**, nor does it address exceptions for temporary weight fluctuations.  \n- No conflicting evidence was found, as other policies (e.g., [S2], [S3]) pertain to **power mobility devices** (not standard walkers).  \n\nFor further details, refer to the full LCD: [S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33791&ver=18).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33791",
+                "display_id": null,
+                "title": "Walkers",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33791&ver=18"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-16",
+        "question": "How many breast prostheses are covered per side?",
+        "expected_answer": "One per side for the useful lifetime of the prosthesis. Two (one per side) for beneficiaries with bilateral mastectomy. More than one per side is denied.",
+        "generated_answer": "Under Original Medicare Fee-for-Service, the coverage for breast prostheses is governed by **Local Coverage Determination (LCD)** [S1], which applies to the jurisdiction specified (State ID 39, Florida). Here are the key policy details:\n\n1. **Coverage Quantity per Side**:  \n   Medicare covers **one breast prosthesis per side** for the \"useful lifetime\" of the prosthesis. This applies to beneficiaries who have undergone a mastectomy and require a prosthesis for balance, postural correction, or cosmetic purposes [S1].  \n\n2. **Bilateral Mastectomy Exception**:  \n   Beneficiaries who have had **bilateral mastectomies** are covered for **two prostheses** (one per side) [S1].  \n\n3. **Denial for Additional Prostheses**:  \n   Claims for **more than one prosthesis per side** are denied as \"not reasonable and necessary\" unless there is a documented change in the beneficiary’s medical condition requiring a different type of prosthesis [S1].  \n\n4. **Documentation Requirements**:  \n   Providers must document the medical necessity for the prosthesis, including the type (e.g., silicone, foam, or polypropylene bead-filled) and the reason for selection (e.g., postural asymmetry, comfort, or functional needs) [S3].  \n\n5. **Limitations**:  \n   - Prostheses with **integral adhesive** are denied unless specifically justified by medical necessity (e.g., for skin support) [S2].  \n   - Custom-fabricated prostheses (L8035) are denied compared to prefabricated silicone prostheses (L8030, L8031) unless the additional features are medically necessary [S1].  \n\n**Source**: [S1](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44)  \n**Note**: This LCD is specific to State ID 39 (Florida). Coverage policies may vary by jurisdiction. For other states, providers should consult their local LCD or national coverage determinations (NCDs).  \n\nIf the evidence is insufficient for a specific case (e.g., bilateral mastectomy with unique medical needs), further documentation may be required to justify deviations from standard coverage rules.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "LCD-17",
+        "question": "Are breast prostheses with integral adhesive covered?",
+        "expected_answer": "The current LCD summary states that prostheses with integral adhesive are denied as not reasonable and necessary. The analysis says the LCD will be updated to remove that determination, so the answer should note the current denial and the proposed change.",
+        "generated_answer": "Under the **Local Coverage Determination (LCD)** for **External Breast Prostheses** (Document ID: 33317, State ID: 39), breast prostheses with **integral adhesive** are **covered** for Medicare beneficiaries who have undergone a mastectomy. Here's the detailed breakdown:\n\n### Coverage Determination\n- **Previous Policy**: Prior to the update, breast prostheses with integral adhesive were denied as \"not reasonable and necessary\" [S2].  \n- **Updated Policy**: The LCD was revised to **remove the denial**, allowing coverage for these prostheses. This decision was based on evidence showing no significant difference in quality of life (QoL) outcomes between adhesive and non-adhesive prostheses [S3]. The updated policy now considers these devices as a valid option for beneficiaries, reflecting individual preferences [S3].\n\n### Key Policy Details\n- **FDA Classification**: These prostheses are Class I medical devices (FDA product code KCZ) and are 510(K) exempt [S1].  \n- **Coverage Scope**: Applies to **Medicare beneficiaries who have undergone a mastectomy** and require external breast prostheses.  \n- **Documentation Requirements**: The evidence does **not specify** detailed documentation requirements for coverage, which may be governed by broader Medicare billing guidelines or local provider practices.  \n\n### Limitations and Notes\n1. **Jurisdictional Scope**: This LCD applies to **State ID 39** (specific region; exact location not specified in the evidence). Coverage may vary for beneficiaries in other jurisdictions.  \n2. **Missing Information**: The evidence does not clarify whether prior denials (e.g., [S2]) were overturned in all regions or if additional criteria (e.g., patient-specific factors) apply.  \n3. **No Exclusions Mentioned**: The policy does not explicitly state exclusions for specific cases, though Medicare’s general coverage rules (e.g., medical necessity) would still apply.  \n\n### Conclusion\nBreast prostheses with integral adhesive are **covered** under the updated **Local Coverage Determination** for State ID 39, provided they are medically necessary for mastectomy patients. For beneficiaries in other jurisdictions, coverage may depend on local policies or national Medicare guidelines. Always confirm with the specific Medicare Administrative Contractor (MAC) for jurisdiction-specific details.  \n\n**References**:  \n[S2] (previous denial), [S3] (updated coverage determination), [S1] (FDA classification).  \n**Source URL**: [LCD Details](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Analysis of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-01",
+        "question": "Are CPT 81355 and 81227 covered for warfarin testing?",
+        "expected_answer": "No. They are not considered reasonable and necessary for warfarin testing.",
+        "generated_answer": "CPT codes **81355 (VKORC1)** and **81227 (CYP2C9)** are **not covered** for warfarin testing under the specified Medicare policy. Here's the detailed explanation:\n\n### Coverage Determination\n- **CPT 81355 (VKORC1)** and **CPT 81227 (CYP2C9)** are explicitly excluded from coverage for warfarin testing. According to **[S1]**, these tests are not considered \"reasonable and necessary\" for warfarin management. The policy directs providers to consult the **CMS IOM Publication 100-03, Medicare National Coverage Determinations (NCD) Manual**, Chapter 1, Part 2, Section 90.1, for further guidance on pharmacogenomic testing.  \n- **[S2]** confirms that **CPT 81227 (CYP2C9)** is intended for drugs like **phenytoin**, **NSAIDs**, and **fluvastatin**, not warfarin. Warfarin testing for **CYP4F2** is explicitly covered under **CPT 81479** (as noted in **[S3]**).\n\n### Key Policy Context\n- **Local Coverage Policy (LCD)**: The referenced policy (**[S1]**, **[S2]**, **[S3]**) is a **local coverage policy** specific to **State 39** (likely a state-specific LCD). This means the coverage determination applies only to Medicare beneficiaries in that jurisdiction.  \n- **Documentation Requirements**: If a laboratory performs a test that includes multiple genes/alleles but focuses on a single gene (e.g., CYP2C9) as part of a broader panel, the provider may bill for the **component of the test** deemed reasonable and necessary. However, this scenario does not apply to **CPT 81355** or **81227** for warfarin testing.  \n\n### Limitations and Recommendations\n- **No Coverage for Warfarin**: Neither **CPT 81355** nor **CPT 81227** is covered for warfarin testing. Providers should use **CPT 81479 (CYP4F2)** for warfarin-related testing, as specified in **[S3]**.  \n- **Jurisdictional Specificity**: The policy applies only to **State 39**. Providers in other states should verify local coverage policies or consult the **Medicare Coverage Database** for state-specific LCDs.  \n- **NCD Reference**: The **NCD Manual** (Section 90.1) provides additional criteria for pharmacogenomic testing, but the full text is not accessible via the provided evidence.  \n\n### Conclusion\nUnder the **local coverage policy** for State 39, **CPT 81355** and **81227** are **not covered** for warfarin testing. Providers should use **CPT 81479** for warfarin-related CYP4F2 testing and consult the **NCD Manual** for broader guidance. Always verify jurisdiction-specific policies for accurate coverage determination.  \n\n**References**:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91)  \n- [S3](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S2",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-02",
+        "question": "How often may germline pharmacogenomic testing be performed?",
+        "expected_answer": "Once in a lifetime per beneficiary.",
+        "generated_answer": "Under Original Medicare Fee-for-Service, the frequency of germline pharmacogenomic testing is governed by **Local Coverage Determination (LCD) L39063** for State 39, as outlined in the retrieved CMS policy evidence. Here is the relevant guidance:\n\n1. **Frequency Limitation**:  \n   Germline pharmacogenomic testing may be performed **once in a lifetime per beneficiary** under this policy [S1]. This means that testing for the same germline genetic content (e.g., specific genes or panels) is considered duplicative if repeated for the same Medicare beneficiary. Repeated testing would not be reimbursable under this LCD [S2].\n\n2. **Policy Scope**:  \n   - This restriction applies specifically to **State 39** (e.g., Florida), as the policy is a local coverage policy (LCD), not a national coverage determination (NCD) [S1].  \n   - The policy explicitly excludes testing for the same genetic information already evaluated in the same beneficiary [S2].  \n\n3. **Documentation Requirements**:  \n   - Providers must ensure documentation supports the clinical necessity of the test and includes patient identifiers, physician signatures, and appropriate ICD-10-CM codes [S1].  \n   - Claims must avoid duplication by ensuring tests are not repeated for the same genetic content [S2].  \n\n4. **Limitations in Evidence**:  \n   - The evidence does not specify whether this one-time limitation applies to all germline tests or only specific types (e.g., pharmacogenomics vs. other germline testing).  \n   - The policy is specific to State 39; beneficiaries in other states may have different LCD rules.  \n\n**Conclusion**: For Medicare beneficiaries in State 39, germline pharmacogenomic testing is limited to **once per lifetime** under this LCD. Repeated testing for the same genetic content is considered duplicative and would not be reimbursable. Providers must adhere to documentation and coding guidelines to ensure compliance [S1][S2].  \n\nFor beneficiaries in other states, coverage rules may vary, and local LCDs should be consulted.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S2",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-03",
+        "question": "What are the requirements for billing CPT 81418?",
+        "expected_answer": "The test must include at least 6 genes, including CYP2C19, CYP2D6, and CYP2D6 duplication/deletion analysis. The gene names must be listed in the comment field of the claim.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "ART-04",
+        "question": "Which CYP2C19 tests are associated with clopidogrel?",
+        "expected_answer": "CPT codes 81225, 81418, and 0349U, for intermediate or poor metabolizers.",
+        "generated_answer": "The CYP2C19 gene tests associated with **clopidogrel** under Medicare coverage policies are specified in the retrieved CMS policy evidence. According to the documents:\n\n1. **CYP2C19 Testing for Clopidogrel**:  \n   - **CPT Codes**: 81225, 81418, and 0349U [S1][S2].  \n   - **Intended Use**: Clopidogrel (brand name: Plavix) [S1][S2].  \n   - **Affected Subgroups**: Intermediate or poor metabolizers [S2].  \n\n2. **Policy Context**:  \n   - This is a **local coverage policy (LCD)** specific to State ID 39, not a national coverage policy (NCD) [S1][S2].  \n   - The policy links CYP2C19 testing to clopidogrel to identify patients who may have reduced drug efficacy due to genetic variations [S1][S2].  \n\n3. **Limitations**:  \n   - The evidence does not specify documentation requirements or exclusions for billing these tests.  \n   - No mention is made of Medicare reimbursement rates or prior authorization rules for these tests.  \n\n**Source**:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91)  \n\nFor billing purposes, ensure the test is ordered for a patient receiving clopidogrel and that the CPT codes align with the specified drug and genetic subgroup. Always verify state-specific LCD details with the payer.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S2",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-05",
+        "question": "How are multiple pharmacogenomic codes handled on one date of service?",
+        "expected_answer": "Claims beyond the first 2 services from the list are denied. Labs can bill additional services with modifier 59 (or 09959) as an attestation that they are distinct.",
+        "generated_answer": "When billing for multiple pharmacogenomic codes on a single date of service, Medicare Part B coverage under local coverage policy [S1] and [S3] specifies the following rules:\n\n1. **Two-Code Limitation**:  \n   If more than two distinct pharmacogenomic codes (from the relevant testing list) are submitted for the same beneficiary on the same date of service, the claims processing system will **deny all codes beyond the first two** [S3]. This applies to billing scenarios where the codes are for separate tests or services.\n\n2. **Modifier Requirements for Additional Services**:  \n   If a laboratory performs **more than two distinct procedural services** (e.g., multiple pharmacogenomic tests) on a single date of service, the lab must use **modifier 59** with each additional service to attest that the services are distinct and separately payable. Alternatively, **modifier 09959** may be used if appropriate [S3].  \n   - **Important**: Billing modifier 59 may trigger a request for medical records to verify the distinct nature of the services.\n\n3. **Contextual Considerations**:  \n   - If the tests are for **the same indication** and results do not influence each other (e.g., parallel testing), they may be billed as separate codes under certain conditions. However, the two-code limitation still applies unless modifiers are used [S1].  \n   - If testing involves **sequential or reflexive decisions** (e.g., one test determines the need for another), the services may be classified as serial rather than parallel, but this does not override the two-code billing rule [S1].\n\n4. **Limitations in Evidence**:  \n   - The policies reference \"pharmacogenomics testing\" but do not explicitly list all applicable CPT codes. Providers must ensure their codes align with the molecular pathology codes defined in the policy [S3].  \n   - The rules are specific to **local coverage policies (LCDs)** for State 39 and may differ in other jurisdictions.\n\n**Summary**: For multiple pharmacogenomic codes on the same date of service, bill up to two codes without modifiers. For additional codes, use modifier 59 or 09959 to justify distinct services. Always verify with the PDAC Contractor for complex cases [S3].  \n\nFor further guidance, refer to the [CMS coverage database](https://www.cms.gov/medicare-coverage-database).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52507",
+                "display_id": null,
+                "title": "External Infusion Pumps - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507&ver=164"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-06",
+        "question": "Can a MolDX molecular test and a biopsy be billed on the same date of service?",
+        "expected_answer": "Generally no. Only one molecular service per encounter and indication is payable, and a molecular test and biopsy should not be billed on the same DOS unless the LCD exemption applies. An automated denial applies, which may be appealed.",
+        "generated_answer": "Under Medicare's Local Coverage Determination (LCD) for **MolDX: Molecular Testing for Solid Organ Allograft Rejection** (LCD ID: L40249), **a MolDX molecular test and a biopsy cannot be billed on the same date of service (DOS)**. This restriction is explicitly stated in the billing guidelines for this policy:  \n\n> *\"A molecular test and biopsy should not be billed on the same DOS or within a timeframe that will not reasonably allow the results of 1 test to inform the other.\"* [S1]  \n\n### Key Policy Requirements:  \n1. **Denial Rule**: If both services are billed on the same DOS, the molecular test will be denied automatically. This applies even if the biopsy is unrelated to the molecular test.  \n2. **Exemption**: For rare cases meeting the exemption outlined in the LCD (criteria not specified in the retrieved evidence), a denial may be appealed for manual review. However, the evidence does not detail what qualifies as an exemption.  \n3. **Documentation**: Providers must ensure that the timing of the services allows for one result to inform the other (e.g., biopsy results guiding molecular test interpretation).  \n\n### Additional Context:  \n- The policy is a **local coverage policy (LCD)** specific to State ID 39 (likely a state-specific LCD, though the jurisdiction is listed as \"LOCAL\" without explicit state designation).  \n- Other policies (e.g., S2 and S3) address pharmacogenomics testing and multi-gene assays but do not override or modify the MolDX-specific billing rules in S1.  \n\n### Limitations in Evidence:  \n- The retrieved evidence does not clarify the exact criteria for the exemption mentioned in the LCD.  \n- No national coverage determination (NCD) is referenced, so this rule applies only to the LCD jurisdiction (State ID 39).  \n\n### Conclusion:  \n**Billing the MolDX molecular test and a biopsy on the same DOS is generally denied** under this LCD. Providers should avoid concurrent billing unless they meet the unspecified exemption criteria, in which case an appeal may be necessary. Always verify the specific LCD details for the jurisdiction in question.  \n\nFor further guidance, refer to the full policy: [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60274",
+                "display_id": null,
+                "title": "Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8"
+            },
+            {
+                "reference": "S2",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-07",
+        "question": "How are for-cause and surveillance testing distinguished for solid organ allograft rejection?",
+        "expected_answer": "They require different DEX Z-codes. Surveillance testing is not reimbursed if for-cause testing was done in the prior 30 days. No test has met criteria for surveillance past 5 years post-transplant, so those claims will be denied, subject to appeal.",
+        "generated_answer": "Under Original Medicare Fee-for-Service policies, **for-cause testing** and **surveillance testing** for solid organ allograft rejection are distinguished based on the **indication** for the molecular test, as outlined in the Local Coverage Determination (LCD) for molecular testing in transplant rejection [S1][S2]. Here’s how they are differentiated:\n\n---\n\n### **1. For-Cause Testing**\n- **Definition**: Testing initiated when there is a clinical suspicion of acute rejection (e.g., based on symptoms, lab results, or biopsy findings).\n- **Policy Coverage**: \n  - Tests indicated for **for-cause** are approved for use when there is a clinical indication for evaluating rejection (e.g., elevated creatinine, hematuria, or other signs of graft dysfunction).\n  - Examples: \n    - **Tutivia™** (NGS) [S1]\n    - **Viracor TRAC™** (WGS) [S1]\n    - **AlloSure®** (NGS) [S2]\n  - These tests are typically billed when a provider suspects rejection and requires rapid diagnostic confirmation.\n\n---\n\n### **2. Surveillance Testing**\n- **Definition**: Routine testing to monitor for early signs of rejection in asymptomatic patients, typically performed at regular intervals post-transplant.\n- **Policy Coverage**:\n  - Tests indicated for **surveillance** are approved for use in patients **≥2 months post-transplant** (for some tests) and within specific timeframes (e.g., ≤5 years post-transplantation, as noted in [S2]).\n  - Examples:\n    - **TruGraf®** (RT-PCR) [S1]\n    - **AlloMap®** (qRT-PCR) [S2] (requires ≥55 days post-transplant)\n  - These tests are not covered for surveillance **past 5 years post-transplantation**, as no test has met Medicare criteria for long-term monitoring [S2].\n\n---\n\n### **Key Policy Limitations and Notes**\n1. **Test-Specific Indications**: \n   - Some tests (e.g., **AlloSure®**) are approved for **both for-cause and surveillance**, while others (e.g., **TruGraf®**) are restricted to **surveillance** [S1][S2].\n   - The **5-year post-transplant surveillance limit** applies to all tests, but this is based on CMS’s determination that no test has met criteria for long-term monitoring [S2].\n\n2. **Documentation Requirements**:\n   - Providers must document the clinical context (e.g., suspicion of rejection for for-cause testing) to justify coverage [S1][S2].\n   - For surveillance testing, adherence to post-transplant timeframes (e.g., ≥2 months for **AlloMap®**) is critical [S2].\n\n3. **Billing Rules**:\n   - Only **one molecular test** per encounter is allowed for a given indication (e.g., for-cause or surveillance) [S3].\n   - Molecular tests and biopsies cannot be billed on the same day or within a timeframe that allows results to inform each other, unless an exception applies [S3].\n\n---\n\n### **Summary**\n- **For-cause testing** is for diagnosing suspected rejection, while **surveillance testing** is for routine monitoring.\n- Coverage depends on the test’s indication (e.g., \"for-cause & surveillance\" vs. \"surveillance only\") and adherence to post-transplant timeframes.\n- The **5-year surveillance limit** and **test-specific requirements** (e.g., ≥2 months post-transplant for **AlloMap®**) further differentiate the two types of testing under Medicare policy.\n\n**Policy Reference**: [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8), [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8), [S3](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8). \n\n**Limitation**: The policies do not explicitly define clinical criteria for \"for-cause\" vs. \"surveillance\" beyond test indications and timeframes. Providers must rely on clinical judgment and documentation to justify coverage.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60274",
+                "display_id": null,
+                "title": "Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8"
+            },
+            {
+                "reference": "S2",
+                "document_id": "60274",
+                "display_id": null,
+                "title": "Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8"
+            },
+            {
+                "reference": "S3",
+                "document_id": "60274",
+                "display_id": null,
+                "title": "Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60274&ver=8"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-08",
+        "question": "Which tests cover kidney transplant rejection for for-cause testing?",
+        "expected_answer": "Prospera, Tutivia, and Viracor TRAC for kidney transplant rejection, each covering for-cause and surveillance testing as listed.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "ART-09",
+        "question": "Under what conditions will claims for urine-based biomarker testing be denied?",
+        "expected_answer": "The patient had cystoscopy for hematuria in the prior 6 months, the same or similar test was done within 6 months, or the patient is classified as low or high risk under specialty society guidelines.",
+        "generated_answer": "Claims for urine-based biomarker testing will be denied under the following conditions, as specified in the CMS Local Coverage Determination (LCD) L40378 and associated billing guidance:\n\n1. **Recent Cystoscopy**: Claims will be denied if the patient has undergone cystoscopy for hematuria within the preceding 6 months. This is explicitly stated in the billing guidance [S1] and aligns with the covered indications requiring no recent cystoscopy [S2].\n\n2. **Duplicate Testing**: Claims will be denied if the same or a similar biomarker test has been performed within a 6-month timeframe. This is outlined in [S1] and reiterated in the covered indications as a requirement to avoid redundant testing [S2].\n\n3. **Risk Stratification**:\n   - **High-Risk Patients**: Testing is denied for patients clinically risk-stratified as high risk, as the LCD notes insufficient evidence to support biomarker use in high-risk individuals [S3]. The 2025 AUA/SUFU guidelines explicitly reject biomarkers as a substitute for cystoscopy in high-risk cases.\n   - **Low-Risk Patients**: While not explicitly stated as a denial condition, low-risk stratification would likely result in denial because the covered indications require intermediate-risk patients [S2]. The LCD does not support biomarker testing for low-risk individuals, as the evidence base does not demonstrate utility in this group [S3].\n\n4. **Non-Compliance with Covered Indications**: Claims will be denied if the patient does not meet all criteria in the covered indications, including:\n   - Presence of microhematuria (MH) with all other causes ruled out [S2].\n   - Absence of a urothelial or urologic malignancy diagnosis [S2].\n   - Intended-use population alignment (e.g., biomarker validation criteria) [S2].\n\n**Limitations in Evidence**:  \n- The denial conditions in [S1] (e.g., low-risk stratification) appear to conflict with the covered indications in [S2], which explicitly require intermediate-risk patients. This discrepancy may reflect evolving policy interpretations or regional variations in LCD application.  \n- The LCD in [S3] emphasizes that biomarkers are not supported for high-risk patients, but it does not explicitly list low-risk stratification as a denial condition, leaving ambiguity for billing professionals.  \n\n**Policy Identifier**:  \n- Local Coverage Determination (LCD) L40378 [S2], with associated billing guidance [S1].  \n\nFor billing professionals, strict adherence to the covered indications in [S2] and denial conditions in [S1] is critical to avoid claim denials. Documentation must clearly demonstrate risk stratification, absence of recent cystoscopy, and compliance with all criteria in the LCD.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60424",
+                "display_id": null,
+                "title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11"
+            },
+            {
+                "reference": "S2",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Analysis of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-10",
+        "question": "What documentation is required for urine-based biomarker testing?",
+        "expected_answer": "Documentation that the patient was counseled and that the provider confirmed the patient understands how the result will affect their care, in addition to the standard record requirements.",
+        "generated_answer": "For urine-based biomarker testing under the Local Coverage Determination (LCD) L40378 (State ID 39), the following documentation requirements must be met:  \n\n1. **Medical Record Maintenance**: All documentation must be retained in the patient’s medical record and made available to the Medicare contractor upon request [S1].  \n2. **Legibility and Patient Identification**: Every page of the record must be legible and include the patient’s complete name, dates of service, and other identifying information [S1].  \n3. **Provider Signature**: The documentation must include the legible signature of the physician or non-physician practitioner responsible for the care [S1].  \n4. **Code Support**: The submitted medical record must support the use of the selected ICD-10-CM code(s) and the CPT/HCPCS code(s) for the service performed [S1].  \n5. **Patient Counseling**: Documentation must demonstrate that the patient was counseled on the purpose of urine-based biomarker testing and that the provider elicited the patient’s understanding of how the test results will impact their condition [S1].  \n\nThese requirements are detailed in the Local Coverage Article (LCA) A60424 [S1], which is referenced by LCD L40378 [S3].  \n\n### Limitations in Evidence  \n- The retrieved policies focus on documentation for billing and coding compliance but do not specify additional clinical documentation requirements (e.g., test result interpretation or follow-up).  \n- The policies apply to **Local Coverage** (LCD) for State ID 39; national coverage policies (NCDs) or other jurisdictions may differ.  \n\nFor further details, refer to the full LCD L40378 at [CMS LCD Link](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38) and the associated LCA A60424 at [CMS LCA Link](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60424",
+                "display_id": null,
+                "title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11"
+            },
+            {
+                "reference": "S2",
+                "document_id": "60424",
+                "display_id": null,
+                "title": "Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60424&ver=11"
+            },
+            {
+                "reference": "S3",
+                "document_id": "40378",
+                "display_id": null,
+                "title": "Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Associated Information",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40378&ver=38"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-11",
+        "question": "Can an infusion drug be billed without a covered pump?",
+        "expected_answer": "No. Drugs billed alone, without a covered pump, are denied as statutorily noncovered.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "ART-12",
+        "question": "Which modifier applies when the HCPCS unit of service equals or exceeds the administered plus discarded amount, and what happens to claims without KX, GA, GY, or GZ?",
+        "expected_answer": "The JZ modifier, not JW. Billing an additional JW line for the discarded amount is incorrect and results in overpayment. Claims without KX, GA, GY, or GZ are rejected.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "ART-13",
+        "question": "Are swingaway hardware costs covered when the primary purpose is moving close to desks?",
+        "expected_answer": "No. Non-covered, and a GY modifier must be added to the code.",
+        "generated_answer": "Swingaway hardware costs are **not covered** when the primary purpose is to allow the beneficiary to move close to desks or other surfaces. This determination is explicitly stated in the local coverage policy [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66). \n\n### Key Policy Details:\n1. **Non-Covered Use**: Swingaway, retractable, or removable hardware (codes E1028, E1032) is explicitly denied as non-covered if the primary indication is to enable movement close to desks or surfaces.  \n2. **Documentation Requirement**: If such hardware is ordered for this purpose, the **GY modifier** (indicating non-covered services) must be added to the code.  \n3. **Alternative Covered Use**: For swingaway hardware to be covered, the primary purpose must align with medically necessary functions, such as facilitating a slide transfer to a chair or bed (as noted in [S2](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50)).  \n\n### Limitations in Evidence:\n- The policies cited ([S1], [S2]) are **local coverage policies (LCDs)** specific to State ID 39. National coverage determinations (NCDs) for swingaway hardware are not provided in the retrieved evidence.  \n- The answer assumes the primary purpose is strictly for desk proximity, as stated in the question. If the hardware serves a dual purpose (e.g., desk access and transfer assistance), additional documentation may be required to determine coverage under [S2].  \n\n### Conclusion:\nUnder the provided policies, swingaway hardware is **non-covered** for desk-related mobility. Providers must use the GY modifier and document the non-medical purpose. For other potential covered uses, refer to [S2]. Always verify with the specific state’s Medicare administrative contractor for local rulings.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "52504",
+                "display_id": null,
+                "title": "Wheelchair Options&sol;Accessories - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33792",
+                "display_id": null,
+                "title": "Wheelchair Options/Accessories",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33792&ver=50"
+            },
+            {
+                "reference": "S3",
+                "document_id": "52504",
+                "display_id": null,
+                "title": "Wheelchair Options&sol;Accessories - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-14",
+        "question": "When is the RB modifier not used?",
+        "expected_answer": "Not for upgrades after the wheelchair base is provided, and not when the accessory is provided at the same time as the base, even if it matches one from a prior wheelchair.",
+        "generated_answer": "The RB modifier is **not used** in the following scenarios, as specified in the CMS policy evidence:\n\n1. **Upgrades to the wheelchair base**:  \n   The RB modifier must not be used for upgrades to the wheelchair base, such as replacing a standard seat of a power wheelchair with a power seating system. This is considered an enhancement rather than a replacement of the same part [S1].\n\n2. **Simultaneous provision with the wheelchair base**:  \n   The RB modifier is not used if the accessory is provided **at the same time** as the wheelchair base, even if the accessory is identical to one previously used by the beneficiary [S1].\n\n3. **Initial issuance of a wheelchair**:  \n   The RB modifier is not required when the KC modifier is used for replacements. Specifically, the KC modifier is reserved for replacement parts, and the RB modifier is not applicable during the initial issuance of a wheelchair [S2].\n\n### Policy Context and Jurisdiction  \nThese rules are part of **local coverage policies (LCDs)** for **State ID 39** (likely a specific state or region). The policies clarify that the RB modifier is reserved for **replacement of the same part** (e.g., a tire) and not for upgrades or simultaneous accessories.  \n\n### Limitations in Evidence  \n- The evidence does not specify whether these rules apply nationwide or are restricted to State ID 39.  \n- No national coverage policy (NCD) is referenced, so these are strictly local guidelines.  \n\nFor billing purposes, adherence to these local rules is required for claims in this jurisdiction. Always verify with the specific LCD contractor or state guidelines for further clarification.  \n\n**References**:  \n[S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66), [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "52504",
+                "display_id": null,
+                "title": "Wheelchair Options&sol;Accessories - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52504",
+                "display_id": null,
+                "title": "Wheelchair Options&sol;Accessories - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66"
+            },
+            {
+                "reference": "S3",
+                "document_id": "52478",
+                "display_id": null,
+                "title": "External Breast Prostheses - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52478&ver=29"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-15",
+        "question": "Can a podiatrist order a power mobility device?",
+        "expected_answer": "No. A podiatrist may not order a power mobility device, and if one is ordered, it will be denied as statutorily noncovered.",
+        "generated_answer": "Under Original Medicare Fee-for-Service policies, **a podiatrist cannot order a power mobility device (PMD)**. This restriction is explicitly stated in the local coverage policy [S1] and [S2], which clarify that Medicare payments for PMDs are statutorily noncovered if ordered by a podiatrist. \n\n### Key Policy Requirements:\n1. **Ordering Provider Restriction**:  \n   - Only specific providers (e.g., physicians, nurse practitioners, or physician assistants) may order PMDs. Podiatrists are explicitly excluded from this authority [S1], [S2].  \n   - If a podiatrist submits an order for a PMD, the claim will be denied as \"statutorily noncovered\" [S1].\n\n2. **Face-to-Face Encounter and Standard Written Order (SWO)**:  \n   - A PMD requires a **face-to-face encounter** between the treating practitioner and the beneficiary, followed by a **Standard Written Order (SWO)** for the base item [S1], [S3].  \n   - The SWO must be written by the same practitioner who conducted the face-to-face encounter [S3].\n\n3. **Replacement Exceptions**:  \n   - For replacements of a previously covered PMD within its 5-year useful lifetime (e.g., due to loss, theft, or irreparable damage), a face-to-face encounter is not required [S2]. However, this exception does not override the restriction on ordering providers (e.g., podiatrists cannot order replacements under this rule either).\n\n### Policy Identifiers and Sources:\n- **Local Coverage Policy**: [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498&ver=68) and [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498&ver=68).  \n- **Local Coverage Determination (LCD)**: [S3](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49).  \n\n### Limitations in Evidence:\n- The evidence does not specify whether this restriction applies uniformly across all states or if there are exceptions for specific cases (e.g., state-specific LCDs). However, the policies cited here are jurisdictional (State ID: 39), so they apply to the specified state’s Medicare contractors.  \n\nIn summary, **podiatrists are prohibited from ordering PMDs under Original Medicare**, and claims submitted by them will be denied as statutorily noncovered. Providers must adhere to the ordering provider restrictions and SWO requirements to ensure coverage.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "52498",
+                "display_id": null,
+                "title": "Power Mobility Devices - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498&ver=68"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52498",
+                "display_id": null,
+                "title": "Power Mobility Devices - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498&ver=68"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Associated Information",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-16",
+        "question": "Is a power mobility device covered if it will only be used outside the home?",
+        "expected_answer": "No. Any POV or PWC that is only for use outside the home is denied as noncovered.",
+        "generated_answer": "The coverage of a power mobility device (PWC) under Original Medicare (Fee-for-Service) is determined by the beneficiary’s **mobility needs within the home**, not by external use. Here’s the relevant policy guidance:\n\n1. **Coverage Basis**:  \n   Medicare coverage for a PWC is evaluated based on the beneficiary’s **mobility limitations within the home**. Even if the device is used outside, the clinical documentation must explicitly distinguish the beneficiary’s **home-based mobility needs** from any additional needs for outdoor use [S1]. This means the device must be medically necessary for use **within the home** to qualify for coverage [S3].\n\n2. **Outdoor Use Only**:  \n   If a PWC is intended **only for use outside the home**, the LCD-related Policy Article (referenced in [S1] and [S3]) must be consulted. However, the retrieved evidence does **not explicitly state** whether such devices are covered under these conditions. The policies emphasize that coverage criteria (a)-(e) in [S3] must be met, which are tied to **home-based mobility needs**. Without explicit documentation of home use or a local coverage exception, a PWC used exclusively outdoors may not meet the coverage criteria [S3].\n\n3. **Specialty Evaluation Requirements**:  \n   For a PWC to be covered, the beneficiary must not have expressed unwillingness to use it in the home, and the device must be appropriate for the beneficiary’s weight and mobility needs [S3]. If the device is only used outside, the clinical documentation must still justify its necessity for **home-based activities**, as outdoor use alone does not satisfy the coverage criteria.\n\n4. **Limitations in Evidence**:  \n   The retrieved evidence does not provide a standalone determination for PWCs used exclusively outdoors. The reference to the \"LCD-related Policy Article\" in [S1] and [S3] is incomplete in the provided content, so the exact criteria for outdoor-only use remain unclear. Further clarification from the referenced article or local coverage policies would be necessary for definitive guidance.\n\n**Conclusion**:  \nA power mobility device is **not automatically covered** if it will only be used outside the home. Coverage depends on the beneficiary’s **home-based mobility needs**, as outlined in the LCD for Power Mobility Devices [S1][S3]. If the device is intended solely for outdoor use, the provider must document how it addresses **home-specific mobility limitations** or follow local coverage exceptions. The evidence does not explicitly confirm coverage for outdoor-only use, so additional documentation or local policy review may be required.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Associated Information",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            },
+            {
+                "reference": "S2",
+                "document_id": "52504",
+                "display_id": null,
+                "title": "Wheelchair Options&sol;Accessories - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52504&ver=66"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-17",
+        "question": "What is the useful lifetime of silicone breast prostheses?",
+        "expected_answer": "2 years. Nipple prostheses last 3 months, and fabric, foam, or fiber-filled prostheses last 6 months. Replacement sooner because of ordinary wear and tear is denied.",
+        "generated_answer": "The useful lifetime expectancy for silicone breast prostheses, according to the Local Coverage Determination (LCD) policy for State 39 [S1], is **2 years**. This means Medicare covers replacement of silicone breast prostheses after this period, provided the beneficiary meets other coverage criteria.  \n\n### Key Policy Details:  \n1. **Replacement Rules**:  \n   - A replacement may occur **at any time** if the prosthesis is **lost or irreparably damaged**.  \n   - Replacements **before** the 2-year useful lifetime due to **ordinary wear and tear** are denied as non-covered [S1].  \n\n2. **Coverage Scope**:  \n   - The policy specifies that **one breast prosthesis per side** is covered for the useful lifetime of the device. Beneficiaries with bilateral mastectomies receive two prostheses (one per side) [S2].  \n   - Additional prostheses per side are denied as not reasonable and necessary [S2].  \n\n3. **Policy Context**:  \n   - This is a **local coverage policy** (LCD) specific to State 39, not a national coverage decision (NCD). Coverage may vary for beneficiaries in other states [S1].  \n\n### Limitations in Evidence:  \n- The evidence does not specify whether the 2-year duration applies to all silicone prostheses or if there are exceptions for specific types (e.g., adhesive vs. non-adhesive).  \n- No national policy (NCD) is referenced here, so this guidance is limited to the jurisdiction of State 39.  \n\nFor precise coverage determination, healthcare providers should consult the **Medicare Coverage Database** [S1] and verify state-specific policies.  \n\n**Source**: [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52478&ver=29)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "52478",
+                "display_id": null,
+                "title": "External Breast Prostheses - Policy Article",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52478&ver=29"
+            },
+            {
+                "reference": "S2",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33317",
+                "display_id": null,
+                "title": "External Breast Prostheses",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Summary of Evidence",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33317&ver=44"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-18",
+        "question": "How must RT and LT modifiers be used for bilateral breast prosthesis items, and which items are exempt?",
+        "expected_answer": "Bill each item on two separate claim lines, one with RT and one with LT, with 1 unit each. Do not use RTLT on one line with 2 units. Bras and similar inherently bilateral items (L8000, L8001, L8002, L8015) are exempt.",
+        "generated_answer": null,
+        "sources": [],
+        "retrieval_count": 0,
+        "provider": null,
+        "model": null,
+        "error": "Gemini unavailable (Gemini API key is not configured.) and Ollama fallback failed: timed out"
+    },
+    {
+        "id": "ART-19",
+        "question": "How many commenters responded to the Power Mobility Devices LCD?",
+        "expected_answer": "99 commenters.",
+        "generated_answer": "The number of commenters who responded to the **Power Mobility Devices LCD (DL33789)** is stated as **99** in the CMS policy response to comments [S1]. This figure reflects the number of commenters during the 45-day public comment period (February 19, 2026 – April 4, 2026).  \n\nHowever, the policy explicitly notes that the DME MACs may consolidate, redact, or withhold portions of submissions due to privacy, redundancy, or appropriateness concerns. As a result, there may be a discrepancy between the number of comments cited in the document and the actual number received [S1].  \n\nFor reference:  \n- **Policy Identifier**: DL33789 (Power Mobility Devices LCD) [S3].  \n- **Comment Period**: February 19, 2026 – April 4, 2026 [S1].  \n\nNo other evidence in the provided documents addresses the number of commenters for this specific LCD.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60576",
+                "display_id": null,
+                "title": "Response to Comments: Power Mobility Devices - DL33789",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60576&ver=3"
+            },
+            {
+                "reference": "S2",
+                "document_id": "60577",
+                "display_id": null,
+                "title": "Response to Comments: Wheelchair Options&sol;Accessories - DL33792",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60577&ver=3"
+            },
+            {
+                "reference": "S3",
+                "document_id": "33789",
+                "display_id": null,
+                "title": "Power Mobility Devices",
+                "document_type": "LCD",
+                "jurisdiction": "LOCAL",
+                "section": "Indications",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33789&ver=49"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "ART-20",
+        "question": "What type of evidence does the MAC prioritize when responding to public comments?",
+        "expected_answer": "Peer-reviewed, published evidence. Anecdotal or unpublished information is acknowledged but has limited influence on policy determinations.",
+        "generated_answer": "The Medicare Administrative Contractor (MAC) prioritizes **published clinical evidence** of general acceptance by the medical community when responding to public comments. This includes:  \n\n1. **Peer-reviewed original research** published in medical journals.  \n2. **Systematic reviews** and **meta-analyses**.  \n3. **Evidence-based consensus statements** and **clinical guidelines**.  \n\nThese sources are explicitly outlined in the CMS Program Integrity Manual (CMS Pub. 100-08), Chapter 13, which guides MACs in evaluating evidence for coverage decisions [S1], [S2], [S3]. The MAC’s responses to public comments are grounded in the \"best currently available published clinical evidence\" to ensure alignment with optimal health outcomes for Medicare beneficiaries [S1], [S2], [S3].  \n\n### Key Policy Context:  \n- **Local Coverage Policies (LCDs)**: The referenced documents (S1–S3) pertain to LCDs, which are state-specific coverage determinations.  \n- **Public Comment Process**: MACs are required to provide at least 45 calendar days for public comment on proposed LCDs and respond to all timely comments [S2], [S3].  \n\n### Limitations:  \nThe evidence does not specify how MACs weigh conflicting evidence or prioritize sources in cases of disagreement. However, the emphasis remains on peer-reviewed, widely accepted clinical research.  \n\nFor further details, refer to the full policy texts:  \n- [S1](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60570&ver=13)  \n- [S2](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60577&ver=3)  \n- [S3](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60576&ver=3)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "60570",
+                "display_id": null,
+                "title": "Response to Comments: Urine-based Biomarkers in Patients with Microhematuria",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60570&ver=13"
+            },
+            {
+                "reference": "S2",
+                "document_id": "60577",
+                "display_id": null,
+                "title": "Response to Comments: Wheelchair Options&sol;Accessories - DL33792",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60577&ver=3"
+            },
+            {
+                "reference": "S3",
+                "document_id": "60576",
+                "display_id": null,
+                "title": "Response to Comments: Power Mobility Devices - DL33789",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=60576&ver=3"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "OOC-01",
+        "question": "Is ABPM covered for patients under 18?",
+        "expected_answer": "The provided corpus does not state an age rule for ABPM. The bot should say so and not infer one.",
+        "generated_answer": "**Answer:**  \nAmbulatory Blood Pressure Monitoring (ABPM) is **not explicitly covered for patients under 18** based on the provided national coverage policy (NCD 20.19, [S1][S2][S3]).  \n\n### Key Policy Details:  \n1. **Coverage Conditions:**  \n   - ABPM is covered for beneficiaries with **suspected masked hypertension**, defined by specific office and out-of-office BP criteria [S1].  \n   - Coverage is limited to **once per year** for eligible patients [S1].  \n\n2. **Age and Pediatric Patients:**  \n   - The policy does **not mention age restrictions** or pediatric patients (under 18). The term \"beneficiaries\" in the policy typically refers to individuals enrolled in Original Medicare (age 65+ or eligible due to disability), not children or adolescents.  \n   - **No evidence** is provided to confirm coverage for patients under 18.  \n\n3. **Local Coverage Policies (LCDs):**  \n   - The policy states that coverage for other indications (not explicitly listed) is at the discretion of Medicare Administrative Contractors (MACs) [S1]. However, the retrieved evidence does **not include LCDs** or state-specific rules that might address pediatric use.  \n\n### Limitations in Evidence:  \n- The **national coverage policy (NCD 20.19)** does not address ABPM for patients under 18.  \n- No documentation or references to **local coverage policies (LCDs)** or pediatric-specific guidelines are provided in the retrieved evidence.  \n\n### Conclusion:  \nUnder the current national coverage policy, ABPM is **not explicitly covered for patients under 18**. Coverage for pediatric patients would depend on **local coverage policies** or MAC determinations, which are not included in the provided evidence. For definitive guidance, consult the relevant Medicare Administrative Contractor or check for additional LCDs specific to pediatric care.  \n\n**Source:** [S1][S2][S3] (NCD 20.19, /data/ncd?ncdid=254&ncdver=3).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "254",
+                "display_id": "20.19",
+                "title": "Ambulatory Blood Pressure Monitoring",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=254&ncdver=3"
+            },
+            {
+                "reference": "S2",
+                "document_id": "254",
+                "display_id": "20.19",
+                "title": "Ambulatory Blood Pressure Monitoring",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Item or Service Description",
+                "source_url": "/data/ncd?ncdid=254&ncdver=3"
+            },
+            {
+                "reference": "S3",
+                "document_id": "254",
+                "display_id": "20.19",
+                "title": "Ambulatory Blood Pressure Monitoring",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Revision History",
+                "source_url": "/data/ncd?ncdid=254&ncdver=3"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "OOC-02",
+        "question": "What is the Medicare payment amount for CPT 81418?",
+        "expected_answer": "No payment amount is in the provided chunks. The bot should not give a dollar figure.",
+        "generated_answer": "The Medicare payment amount for CPT code 81418 is **not explicitly stated** in the retrieved CMS policy evidence [S1], [S2], or [S3]. These documents focus on **coverage conditions** and **billing requirements** for pharmacogenomics testing, not reimbursement rates. \n\n### Key Policy Details for CPT 81418:\n1. **Testing Requirements**:  \n   - Billing CPT 81418 requires testing **at least 6 genes**, including **CYP2C19**, **CYP2D6**, and **CYP2D6 duplication/deletion analysis** [S3].  \n   - Specific gene-drug associations are outlined (e.g., for drugs like clozapine, codeine, and others) [S1], [S2].\n\n2. **Documentation Requirements**:  \n   - Providers must specify tested genes in **Part A claims** (Loop SV202-7 or Block 80) and **Part B claims** (Loop 2400/SV101-7 or Box 19) [S3].\n\n### Limitations in Evidence:\n- None of the retrieved policies provide **payment rates** or **reimbursement amounts** for CPT 81418.  \n- Medicare payment amounts for specific CPT codes are typically determined by the **Medicare Physician Fee Schedule (MPFS)**, which may vary by geographic region and include adjustments for practice expenses and malpractice costs.  \n\n### Next Steps:\nTo determine the exact payment amount, consult the **Medicare Fee Schedule** via the [CMS Medicare Physician Fee Schedule (MPFS) tool](https://www.cms.gov/medicare-coverage-database) or contact the **Medicare Administrative Contractor (MAC)** for your region.  \n\nFor coverage eligibility, refer to the **local coverage policy (LCD)** in [S1], [S2], and [S3], which specify drug-gene associations and testing requirements.  \n\n**Note**: This answer adheres strictly to the provided evidence and avoids unsupported claims about payment rates.",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S2",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            },
+            {
+                "reference": "S3",
+                "document_id": "58801",
+                "display_id": null,
+                "title": "Billing and Coding: Pharmacogenomics Testing",
+                "document_type": "ARTICLE",
+                "jurisdiction": "LOCAL",
+                "section": "Description",
+                "source_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58801&ver=91"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "OOC-03",
+        "question": "Does Medicare cover acupuncture for migraines?",
+        "expected_answer": "No. All indications other than chronic low back pain are non-covered. The answer should rely on the chunks rather than general knowledge.",
+        "generated_answer": "Medicare does **not** cover acupuncture for migraines based on the provided CMS policies. Here's the detailed breakdown:\n\n1. **Coverage for Chronic Lower Back Pain (cLBP):**  \n   Acupuncture is nationally covered for **chronic lower back pain** (cLBP) under specific conditions. Coverage includes up to 12 visits in 90 days, with an additional 8 sessions if improvement is demonstrated, for a maximum of 20 treatments annually. This applies to patients with nonspecific, long-lasting (≥12 weeks) cLBP not associated with surgery, pregnancy, or systemic conditions [S1]. The policy explicitly limits coverage to cLBP and does not mention migraines [S3].\n\n2. **Non-Coverage for Fibromyalgia:**  \n   Acupuncture is not covered for fibromyalgia due to insufficient evidence of effectiveness [S2]. This reinforces that Medicare’s coverage for acupuncture is narrowly defined and does not extend to other conditions like migraines.\n\n3. **General Acupuncture Policy:**  \n   The national coverage determination (NCD) for acupuncture (S3) states that reimbursement is **only permitted for cLBP** under Section 1862(a)(1)(A) of the Social Security Act. All other indications, including migraines, remain non-covered unless explicitly excepted by CMS.\n\n4. **Limitations in Evidence:**  \n   None of the retrieved policies address acupuncture for migraines. The available evidence focuses solely on cLBP and fibromyalgia, leaving no documentation about migraine coverage.  \n\n**Conclusion:**  \nMedicare does not cover acupuncture for migraines. Coverage is restricted to chronic lower back pain under specific criteria. For other conditions, including migraines, acupuncture is not considered reasonable and necessary under current national coverage policies.  \n\nFor further details, refer to:  \n- [S1](/data/ncd?ncdid=373&ncdver=1) (cLBP coverage)  \n- [S3](/data/ncd?ncdid=11&ncdver=2) (general acupuncture policy)",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "373",
+                "display_id": "30.3.3",
+                "title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=373&ncdver=1"
+            },
+            {
+                "reference": "S2",
+                "document_id": "283",
+                "display_id": "30.3.1",
+                "title": "Acupuncture for Fibromyalgia",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=283&ncdver=2"
+            },
+            {
+                "reference": "S3",
+                "document_id": "11",
+                "display_id": "30.3",
+                "title": "Acupuncture",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=11&ncdver=2"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    },
+    {
+        "id": "OOC-04",
+        "question": "Is the air-fluidized bed covered in a skilled nursing facility?",
+        "expected_answer": "The corpus addresses home use only. The bot should say the skilled nursing facility setting is not addressed.",
+        "generated_answer": "The coverage of an air-fluidized bed in a **skilled nursing facility** is not explicitly addressed in the provided national coverage determinations (NCDs). Here's the relevant analysis based on the evidence:\n\n### Key Policy Details from CMS NCDs:\n1. **Coverage Scope**:  \n   The NCDs specify that the **equipment itself** (air-fluidized bed) is covered under Medicare **home use** scenarios, provided certain conditions are met (e.g., stage 3/4 pressure sores, bedridden status, and institutionalization risk) [S3]. Payment is limited to the equipment, not for caregiver services or structural modifications [S1].\n\n2. **Exclusions for Home Use**:  \n   Home use is explicitly excluded if the patient has coexisting pulmonary disease, requires wet soaks, or the facility lacks structural/electrical capacity to support the bed’s weight (up to 1,600 pounds) [S2]. These exclusions apply to **home settings**, not facilities.\n\n3. **No Direct Mention of Skilled Nursing Facilities**:  \n   The policies do not address whether the air-fluidized bed is covered when used in a **skilled nursing facility (SNF)**. The focus is solely on **home use** and the conditions for that coverage. SNFs are distinct from home settings, and Medicare coverage for equipment in SNFs may depend on **local coverage policies (LCDs)** or facility-specific arrangements [S1, S2, S3].\n\n### Limitations in the Evidence:\n- The retrieved NCDs only discuss **home use** criteria and **exclusions**, with no explicit guidance on **SNF coverage**.\n- There is no mention of whether the equipment is covered as part of **skilled nursing facility services** (e.g., under Medicare Part A for SNF stays).\n\n### Conclusion:\nBased on the provided national coverage policies, **the air-fluidized bed is not explicitly covered in a skilled nursing facility**. Coverage details are limited to **home use** scenarios. For SNF settings, further review of **local coverage policies (LCDs)** or facility-specific billing guidelines would be necessary to determine eligibility. Always verify with the facility’s billing department or consult the most current CMS resources for precise coverage determinations. \n\n**References**:  \n[S1], [S2], [S3] (National Coverage Determinations for Air-Fluidized Beds).",
+        "sources": [
+            {
+                "reference": "S1",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S2",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            },
+            {
+                "reference": "S3",
+                "document_id": "228",
+                "display_id": "280.8",
+                "title": "Air-Fluidized Bed",
+                "document_type": "NCD",
+                "jurisdiction": "NATIONAL",
+                "section": "Indications and Limitations",
+                "source_url": "/data/ncd?ncdid=228&ncdver=1"
+            }
+        ],
+        "retrieval_count": 3,
+        "provider": "ollama",
+        "model": "qwen3:8b",
+        "error": null
+    }
+]
